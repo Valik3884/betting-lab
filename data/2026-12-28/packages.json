@@ -1,12 +1,23 @@
 {
  "meta": {
-  "created_at": "2026-12-28T16:17:18+00:00",
+  "created_at": "2026-12-28T16:33:50+00:00",
   "window": [
-   "2026-12-28T17:17:18+00:00",
-   "2026-12-29T17:17:18+00:00"
+   "2026-12-28T17:33:50+00:00",
+   "2026-12-29T17:33:50+00:00"
   ],
-  "credits_this_run": [],
-  "odds_credits_month": null,
+  "credits_this_run": [
+   [
+    "nba",
+    "basketball_nba",
+    2
+   ],
+   [
+    "nhl",
+    "icehockey_nhl",
+    2
+   ]
+  ],
+  "odds_credits_month": 8,
   "errors": []
  },
  "packages": [
@@ -124,13 +135,17 @@
       "h2h": {
        "home": 59.5,
        "away": 40.5
+      },
+      "totals": {
+       "over": 56.5,
+       "under": 43.5
       }
      }
     }
    },
    "data_gaps": [],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 223.5
    }
   },
   {
@@ -237,13 +252,17 @@
       "h2h": {
        "home": 72.6,
        "away": 27.4
+      },
+      "totals": {
+       "over": 54.1,
+       "under": 45.9
       }
      }
     }
    },
    "data_gaps": [],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 222.5
    }
   },
   {
@@ -391,13 +410,17 @@
       "h2h": {
        "home": 56.7,
        "away": 43.3
+      },
+      "totals": {
+       "over": 64.0,
+       "under": 36.0
       }
      }
     }
    },
    "data_gaps": [],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 219.5
    }
   },
   {
@@ -550,13 +573,17 @@
       "h2h": {
        "home": 51.9,
        "away": 48.1
+      },
+      "totals": {
+       "over": 42.2,
+       "under": 57.8
       }
      }
     }
    },
    "data_gaps": [],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 230.5
    }
   },
   {
@@ -675,15 +702,19 @@
      ]
     },
     "baseline_model": {
-     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
      "expected_goals_regulation": {
       "home": 2.94,
-      "away": 2.94
+      "away": 2.91
      },
      "probabilities_pct": {
       "h2h": {
-       "home": 50.3,
-       "away": 49.7
+       "home": 50.9,
+       "away": 49.1
+      },
+      "totals": {
+       "over": 41.9,
+       "under": 58.1
       }
      }
     }
@@ -692,7 +723,7 @@
     "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
    ],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 6.5
    }
   },
   {
@@ -741,14 +772,14 @@
      "back_to_back": false,
      "injuries": [
       {
-       "player": "Josh Norris",
+       "player": "Ukko-Pekka Luukkonen",
        "status": "Out",
        "detail": "out"
       },
       {
-       "player": "Ukko-Pekka Luukkonen",
-       "status": "Day-To-Day",
-       "detail": "day-to-day"
+       "player": "Josh Norris",
+       "status": "Out",
+       "detail": "out"
       },
       {
        "player": "Jason Zucker",
@@ -826,15 +857,19 @@
      ]
     },
     "baseline_model": {
-     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
      "expected_goals_regulation": {
-      "home": 3.45,
-      "away": 2.63
+      "home": 3.34,
+      "away": 2.65
      },
      "probabilities_pct": {
       "h2h": {
-       "home": 63.1,
-       "away": 36.9
+       "home": 61.2,
+       "away": 38.8
+      },
+      "totals": {
+       "over": 44.1,
+       "under": 55.9
       }
      }
     }
@@ -843,7 +878,7 @@
     "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
    ],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 6.5
    }
   },
   {
@@ -942,15 +977,19 @@
      ]
     },
     "baseline_model": {
-     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
      "expected_goals_regulation": {
-      "home": 3.14,
+      "home": 3.1,
       "away": 2.76
      },
      "probabilities_pct": {
       "h2h": {
-       "home": 56.5,
-       "away": 43.5
+       "home": 55.8,
+       "away": 44.2
+      },
+      "totals": {
+       "over": 42.0,
+       "under": 58.0
       }
      }
     }
@@ -959,7 +998,7 @@
     "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
    ],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 6.5
    }
   },
   {
@@ -1008,9 +1047,14 @@
      "back_to_back": false,
      "injuries": [
       {
-       "player": "Jordan Kyrou",
+       "player": "Matt Roy",
        "status": "Day-To-Day",
        "detail": "day-to-day"
+      },
+      {
+       "player": "Jordan Kyrou",
+       "status": "Out",
+       "detail": "Kyrou (upper body) will miss Monday's game against Edmonton, per Sammi Silber of The District Standard."
       },
       {
        "player": "Boone Jenner",
@@ -1088,15 +1132,19 @@
      ]
     },
     "baseline_model": {
-     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
      "expected_goals_regulation": {
-      "home": 2.78,
-      "away": 3.02
+      "home": 2.82,
+      "away": 2.97
      },
      "probabilities_pct": {
       "h2h": {
-       "home": 46.5,
-       "away": 53.5
+       "home": 48.0,
+       "away": 52.0
+      },
+      "totals": {
+       "over": 41.0,
+       "under": 59.0
       }
      }
     }
@@ -1105,7 +1153,7 @@
     "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
    ],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 6.5
    }
   },
   {
@@ -1191,6 +1239,16 @@
      "back_to_back": false,
      "injuries": [
       {
+       "player": "Sam O'Reilly",
+       "status": "Out",
+       "detail": "O'Reilly (upper body) is considered week-to-week, Benjamin Pierce of the Lightning's official site reports Monday."
+      },
+      {
+       "player": "Brandon Hagel",
+       "status": "Out",
+       "detail": "Hagel (lower body) is set to miss Monday's game against Carolina."
+      },
+      {
        "player": "Yanni Gourde",
        "status": "Out",
        "detail": "Gourde (lower body) is week-to-week, per Eduardo A. Encina of the Tampa Bay Times on Saturday."
@@ -1213,15 +1271,19 @@
      ]
     },
     "baseline_model": {
-     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
      "expected_goals_regulation": {
-      "home": 3.62,
-      "away": 2.0
+      "home": 3.48,
+      "away": 2.15
      },
      "probabilities_pct": {
       "h2h": {
-       "home": 75.3,
-       "away": 24.7
+       "home": 71.3,
+       "away": 28.7
+      },
+      "totals": {
+       "over": 49.3,
+       "under": 50.7
       }
      }
     }
@@ -1230,7 +1292,7 @@
     "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
    ],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 5.5
    }
   },
   {
@@ -1359,15 +1421,19 @@
      ]
     },
     "baseline_model": {
-     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
      "expected_goals_regulation": {
-      "home": 3.07,
+      "home": 3.04,
       "away": 2.78
      },
      "probabilities_pct": {
       "h2h": {
-       "home": 55.0,
-       "away": 45.0
+       "home": 54.6,
+       "away": 45.4
+      },
+      "totals": {
+       "over": 41.4,
+       "under": 58.6
       }
      }
     }
@@ -1376,7 +1442,7 @@
     "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
    ],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 6.5
    }
   },
   {
@@ -1520,15 +1586,19 @@
      ]
     },
     "baseline_model": {
-     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
      "expected_goals_regulation": {
-      "home": 2.57,
-      "away": 3.6
+      "home": 2.64,
+      "away": 3.43
      },
      "probabilities_pct": {
       "h2h": {
-       "home": 34.4,
-       "away": 65.6
+       "home": 38.0,
+       "away": 62.0
+      },
+      "totals": {
+       "over": 45.2,
+       "under": 54.8
       }
      }
     }
@@ -1537,7 +1607,7 @@
     "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
    ],
    "market_lines": {
-    "totals_line": null
+    "totals_line": 6.5
    }
   }
  ],

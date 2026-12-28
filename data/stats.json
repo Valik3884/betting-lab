@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-28T16:23:29+00:00",
+ "updated_at": "2026-12-28T16:35:45+00:00",
  "bank_start": 100,
  "categories": {
   "core": {
-   "total": 0,
-   "open": 0,
-   "open_bets": 0,
+   "total": 4,
+   "open": 4,
+   "open_bets": 1,
    "bets": {
     "n": 0,
     "wins": 0,
@@ -104,13 +104,28 @@
      ]
     }
    },
-   "skip_codes": {},
-   "by_league": {}
+   "skip_codes": {
+    "LOW_CONFIDENCE": 2,
+    "LOW_EDGE": 1
+   },
+   "by_league": {
+    "nba": {
+     "n": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "profit": 0,
+     "roi_pct": null,
+     "avg_odds": null,
+     "hit_rate_pct": null
+    }
+   }
   },
   "test": {
-   "total": 0,
-   "open": 0,
-   "open_bets": 0,
+   "total": 7,
+   "open": 7,
+   "open_bets": 1,
    "bets": {
     "n": 0,
     "wins": 0,
@@ -209,8 +224,24 @@
      ]
     }
    },
-   "skip_codes": {},
-   "by_league": {}
+   "skip_codes": {
+    "LOW_CONFIDENCE": 2,
+    "LOW_EDGE": 1,
+    "SUSPICIOUS_EDGE": 3
+   },
+   "by_league": {
+    "nhl": {
+     "n": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "profit": 0,
+     "roi_pct": null,
+     "avg_odds": null,
+     "hit_rate_pct": null
+    }
+   }
   }
  }
 }

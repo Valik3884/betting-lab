@@ -1,7 +1,7 @@
 {
- "total": 0.196446,
+ "total": 0.279874,
  "days": {
-  "2026-12-28": 0.196446
+  "2026-12-28": 0.279874
  },
  "batches": [
   {
@@ -27,6 +27,14 @@
    "input_tokens": 41946,
    "output_tokens": 8088,
    "cost_usd": 0.082386
+  },
+  {
+   "id": "msgbatch_01TvJeyCAWJVB2mirgLHjo5s",
+   "at": "2026-12-28T16:35:45+00:00",
+   "requests": 11,
+   "input_tokens": 45788,
+   "output_tokens": 7528,
+   "cost_usd": 0.083428
   }
  ]
 }
