@@ -1,0 +1,32 @@
+{
+ "total": 0.196446,
+ "days": {
+  "2026-12-28": 0.196446
+ },
+ "batches": [
+  {
+   "id": "msgbatch_01SAhifAzRwdt3WhSgjXW7wb",
+   "at": "2026-12-28T16:04:27+00:00",
+   "requests": 2,
+   "input_tokens": 5604,
+   "output_tokens": 1346,
+   "cost_usd": 0.012334
+  },
+  {
+   "id": "msgbatch_011wTpV48v2vF4Kv68k3cTrH",
+   "at": "2026-12-28T16:06:12+00:00",
+   "requests": 18,
+   "input_tokens": 48386,
+   "output_tokens": 10668,
+   "cost_usd": 0.101726
+  },
+  {
+   "id": "msgbatch_01356zzf8sRxWuS5NZscXyek",
+   "at": "2026-12-28T16:08:27+00:00",
+   "requests": 14,
+   "input_tokens": 41946,
+   "output_tokens": 8088,
+   "cost_usd": 0.082386
+  }
+ ]
+}

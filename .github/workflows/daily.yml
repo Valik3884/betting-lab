@@ -1,0 +1,78 @@
+name: Щоденний прогін
+
+on:
+  schedule:
+    - cron: "0 16 * * *"   # 18:00 Варшава влітку (UTC+2)
+    - cron: "0 17 * * *"   # 18:00 Варшава взимку (UTC+1); зайвий запуск відсіює lab/gate.py
+  workflow_dispatch:        # ручний запуск кнопкою Run workflow
+  push:
+    branches: [main]
+    paths: ["web/**", "lab/site.py"]   # зміни сторінки — лише перебудувати її, без аналізу
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    outputs:
+      analyze: ${{ steps.gate.outputs.run }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Чи час запускати
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then python -m lab.gate
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "run=true" >> "$GITHUB_OUTPUT"
+          else echo "run=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Закриття, збір, прогноз, журнал
+        if: steps.gate.outputs.run == 'true'
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: python -m lab.run_daily
+
+      - name: Зберегти дані в репозиторій
+        if: always() && steps.gate.outputs.run == 'true'   # навіть при збої — щоб не втратити облік витрат
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Дані $(date -u +%F)"
+          git pull --rebase
+          git push
+
+      - name: Зібрати сторінку
+        if: steps.gate.outputs.run == 'true' || github.event_name != 'schedule'
+        run: python -m lab.site
+      - uses: actions/upload-pages-artifact@v4
+        if: steps.gate.outputs.run == 'true' || github.event_name != 'schedule'
+        with:
+          path: site
+
+  deploy:
+    needs: run
+    if: needs.run.outputs.analyze == 'true' || github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

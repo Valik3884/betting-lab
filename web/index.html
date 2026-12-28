@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Betting Lab — віртуальний тест</title>
+<style>
+:root{
+  color-scheme:light;
+  --page:#f9f9f9;--surface:#ffffff;--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;
+  --border:rgba(11,11,11,.10);--s1:#257de0;--good:#006c10;--bad:#c22f30;--warn:#9a6700;
+  --chip:#efefef;--radius:14px;
+}
+@media (prefers-color-scheme:dark){:root{
+  color-scheme:dark;
+  --page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;
+  --border:rgba(255,255,255,.10);--s1:#338ced;--good:#53c556;--bad:#f07070;--warn:#e0b040;--chip:#262626;
+}}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:env(safe-area-inset-top) 0 calc(24px + env(safe-area-inset-bottom))}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+header{padding:18px 0 8px}
+h1{font-size:21px;margin:0}
+.sub{color:var(--ink2);font-size:13px;margin-top:2px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--page);padding:10px 0;display:flex;gap:6px}
+.tab{flex:1;border:1px solid var(--border);background:var(--surface);color:var(--ink);border-radius:12px;
+  padding:10px 6px;font:600 15px system-ui;cursor:pointer}
+.tab[aria-selected=true]{background:var(--s1);color:#fff;border-color:transparent}
+.tab small{display:block;font-weight:400;font-size:11px;opacity:.85}
+section{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;margin:12px 0}
+h2{font-size:15px;margin:0 0 10px}
+h2 .hint{font-weight:400;color:var(--ink2);font-size:12px;margin-left:6px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+@media(max-width:420px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--page);border-radius:10px;padding:10px;min-width:0;overflow-wrap:anywhere}
+.kpi .l{font-size:12px;color:var(--ink2)}
+.kpi .v{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:12px;color:var(--ink2)}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+th{font-size:12px;color:var(--ink2);font-weight:500;text-align:right;padding:6px 4px;border-bottom:1px solid var(--grid)}
+td{text-align:right;padding:8px 4px;border-bottom:1px solid var(--grid)}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+.best{font-weight:700}
+.note{font-size:12px;color:var(--ink2);margin-top:8px}
+.empty{color:var(--ink2);font-size:14px;padding:6px 0}
+.chart{position:relative;touch-action:pan-y}
+.chart svg{display:block;width:100%;height:200px;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--surface);font-size:12px;border-radius:8px;
+  padding:6px 8px;white-space:nowrap;transform:translate(-50%,-110%);display:none;z-index:2}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.chip{border:1px solid var(--border);background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 12px;font:13px system-ui;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--surface)}
+.m{border-top:1px solid var(--grid);padding:10px 0}
+.m:first-of-type{border-top:0}
+.m summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px}
+.m summary::-webkit-details-marker{display:none}
+.m .t{font-weight:600;font-size:14px}
+.m .meta{font-size:12px;color:var(--ink2)}
+.m .r{text-align:right;font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap}
+.badge{display:inline-block;font-size:11px;font-weight:600;border-radius:6px;padding:1px 6px;margin-right:4px;border:1px solid var(--border)}
+.b-bet{background:var(--s1);color:#fff;border-color:transparent}
+.b-W{color:var(--good)}.b-L{color:var(--bad)}
+.det{font-size:13px;margin-top:8px;background:var(--page);border-radius:10px;padding:10px}
+.det p{margin:6px 0}
+.det .k{color:var(--ink2)}
+.prob{display:grid;grid-template-columns:auto repeat(3,1fr);gap:2px 8px;font-variant-numeric:tabular-nums;margin:6px 0}
+.prob div{text-align:right}.prob div:nth-child(4n+1){text-align:left;color:var(--ink2)}
+.more{width:100%;margin-top:8px;border:1px solid var(--border);background:var(--chip);color:var(--ink);border-radius:10px;padding:10px;font:14px system-ui}
+footer{color:var(--ink2);font-size:12px;text-align:center;margin:18px 0}
+#state{padding:40px 0;text-align:center;color:var(--ink2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Betting Lab</h1>
+    <div class="sub">Віртуальний тест прогнозів на дистанції · без реальних грошей · стартовий банк 100 од.</div>
+    <div class="sub" id="upd"></div>
+  </header>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-cat="core">Core<small>NBA · топ-ліги · теніс</small></button>
+    <button class="tab" role="tab" data-cat="test">Test<small>Бундесліга · NHL · UFC</small></button>
+  </div>
+  <div id="state">Завантаження…</div>
+  <main id="app" hidden>
+    <section>
+      <h2>Віртуальний баланс</h2>
+      <div class="kpis" id="kpis"></div>
+    </section>
+    <section>
+      <h2>Динаміка балансу<span class="hint">після кожної закритої ставки</span></h2>
+      <div class="chart" id="chart"></div>
+    </section>
+    <section>
+      <h2>Точність ймовірностей (Brier)<span class="hint">менше — краще</span></h2>
+      <div id="brier"></div>
+    </section>
+    <section>
+      <h2>За впевненістю</h2>
+      <div id="conf"></div>
+    </section>
+    <section>
+      <h2>За лігами</h2>
+      <div id="leagues"></div>
+    </section>
+    <section>
+      <h2>Чому пропущено</h2>
+      <div id="skips"></div>
+    </section>
+    <section>
+      <h2>Журнал матчів</h2>
+      <div class="chips" id="filters"></div>
+      <div id="list"></div>
+    </section>
+  </main>
+  <footer id="foot"></footer>
+</div>
+<script>
+"use strict";
+const TZ = "Europe/Warsaw";
+const SKIP = {LOW_DATA:"мало даних", ODDS_RANGE:"коефіцієнт поза 1.35–3.50", LOW_CONFIDENCE:"низька впевненість",
+  LOW_EDGE:"перевага менше 3.5%", SUSPICIOUS_EDGE:"підозріло велика перевага", LATE:"відповідь після старту", NO_ODDS:"немає коефіцієнтів"};
+const RES = {W:"виграш", L:"програш", P:"повернення", V:"матч скасовано", "-":"без ставки"};
+const OUT = {home:"господарі", away:"гості", draw:"нічия", over:"більше", under:"менше",
+  player_a:"гравець A", player_b:"гравець B", fighter_a:"боєць A", fighter_b:"боєць B"};
+let DATA = null, CAT = "core", FILTER = "all", SHOWN = 30;
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = (v, d=2) => (v === null || v === undefined || v === "" || isNaN(v)) ? "—" : Number(v).toFixed(d);
+const sign = v => v > 0 ? "+" : "";
+const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
+const fmtDate = iso => iso ? new Date(iso).toLocaleString("uk-UA", {timeZone:TZ, day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"}) : "";
+
+async function load(){
+  try{
+    const v = Date.now();
+    const [s, j] = await Promise.all([fetch("stats.json?v="+v), fetch("journal.json?v="+v)]);
+    if(!s.ok || !j.ok) throw new Error("HTTP " + s.status + "/" + j.status);
+    DATA = {stats: await s.json(), rows: await j.json()};
+  }catch(e){
+    document.getElementById("state").textContent = "Не вдалося завантажити дані (" + e.message + "). Спробуйте оновити сторінку.";
+    return;
+  }
+  const h = location.hash.slice(1);
+  CAT = ["core","test"].includes(h) ? h : (localStorage.getItem("cat") || "core");
+  document.getElementById("state").hidden = true;
+  document.getElementById("app").hidden = false;
+  const b = DATA.stats.budget || {};
+  document.getElementById("upd").textContent = "Оновлено: " + fmtDate(DATA.stats.updated_at) + (b.last_run ? " · останній запуск " + fmtDate(b.last_run) : "");
+  document.getElementById("foot").textContent = `Бюджет ШІ: $${num(b.ai_spent_total,2)} з $${num(b.ai_cap_total,2)} · кредити Odds API цього місяця: ${b.odds_credits_month ?? "—"} з ${b.odds_cap_month ?? "—"}`;
+  render();
+}
+
+function render(){
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t.dataset.cat === CAT));
+  const c = DATA.stats.categories[CAT];
+  const rows = DATA.rows.filter(r => r.category === CAT);
+  kpis(c); chart(rows); brier(c); conf(c); leagues(c); skips(c); list(rows);
+}
+
+function kpis(c){
+  const b = c.bets, bank = 100 + (b.profit || 0);
+  const tiles = [
+    ["Баланс", num(bank,2) + " од.", `<span class="${cls(b.profit)}">${sign(b.profit)}${num(b.profit,2)} од.</span>`],
+    ["ROI", b.roi_pct === null ? "—" : `<span class="${cls(b.roi_pct)}">${sign(b.roi_pct)}${num(b.roi_pct,1)}%</span>`, `поставлено ${num(b.staked,2)} од.`],
+    ["Закрито ставок", b.n, `${b.wins} В · ${b.losses} П · ${b.pushes} пов.`],
+    ["Влучність", b.hit_rate_pct === null ? "—" : num(b.hit_rate_pct,1) + "%", "частка виграшів"],
+    ["Сер. коефіцієнт", num(b.avg_odds,2), "медіана ринку"],
+    ["У грі", c.open_bets, `усього записів ${c.total}`],
+  ];
+  document.getElementById("kpis").innerHTML = tiles.map(([l,v,d]) => `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="d">${d}</div></div>`).join("");
+}
+
+function chart(rows){
+  const el = document.getElementById("chart");
+  const bets = rows.filter(r => r.decision === "BET" && ["W","L","P"].includes(r.result))
+    .sort((a,b) => (a.settled_at+a.start).localeCompare(b.settled_at+b.start));
+  if(!bets.length){ el.innerHTML = '<div class="empty">Ще немає закритих ставок — графік з’явиться після першої.</div>'; return; }
+  let bal = 100; const pts = [{bal:100, r:null}];
+  bets.forEach(r => { bal += Number(r.pnl); pts.push({bal, r}); });
+  const W = Math.max(el.clientWidth, 260), H = 200, pl = 40, pr = 10, pt = 10, pb = 22;
+  const vals = pts.map(p => p.bal); let lo = Math.min(...vals, 100), hi = Math.max(...vals, 100);
+  const pad = Math.max((hi - lo) * 0.15, 1); lo -= pad; hi += pad;
+  const x = i => pl + (W - pl - pr) * (pts.length === 1 ? 0 : i / (pts.length - 1));
+  const y = v => pt + (H - pt - pb) * (1 - (v - lo) / (hi - lo));
+  const ticks = [lo + pad, (lo + hi) / 2, hi - pad];
+  const grid = ticks.map(t => `<line x1="${pl}" x2="${W-pr}" y1="${y(t)}" y2="${y(t)}" stroke="var(--grid)" stroke-width="1"/>
+    <text x="${pl-6}" y="${y(t)+4}" text-anchor="end" font-size="11" fill="var(--ink2)">${t.toFixed(1)}</text>`).join("");
+  const line = pts.map((p,i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p.bal).toFixed(1)}`).join("");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Баланс від 100 до ${bal.toFixed(2)} одиниць за ${bets.length} ставок">
+    ${grid}
+    <line x1="${pl}" x2="${W-pr}" y1="${y(100)}" y2="${y(100)}" stroke="var(--axis)" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="${W-pr}" y="${y(100)-5}" text-anchor="end" font-size="11" fill="var(--ink2)">старт 100</text>
+    <path d="${line}" fill="none" stroke="var(--s1)" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+    <line id="cx" y1="${pt}" y2="${H-pb}" stroke="var(--axis)" stroke-width="1" visibility="hidden"/>
+    <circle id="cd" r="5" fill="var(--s1)" stroke="var(--surface)" stroke-width="2" visibility="hidden"/>
+    <text x="${pl}" y="${H-6}" font-size="11" fill="var(--ink2)">старт</text>
+    <text x="${W-pr}" y="${H-6}" text-anchor="end" font-size="11" fill="var(--ink2)">ставка ${bets.length}</text>
+  </svg><div class="tip" id="tip"></div>`;
+  const svg = el.querySelector("svg"), tip = el.querySelector("#tip"), cx = el.querySelector("#cx"), cd = el.querySelector("#cd");
+  const move = ev => {
+    const rect = svg.getBoundingClientRect(), px = (ev.touches ? ev.touches[0].clientX : ev.clientX) - rect.left;
+    const vx = px / rect.width * W;
+    let i = Math.round((vx - pl) / (W - pl - pr) * (pts.length - 1)); i = Math.max(0, Math.min(pts.length - 1, i));
+    const p = pts[i];
+    cx.setAttribute("x1", x(i)); cx.setAttribute("x2", x(i)); cx.setAttribute("visibility","visible");
+    cd.setAttribute("cx", x(i)); cd.setAttribute("cy", y(p.bal)); cd.setAttribute("visibility","visible");
+    tip.style.display = "block"; tip.style.left = (x(i) / W * rect.width) + "px"; tip.style.top = (y(p.bal) / H * rect.height) + "px";
+    tip.innerHTML = p.r ? `${esc(p.r.match)}<br>${RES[p.r.result]} ${sign(+p.r.pnl)}${num(p.r.pnl,2)} · баланс <b>${p.bal.toFixed(2)}</b>` : "Старт · 100 од.";
+  };
+  const hide = () => { tip.style.display = "none"; cx.setAttribute("visibility","hidden"); cd.setAttribute("visibility","hidden"); };
+  svg.addEventListener("pointermove", move); svg.addEventListener("touchmove", move, {passive:true});
+  svg.addEventListener("pointerleave", hide); svg.addEventListener("touchend", () => setTimeout(hide, 1500));
+}
+
+function brier(c){
+  const s = c.brier_same, el = document.getElementById("brier");
+  if(!s || !s.n){ el.innerHTML = '<div class="empty">Ще немає закритих матчів з оцінками ШІ, бази й ринку.</div>'; return; }
+  const src = [["ШІ (Claude)","model"],["База (код)","baseline"],["Ринок","market"]];
+  const cell = mk => { const v = src.map(([,k]) => s[k][mk][0]).filter(v => v !== null); return Math.min(...v); };
+  const bh = cell("h2h"), bt = cell("totals");
+  el.innerHTML = `<table><tr><th>Джерело</th><th>Результат</th><th>Тотал</th></tr>` +
+    src.map(([n,k]) => { const h = s[k].h2h, t = s[k].totals;
+      return `<tr><td>${n}</td><td class="${h[0]===bh?"best":""}">${num(h[0],3)} <small>(${h[1]})</small></td><td class="${t[0]===bt?"best":""}">${num(t[0],3)} <small>(${t[1]})</small></td></tr>`; }).join("") +
+    `</table><div class="note">Порівняння на тих самих ${s.n} матчах. У дужках — кількість матчів. Ринок — ймовірності букмекерів без маржі; щоб мати перевагу, ШІ має з часом бути не гіршим за нього. Орієнтир «монетки»: тотал 0.25.</div>`;
+}
+
+function betRow(n, b){
+  return `<tr><td>${n}</td><td>${b.n}</td><td>${b.wins}–${b.losses}${b.pushes?"–"+b.pushes:""}</td><td class="${cls(b.profit)}">${sign(b.profit)}${num(b.profit,2)}</td><td class="${cls(b.roi_pct)}">${b.roi_pct===null?"—":sign(b.roi_pct)+num(b.roi_pct,1)+"%"}</td></tr>`;
+}
+const betHead = first => `<table><tr><th>${first}</th><th>Ставок</th><th>В–П</th><th>Прибуток</th><th>ROI</th></tr>`;
+
+function conf(c){
+  document.getElementById("conf").innerHTML = betHead("Впевненість") + betRow("5–6", c.bets_conf_5_6) + betRow("7–10", c.bets_conf_7_10) +
+    `</table><div class="note">Поріг знижено до 5 на тестовий період. Якщо 5–6 стабільно гірші за 7+, поріг повернемо до 7.</div>`;
+}
+
+function leagues(c){
+  const L = Object.entries(c.by_league || {}).filter(([,b]) => b.n);
+  const names = {}; DATA.rows.forEach(r => names[r.league] = r.competition);
+  document.getElementById("leagues").innerHTML = L.length ? betHead("Ліга") + L.map(([k,b]) => betRow(esc(names[k]||k), b)).join("") + "</table>"
+    : '<div class="empty">Ще немає закритих ставок.</div>';
+}
+
+function skips(c){
+  const e = Object.entries(c.skip_codes || {}).sort((a,b) => b[1]-a[1]);
+  document.getElementById("skips").innerHTML = e.length ? `<table><tr><th>Причина</th><th>Матчів</th></tr>` +
+    e.map(([k,v]) => `<tr><td>${esc(SKIP[k]||k)}</td><td>${v}</td></tr>`).join("") + "</table>" : '<div class="empty">Пропусків ще немає.</div>';
+}
+
+const FILTERS = [["all","Усі"],["bet","Ставки"],["open","Відкриті"],["skip","Пропуски"]];
+function list(rows){
+  document.getElementById("filters").innerHTML = FILTERS.map(([k,n]) => `<button class="chip" data-f="${k}" aria-pressed="${FILTER===k}">${n}</button>`).join("");
+  const f = rows.filter(r => FILTER==="all" || (FILTER==="bet" && r.decision==="BET") || (FILTER==="open" && r.status==="open") || (FILTER==="skip" && r.decision==="SKIP"))
+    .sort((a,b) => b.start.localeCompare(a.start));
+  const el = document.getElementById("list");
+  if(!f.length){ el.innerHTML = '<div class="empty">Тут поки порожньо.</div>'; return; }
+  el.innerHTML = f.slice(0, SHOWN).map(item).join("") + (f.length > SHOWN ? `<button class="more" id="more">Показати ще (${f.length - SHOWN})</button>` : "");
+}
+
+function probTable(r){
+  let m = {}, b = {}, k = {};
+  try{ m = JSON.parse(r.probs_json || "{}"); b = JSON.parse(r.baseline_json || "{}"); k = JSON.parse(r.market_novig_json || "{}"); }catch(e){}
+  if(!m.h2h) return "";
+  let html = '<div class="prob"><div></div><div><b>ШІ</b></div><div><b>База</b></div><div><b>Ринок</b></div>';
+  const mt = k.totals ? [k.totals.Over, k.totals.Under] : [];
+  Object.keys(m.h2h).forEach(o => {
+    html += `<div>${OUT[o]||o}</div><div>${num(m.h2h[o],1)}</div><div>${b.h2h ? num(b.h2h[o],1) : "—"}</div><div>${marketPct(k.h2h, o, r)}</div>`;
+  });
+  if(m.totals) ["over","under"].forEach((o,i) => {
+    html += `<div>${OUT[o]} ${esc(r.totals_line)}</div><div>${num(m.totals[o],1)}</div><div>${b.totals ? num(b.totals[o],1) : "—"}</div><div>${mt.length ? num(mt[i]*100,1) : "—"}</div>`;
+  });
+  return html + "</div>";
+}
+function marketPct(h, o, r){
+  if(!h) return "—";
+  if(o === "draw") return h.Draw !== undefined ? num(h.Draw*100,1) : "—";
+  const names = Object.keys(h).filter(n => n !== "Draw");
+  const [home, away] = (r.match.includes(" @ ") ? r.match.split(" @ ").reverse() : r.match.split(" vs "));
+  const target = (o === "home" || o.endsWith("_a")) ? home : away;
+  const n = names.find(n => n === target) || names.find(n => target && (n.includes(target) || target.includes(n)));
+  return n ? num(h[n]*100,1) : "—";
+}
+
+function item(r){
+  const bet = r.decision === "BET";
+  const right = bet ? (r.status === "open" ? `у грі<br><small>${num(r.stake_pct,2)} од.</small>`
+      : `<span class="b-${r.result}">${RES[r.result]||r.result}</span><br><small class="${cls(+r.pnl)}">${sign(+r.pnl)}${num(r.pnl,2)} од.</small>`)
+    : `<small>${esc(SKIP[r.skip_code] || r.skip_code)}</small>${r.score ? `<br><small>${esc(r.score)}</small>` : ""}`;
+  const pick = bet ? `<b>${esc(r.pick)}</b> @ ${num(r.market_odds,2)} · перевага ${num(r.edge_pct,1)}% · ` : "";
+  return `<details class="m"><summary>
+      <div><div class="t">${bet?'<span class="badge b-bet">СТАВКА</span>':''}${esc(r.match)}</div>
+      <div class="meta">${fmtDate(r.start)} · ${esc(r.competition)}${r.confidence?` · впевненість ${esc(r.confidence)}/10`:""}</div></div>
+      <div class="r">${right}</div></summary>
+    <div class="det">
+      ${bet ? `<p>${pick}ставка ${num(r.stake_pct,2)} од. · справедливий коеф. ${num(r.fair_odds,2)}${r.best_odds?` · найкращий ${num(r.best_odds,2)}`:""}</p>` : ""}
+      ${r.skip_reason ? `<p><span class="k">Причина пропуску:</span> ${esc(r.skip_reason)}</p>` : ""}
+      ${r.score ? `<p><span class="k">Рахунок:</span> ${esc(r.score)}${r.winner?` · переміг ${esc(r.winner)}`:""}</p>` : ""}
+      ${probTable(r)}
+      ${r.data_quality ? `<p><span class="k">Якість даних:</span> ${esc(r.data_quality)}/10</p>` : ""}
+      ${r.summary ? `<p><span class="k">Висновок:</span> ${esc(r.summary)}</p>` : ""}
+      ${r.adjustment ? `<p><span class="k">Корекція бази:</span> ${esc(r.adjustment)}</p>` : ""}
+      ${r.risk ? `<p><span class="k">Адвокат диявола:</span> ${esc(r.risk)}</p>` : ""}
+    </div></details>`;
+}
+
+document.querySelector(".tabs").addEventListener("click", e => {
+  const t = e.target.closest(".tab"); if(!t || !DATA) return;
+  CAT = t.dataset.cat; localStorage.setItem("cat", CAT); history.replaceState(null, "", "#" + CAT); SHOWN = 30; render();
+});
+document.getElementById("filters").addEventListener("click", e => {
+  const c = e.target.closest(".chip"); if(!c) return; FILTER = c.dataset.f; SHOWN = 30;
+  list(DATA.rows.filter(r => r.category === CAT));
+});
+document.getElementById("list").addEventListener("click", e => {
+  if(e.target.id === "more"){ SHOWN += 30; list(DATA.rows.filter(r => r.category === CAT)); }
+});
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => DATA && chart(DATA.rows.filter(r => r.category === CAT)), 200); });
+load();
+</script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+{
+ "updated_at": "2026-12-28T16:23:29+00:00",
+ "bank_start": 100,
+ "categories": {
+  "core": {
+   "total": 0,
+   "open": 0,
+   "open_bets": 0,
+   "bets": {
+    "n": 0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "staked": 0,
+    "profit": 0,
+    "roi_pct": null,
+    "avg_odds": null,
+    "hit_rate_pct": null
+   },
+   "bets_conf_5_6": {
+    "n": 0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "staked": 0,
+    "profit": 0,
+    "roi_pct": null,
+    "avg_odds": null,
+    "hit_rate_pct": null
+   },
+   "bets_conf_7_10": {
+    "n": 0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "staked": 0,
+    "profit": 0,
+    "roi_pct": null,
+    "avg_odds": null,
+    "hit_rate_pct": null
+   },
+   "brier": {
+    "model": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    },
+    "baseline": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    },
+    "market": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    }
+   },
+   "brier_same": {
+    "n": 0,
+    "model": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    },
+    "baseline": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    },
+    "market": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    }
+   },
+   "skip_codes": {},
+   "by_league": {}
+  },
+  "test": {
+   "total": 0,
+   "open": 0,
+   "open_bets": 0,
+   "bets": {
+    "n": 0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "staked": 0,
+    "profit": 0,
+    "roi_pct": null,
+    "avg_odds": null,
+    "hit_rate_pct": null
+   },
+   "bets_conf_5_6": {
+    "n": 0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "staked": 0,
+    "profit": 0,
+    "roi_pct": null,
+    "avg_odds": null,
+    "hit_rate_pct": null
+   },
+   "bets_conf_7_10": {
+    "n": 0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "staked": 0,
+    "profit": 0,
+    "roi_pct": null,
+    "avg_odds": null,
+    "hit_rate_pct": null
+   },
+   "brier": {
+    "model": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    },
+    "baseline": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    },
+    "market": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    }
+   },
+   "brier_same": {
+    "n": 0,
+    "model": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    },
+    "baseline": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    },
+    "market": {
+     "h2h": [
+      null,
+      0
+     ],
+     "totals": [
+      null,
+      0
+     ]
+    }
+   },
+   "skip_codes": {},
+   "by_league": {}
+  }
+ }
+}

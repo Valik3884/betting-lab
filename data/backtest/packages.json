@@ -1,0 +1,1772 @@
+[
+ {
+  "id": "fb-401879200",
+  "sport": "Football",
+  "competition": "АПЛ",
+  "start": "2026-12-19T17:30:00+00:00",
+  "match": "Liverpool vs Tottenham Hotspur",
+  "data": {
+   "home": {
+    "team": "Liverpool",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "goals_for": 1.7,
+     "goals_against": 1.0,
+     "shots_on_target_for": 6.3,
+     "shots_on_target_against": 4.5,
+     "shots_for": 20.5,
+     "shots_against": 14.7,
+     "matches": [
+      "2026-11-08 @ Crystal Palace 3-1 | удари 20-19, у площину 8-7, володіння 46.9%",
+      "2026-11-22 vs Manchester United 4-0 | удари 28-10, у площину 11-3, володіння 63.8%",
+      "2026-11-29 @ Everton 1-1 | удари 21-14, у площину 3-4, володіння 63.9%",
+      "2026-12-02 vs Sunderland 2-1 | удари 27-10, у площину 7-2, володіння 69.3%",
+      "2026-12-05 @ Chelsea 0-3 | удари 9-23, у площину 2-10, володіння 46.1%",
+      "2026-12-12 vs Leeds United 0-0 | удари 18-12, у площину 7-1, володіння 51.4%"
+     ]
+    },
+    "rest_days": 7
+   },
+   "away": {
+    "team": "Tottenham Hotspur",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "goals_for": 1.0,
+     "goals_against": 0.8,
+     "shots_on_target_for": 4.7,
+     "shots_on_target_against": 3.5,
+     "shots_for": 13.5,
+     "shots_against": 10.7,
+     "matches": [
+      "2026-11-07 @ Leeds United 0-1 | удари 7-16, у площину 4-4, володіння 60.8%",
+      "2026-11-21 vs Ipswich Town 2-0 | удари 18-11, у площину 9-3, володіння 62.7%",
+      "2026-11-29 @ Sunderland 2-0 | удари 10-7, у площину 4-1, володіння 76.3%",
+      "2026-12-03 vs Fulham 1-1 | удари 12-9, у площину 1-4, володіння 56.6%",
+      "2026-12-06 vs Arsenal 1-1 | удари 13-10, у площину 4-4, володіння 38.9%",
+      "2026-12-14 @ Hull City 0-2 | удари 21-11, у площину 6-5, володіння 79.6%"
+     ]
+    },
+    "rest_days": 5
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Liverpool": 1.81,
+     "Draw": 4.01,
+     "Tottenham Hotspur": 3.86
+    },
+    "novig": {
+     "Liverpool": 0.52075644359812,
+     "Draw": 0.235054654092917,
+     "Tottenham Hotspur": 0.24418890230896304
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 1.4,
+     "Under": 2.82
+    },
+    "novig": {
+     "Over": 0.6682464454976303,
+     "Under": 0.3317535545023697
+    }
+   }
+  }
+ },
+ {
+  "id": "fb-401879198",
+  "sport": "Football",
+  "competition": "АПЛ",
+  "start": "2026-12-20T14:00:00+00:00",
+  "match": "Nottingham Forest vs Everton",
+  "data": {
+   "home": {
+    "team": "Nottingham Forest",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "goals_for": 1.5,
+     "goals_against": 1.3,
+     "shots_on_target_for": 4.0,
+     "shots_on_target_against": 4.0,
+     "shots_for": 13.0,
+     "shots_against": 14.3,
+     "matches": [
+      "2026-11-07 vs Manchester City 3-1 | удари 11-12, у площину 5-4, володіння 22%",
+      "2026-11-21 @ AFC Bournemouth 0-2 | удари 18-19, у площину 1-7, володіння 48.9%",
+      "2026-11-27 vs Chelsea 3-2 | удари 10-9, у площину 7-3, володіння 35.2%",
+      "2026-12-02 @ Hull City 1-1 | удари 12-17, у площину 4-6, володіння 62.8%",
+      "2026-12-05 vs Brighton & Hove Albion 0-0 | удари 14-16, у площину 2-1, володіння 36.3%",
+      "2026-12-13 @ Sunderland 2-2 | удари 13-13, у площину 5-3, володіння 56.7%"
+     ]
+    },
+    "rest_days": 7
+   },
+   "away": {
+    "team": "Everton",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "goals_for": 1.3,
+     "goals_against": 2.0,
+     "shots_on_target_for": 4.2,
+     "shots_on_target_against": 5.0,
+     "shots_for": 13.5,
+     "shots_against": 17.3,
+     "matches": [
+      "2026-11-06 vs Coventry City 3-1 | удари 16-15, у площину 7-4, володіння 49.8%",
+      "2026-11-23 @ Brentford 0-4 | удари 4-21, у площину 2-7, володіння 27.9%",
+      "2026-11-29 vs Liverpool 1-1 | удари 14-21, у площину 4-3, володіння 36.1%",
+      "2026-12-02 @ Aston Villa 1-2 | удари 14-14, у площину 3-4, володіння 43.6%",
+      "2026-12-06 vs Fulham 2-2 | удари 20-15, у площину 6-6, володіння 48.8%",
+      "2026-12-13 @ Brighton & Hove Albion 1-2 | удари 13-18, у площину 3-6, володіння 54.3%"
+     ]
+    },
+    "rest_days": 7
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Nottingham Forest": 2.36,
+     "Draw": 3.2,
+     "Everton": 3.1
+    },
+    "novig": {
+     "Nottingham Forest": 0.40019364208487984,
+     "Draw": 0.2951428110375989,
+     "Everton": 0.3046635468775214
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 2.07,
+     "Under": 1.7
+    },
+    "novig": {
+     "Over": 0.4509283819628647,
+     "Under": 0.5490716180371352
+    }
+   }
+  }
+ },
+ {
+  "id": "fb-401878738",
+  "sport": "Football",
+  "competition": "АПЛ",
+  "start": "2026-12-20T14:00:00+00:00",
+  "match": "Sunderland vs Crystal Palace",
+  "data": {
+   "home": {
+    "team": "Sunderland",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "goals_for": 0.8,
+     "goals_against": 1.0,
+     "shots_on_target_for": 2.0,
+     "shots_on_target_against": 5.2,
+     "shots_for": 8.5,
+     "shots_against": 16.5,
+     "matches": [
+      "2026-11-08 vs Chelsea 1-0 | удари 9-10, у площину 2-4, володіння 31.3%",
+      "2026-11-21 @ Aston Villa 0-0 | удари 7-19, у площину 1-7, володіння 27.5%",
+      "2026-11-29 vs Tottenham Hotspur 0-2 | удари 7-10, у площину 1-4, володіння 23.7%",
+      "2026-12-02 @ Liverpool 1-2 | удари 10-27, у площину 2-7, володіння 30.7%",
+      "2026-12-06 @ Newcastle United 1-0 | удари 5-20, у площину 3-4, володіння 31%",
+      "2026-12-13 vs Nottingham Forest 2-2 | удари 13-13, у площину 3-5, володіння 43.3%"
+     ]
+    },
+    "rest_days": 7
+   },
+   "away": {
+    "team": "Crystal Palace",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "goals_for": 1.8,
+     "goals_against": 2.5,
+     "shots_on_target_for": 4.3,
+     "shots_on_target_against": 7.5,
+     "shots_for": 10.8,
+     "shots_against": 18.8,
+     "matches": [
+      "2026-11-08 vs Liverpool 1-3 | удари 19-20, у площину 7-8, володіння 53.1%",
+      "2026-11-21 @ Coventry City 2-3 | удари 14-11, у площину 5-7, володіння 58.3%",
+      "2026-11-29 vs Hull City 2-3 | удари 9-11, у площину 4-5, володіння 67%",
+      "2026-12-02 @ Chelsea 1-2 | удари 9-24, у площину 2-10, володіння 26.8%",
+      "2026-12-05 @ Aston Villa 3-3 | удари 5-22, у площину 4-7, володіння 32.3%",
+      "2026-12-13 vs Manchester United 2-1 | удари 9-25, у площину 4-8, володіння 36%"
+     ]
+    },
+    "rest_days": 7
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Sunderland": 2.56,
+     "Draw": 3.07,
+     "Crystal Palace": 2.9
+    },
+    "novig": {
+     "Sunderland": 0.3681024716573914,
+     "Draw": 0.3069518981898769,
+     "Crystal Palace": 0.32494563015273176
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 2.21,
+     "Under": 1.63
+    },
+    "novig": {
+     "Over": 0.4244791666666667,
+     "Under": 0.5755208333333334
+    }
+   }
+  }
+ },
+ {
+  "id": "fb-401879204",
+  "sport": "Football",
+  "competition": "АПЛ",
+  "start": "2026-12-20T16:30:00+00:00",
+  "match": "Arsenal vs Manchester United",
+  "data": {
+   "home": {
+    "team": "Arsenal",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 4,
+     "l": 0,
+     "goals_for": 1.8,
+     "goals_against": 1.2,
+     "shots_on_target_for": 6.2,
+     "shots_on_target_against": 3.5,
+     "shots_for": 14.5,
+     "shots_against": 13.0,
+     "matches": [
+      "2026-11-07 vs Hull City 1-0 | удари 21-7, у площину 10-2, володіння 66.9%",
+      "2026-11-21 @ Newcastle United 2-2 | удари 13-12, у площину 4-3, володіння 66.4%",
+      "2026-11-29 vs Manchester City 2-2 | удари 13-15, у площину 5-5, володіння 55.8%",
+      "2026-12-02 @ Brentford 1-1 | удари 17-13, у площину 6-4, володіння 50%",
+      "2026-12-06 @ Tottenham Hotspur 1-1 | удари 10-13, у площину 4-4, володіння 61.1%",
+      "2026-12-13 vs AFC Bournemouth 4-1 | удари 13-18, у площину 8-3, володіння 53.9%"
+     ]
+    },
+    "rest_days": 7
+   },
+   "away": {
+    "team": "Manchester United",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "goals_for": 1.5,
+     "goals_against": 2.8,
+     "shots_on_target_for": 6.8,
+     "shots_on_target_against": 6.0,
+     "shots_for": 20.5,
+     "shots_against": 13.8,
+     "matches": [
+      "2026-11-08 vs Aston Villa 4-4 | удари 26-12, у площину 9-6, володіння 55.7%",
+      "2026-11-22 @ Liverpool 0-4 | удари 10-28, у площину 3-11, володіння 36.2%",
+      "2026-11-28 vs Brentford 0-4 | удари 25-12, у площину 8-4, володіння 59.2%",
+      "2026-12-02 @ Newcastle United 1-2 | удари 13-12, у площину 3-5, володіння 59.9%",
+      "2026-12-05 vs Coventry City 3-1 | удари 24-10, у площину 10-6, володіння 56.5%",
+      "2026-12-13 @ Crystal Palace 1-2 | удари 25-9, у площину 8-4, володіння 64%"
+     ]
+    },
+    "rest_days": 7
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Arsenal": 1.39,
+     "Draw": 5.33,
+     "Manchester United": 6.59
+    },
+    "novig": {
+     "Arsenal": 0.6794800119937711,
+     "Draw": 0.1772002282685444,
+     "Manchester United": 0.14331975973768463
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 1.4,
+     "Under": 2.82
+    },
+    "novig": {
+     "Over": 0.6682464454976303,
+     "Under": 0.3317535545023697
+    }
+   }
+  }
+ },
+ {
+  "id": "fb-401879202",
+  "sport": "Football",
+  "competition": "АПЛ",
+  "start": "2026-12-21T20:00:00+00:00",
+  "match": "Chelsea vs Aston Villa",
+  "data": {
+   "home": {
+    "team": "Chelsea",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "goals_for": 1.8,
+     "goals_against": 2.0,
+     "shots_on_target_for": 5.5,
+     "shots_on_target_against": 4.5,
+     "shots_for": 14.5,
+     "shots_against": 12.2,
+     "matches": [
+      "2026-11-08 @ Sunderland 0-1 | удари 10-9, у площину 4-2, володіння 68.7%",
+      "2026-11-21 vs Leeds United 1-4 | удари 14-21, у площину 3-8, володіння 57.1%",
+      "2026-11-27 @ Nottingham Forest 2-3 | удари 9-10, у площину 3-7, володіння 64.8%",
+      "2026-12-02 vs Crystal Palace 2-1 | удари 24-9, у площину 10-2, володіння 73.2%",
+      "2026-12-05 vs Liverpool 3-0 | удари 23-9, у площину 10-2, володіння 53.9%",
+      "2026-12-12 @ Manchester City 3-3 | удари 7-15, у площину 3-6, володіння 32.1%"
+     ]
+    },
+    "rest_days": 9
+   },
+   "away": {
+    "team": "Aston Villa",
+    "table": null,
+    "matches_played": 15,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 4,
+     "l": 0,
+     "goals_for": 2.8,
+     "goals_against": 1.7,
+     "shots_on_target_for": 6.7,
+     "shots_on_target_against": 3.7,
+     "shots_for": 17.5,
+     "shots_against": 13.3,
+     "matches": [
+      "2026-11-08 @ Manchester United 4-4 | удари 12-26, у площину 6-9, володіння 44.3%",
+      "2026-11-21 vs Sunderland 0-0 | удари 19-7, у площину 7-1, володіння 72.5%",
+      "2026-11-28 @ Ipswich Town 2-2 | удари 21-14, у площину 8-5, володіння 66.1%",
+      "2026-12-02 vs Everton 2-1 | удари 14-14, у площину 4-3, володіння 56.4%",
+      "2026-12-05 vs Crystal Palace 3-3 | удари 22-5, у площину 7-4, володіння 67.7%",
+      "2026-12-13 @ Coventry City 6-0 | удари 17-14, у площину 8-0, володіння 46.2%"
+     ]
+    },
+    "rest_days": 8
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Chelsea": 2.01,
+     "Draw": 3.71,
+     "Aston Villa": 3.4
+    },
+    "novig": {
+     "Chelsea": 0.46883304652277824,
+     "Draw": 0.2540038877387558,
+     "Aston Villa": 0.27716306573846594
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 1.54,
+     "Under": 2.39
+    },
+    "novig": {
+     "Over": 0.6081424936386769,
+     "Under": 0.39185750636132316
+    }
+   }
+  }
+ },
+ {
+  "id": "fb-401882759",
+  "sport": "Football",
+  "competition": "Ла Ліга",
+  "start": "2026-12-20T13:00:00+00:00",
+  "match": "Rayo Vallecano vs Málaga",
+  "data": {
+   "home": {
+    "team": "Rayo Vallecano",
+    "table": null,
+    "matches_played": 16,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "goals_for": 0.5,
+     "goals_against": 1.7,
+     "shots_on_target_for": 4.5,
+     "shots_on_target_against": 4.5,
+     "shots_for": 16.2,
+     "shots_against": 14.7,
+     "matches": [
+      "2026-11-08 @ Real Sociedad 0-1 | удари 11-17, у площину 3-3, володіння 49.2%",
+      "2026-11-21 vs Valencia 0-1 | удари 21-11, у площину 5-2, володіння 63.9%",
+      "2026-11-28 @ Real Betis 1-0 | удари 13-14, у площину 4-5, володіння 45.3%",
+      "2026-12-05 vs Levante 2-1 | удари 24-14, у площину 7-4, володіння 44.8%",
+      "2026-12-09 vs Athletic Club 0-5 | удари 15-9, у площину 6-6, володіння 49.9%",
+      "2026-12-12 @ Villarreal 0-2 | удари 13-23, у площину 2-7, володіння 34.1%"
+     ]
+    },
+    "rest_days": 8
+   },
+   "away": {
+    "team": "Málaga",
+    "table": null,
+    "matches_played": 16,
+    "last6": {
+     "n": 6,
+     "w": 0,
+     "d": 0,
+     "l": 6,
+     "goals_for": 1.0,
+     "goals_against": 3.5,
+     "shots_on_target_for": 3.3,
+     "shots_on_target_against": 7.3,
+     "shots_for": 10.8,
+     "shots_against": 18.0,
+     "matches": [
+      "2026-10-31 @ Real Betis 1-2 | удари 10-23, у площину 4-6, володіння 41.3%",
+      "2026-11-07 vs Racing Santander 1-2 | удари 16-21, у площину 8-7, володіння 46.4%",
+      "2026-11-22 @ Osasuna 0-1 | удари 5-11, у площину 0-2, володіння 52.8%",
+      "2026-11-28 vs Athletic Club 3-4 | удари 18-15, у площину 5-8, володіння 50.6%",
+      "2026-12-07 @ Sevilla 1-6 | удари 9-17, у площину 1-9, володіння 49.1%",
+      "2026-12-12 vs Barcelona 0-6 | удари 7-21, у площину 2-12, володіння 19.8%"
+     ]
+    },
+    "rest_days": 8
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Rayo Vallecano": 1.49,
+     "Draw": 4.45,
+     "Málaga": 5.94
+    },
+    "novig": {
+     "Rayo Vallecano": 0.6306469660567685,
+     "Draw": 0.21116044481451351,
+     "Málaga": 0.158192589128718
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 1.58,
+     "Under": 2.29
+    },
+    "novig": {
+     "Over": 0.5917312661498708,
+     "Under": 0.40826873385012924
+    }
+   }
+  }
+ },
+ {
+  "id": "fb-401882764",
+  "sport": "Football",
+  "competition": "Ла Ліга",
+  "start": "2026-12-20T15:15:00+00:00",
+  "match": "Celta Vigo vs Atlético Madrid",
+  "data": {
+   "home": {
+    "team": "Celta Vigo",
+    "table": null,
+    "matches_played": 16,
+    "last6": {
+     "n": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "goals_for": 0.7,
+     "goals_against": 2.0,
+     "shots_on_target_for": 4.0,
+     "shots_on_target_against": 4.8,
+     "shots_for": 12.3,
+     "shots_against": 15.2,
+     "matches": [
+      "2026-10-31 @ Rayo Vallecano 0-3 | удари 11-14, у площину 0-8, володіння 47.4%",
+      "2026-11-08 vs Levante 0-0 | удари 23-6, у площину 8-0, володіння 58.7%",
+      "2026-11-21 @ Real Madrid 1-2 | удари 8-24, у площину 4-7, володіння 36.5%",
+      "2026-11-29 vs Villarreal 1-2 | удари 11-5, у площину 3-2, володіння 59%",
+      "2026-12-05 @ Barcelona 1-4 | удари 8-21, у площину 5-6, володіння 36.1%",
+      "2026-12-14 @ Espanyol 1-1 | удари 13-21, у площину 4-6, володіння 47.2%"
+     ]
+    },
+    "rest_days": 6
+   },
+   "away": {
+    "team": "Atlético Madrid",
+    "table": null,
+    "matches_played": 17,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "goals_for": 2.5,
+     "goals_against": 2.3,
+     "shots_on_target_for": 5.3,
+     "shots_on_target_against": 4.8,
+     "shots_for": 13.3,
+     "shots_against": 11.7,
+     "matches": [
+      "2026-11-08 vs Barcelona 1-2 | удари 9-19, у площину 4-4, володіння 37%",
+      "2026-11-22 @ Getafe 3-0 | удари 20-11, у площину 10-1, володіння 68.7%",
+      "2026-11-28 @ Elche 3-2 | удари 14-10, у площину 4-5, володіння 47.8%",
+      "2026-12-02 @ Barcelona 1-2 | удари 10-13, у площину 5-7, володіння 43.1%",
+      "2026-12-06 vs Real Betis 5-6 | удари 15-13, у площину 7-9, володіння 60.6%",
+      "2026-12-13 vs Valencia 2-2 | удари 12-4, у площину 2-3, володіння 63.3%"
+     ]
+    },
+    "rest_days": 7
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Celta Vigo": 4.08,
+     "Draw": 3.36,
+     "Atlético Madrid": 1.92
+    },
+    "novig": {
+     "Celta Vigo": 0.23045267489711932,
+     "Draw": 0.27983539094650206,
+     "Atlético Madrid": 0.48971193415637865
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 2.16,
+     "Under": 1.65
+    },
+    "novig": {
+     "Over": 0.43307086614173224,
+     "Under": 0.5669291338582677
+    }
+   }
+  }
+ },
+ {
+  "id": "fb-401882766",
+  "sport": "Football",
+  "competition": "Ла Ліга",
+  "start": "2026-12-20T17:30:00+00:00",
+  "match": "Alavés vs Elche",
+  "data": {
+   "home": {
+    "team": "Alavés",
+    "table": null,
+    "matches_played": 16,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "goals_for": 1.8,
+     "goals_against": 2.2,
+     "shots_on_target_for": 4.0,
+     "shots_on_target_against": 4.7,
+     "shots_for": 12.2,
+     "shots_against": 14.5,
+     "matches": [
+      "2026-10-31 @ Barcelona 1-6 | удари 7-13, у площину 3-7, володіння 22.9%",
+      "2026-11-06 @ Sevilla 0-0 | удари 9-13, у площину 2-3, володіння 39.9%",
+      "2026-11-21 vs Deportivo 3-1 | удари 21-7, у площину 8-2, володіння 48.4%",
+      "2026-11-28 @ Real Madrid 2-1 | удари 8-24, у площину 2-7, володіння 25.7%",
+      "2026-12-04 vs Espanyol 2-2 | удари 19-15, у площину 5-4, володіння 44%",
+      "2026-12-12 @ Levante 3-3 | удари 9-15, у площину 4-5, володіння 56.9%"
+     ]
+    },
+    "rest_days": 8
+   },
+   "away": {
+    "team": "Elche",
+    "table": null,
+    "matches_played": 16,
+    "last6": {
+     "n": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "goals_for": 0.5,
+     "goals_against": 1.5,
+     "shots_on_target_for": 2.8,
+     "shots_on_target_against": 4.2,
+     "shots_for": 12.0,
+     "shots_against": 12.5,
+     "matches": [
+      "2026-11-01 vs Valencia 0-1 | удари 16-5, у площину 3-3, володіння 69.1%",
+      "2026-11-08 vs Real Betis 0-2 | удари 13-18, у площину 1-9, володіння 47.9%",
+      "2026-11-23 @ Levante 1-1 | удари 4-18, у площину 2-2, володіння 49.3%",
+      "2026-11-28 vs Atlético Madrid 2-3 | удари 10-14, у площину 5-4, володіння 52.2%",
+      "2026-12-06 @ Osasuna 0-2 | удари 15-11, у площину 4-4, володіння 71.4%",
+      "2026-12-11 vs Sevilla 0-0 | удари 14-9, у площину 2-3, володіння 61.1%"
+     ]
+    },
+    "rest_days": 9
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Alavés": 1.77,
+     "Draw": 3.66,
+     "Elche": 4.44
+    },
+    "novig": {
+     "Alavés": 0.5312775848878951,
+     "Draw": 0.2569293238392279,
+     "Elche": 0.21179309127287707
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 1.76,
+     "Under": 1.98
+    },
+    "novig": {
+     "Over": 0.5294117647058824,
+     "Under": 0.47058823529411764
+    }
+   }
+  }
+ },
+ {
+  "id": "fb-401882761",
+  "sport": "Football",
+  "competition": "Ла Ліга",
+  "start": "2026-12-20T17:30:00+00:00",
+  "match": "Getafe vs Levante",
+  "data": {
+   "home": {
+    "team": "Getafe",
+    "table": null,
+    "matches_played": 16,
+    "last6": {
+     "n": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "goals_for": 0.5,
+     "goals_against": 1.8,
+     "shots_on_target_for": 2.8,
+     "shots_on_target_against": 5.3,
+     "shots_for": 12.2,
+     "shots_against": 14.0,
+     "matches": [
+      "2026-11-01 vs Sevilla 3-1 | удари 11-12, у площину 5-4, володіння 47%",
+      "2026-11-08 @ Villarreal 0-2 | удари 9-22, у площину 1-7, володіння 27.6%",
+      "2026-11-22 vs Atlético Madrid 0-3 | удари 11-20, у площину 1-10, володіння 31.3%",
+      "2026-11-30 @ Espanyol 0-0 | удари 11-12, у площину 3-3, володіння 29.9%",
+      "2026-12-06 vs Valencia 0-3 | удари 19-5, у площину 4-3, володіння 59.5%",
+      "2026-12-13 @ Real Sociedad 0-2 | удари 12-13, у площину 3-5, володіння 28.5%"
+     ]
+    },
+    "rest_days": 7
+   },
+   "away": {
+    "team": "Levante",
+    "table": null,
+    "matches_played": 16,
+    "last6": {
+     "n": 6,
+     "w": 0,
+     "d": 3,
+     "l": 3,
+     "goals_for": 1.0,
+     "goals_against": 1.8,
+     "shots_on_target_for": 3.0,
+     "shots_on_target_against": 5.7,
+     "shots_for": 16.0,
+     "shots_against": 14.3,
+     "matches": [
+      "2026-10-31 vs Atlético Madrid 0-2 | удари 20-11, у площину 4-5, володіння 46%",
+      "2026-11-08 @ Celta Vigo 0-0 | удари 6-23, у площину 0-8, володіння 41.3%",
+      "2026-11-23 vs Elche 1-1 | удари 18-4, у площину 2-2, володіння 50.7%",
+      "2026-11-27 vs Racing Santander 1-3 | удари 23-15, у площину 3-8, володіння 56.2%",
+      "2026-12-05 @ Rayo Vallecano 1-2 | удари 14-24, у площину 4-7, володіння 55.2%",
+      "2026-12-12 vs Alavés 3-3 | удари 15-9, у площину 5-4, володіння 43.1%"
+     ]
+    },
+    "rest_days": 8
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Getafe": 2.26,
+     "Draw": 3.13,
+     "Levante": 3.3
+    },
+    "novig": {
+     "Getafe": 0.41547335564422705,
+     "Draw": 0.2999903462479083,
+     "Levante": 0.28453629810786457
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 2.1,
+     "Under": 1.69
+    },
+    "novig": {
+     "Over": 0.445910290237467,
+     "Under": 0.554089709762533
+    }
+   }
+  }
+ },
+ {
+  "id": "fb-401882765",
+  "sport": "Football",
+  "competition": "Ла Ліга",
+  "start": "2026-12-21T20:00:00+00:00",
+  "match": "Athletic Club vs Real Betis",
+  "data": {
+   "home": {
+    "team": "Athletic Club",
+    "table": null,
+    "matches_played": 16,
+    "last6": {
+     "n": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "goals_for": 2.0,
+     "goals_against": 1.2,
+     "shots_on_target_for": 5.5,
+     "shots_on_target_against": 3.8,
+     "shots_for": 16.7,
+     "shots_against": 11.5,
+     "matches": [
+      "2026-11-07 @ Osasuna 1-1 | удари 16-17, у площину 4-5, володіння 60.7%",
+      "2026-11-20 vs Espanyol 0-1 | удари 17-6, у площину 6-3, володіння 57.8%",
+      "2026-11-28 @ Málaga 4-3 | удари 15-18, у площину 8-5, володіння 49.4%",
+      "2026-12-06 vs Real Madrid 1-1 | удари 18-9, у площину 5-3, володіння 59.3%",
+      "2026-12-09 @ Rayo Vallecano 5-0 | удари 9-15, у площину 6-6, володіння 50.1%",
+      "2026-12-13 @ Deportivo 1-1 | удари 25-4, у площину 4-1, володіння 70.6%"
+     ]
+    },
+    "rest_days": 8
+   },
+   "away": {
+    "team": "Real Betis",
+    "table": null,
+    "matches_played": 16,
+    "last6": {
+     "n": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "goals_for": 2.0,
+     "goals_against": 1.5,
+     "shots_on_target_for": 6.3,
+     "shots_on_target_against": 4.3,
+     "shots_for": 16.2,
+     "shots_against": 14.0,
+     "matches": [
+      "2026-10-31 vs Málaga 2-1 | удари 23-10, у площину 6-4, володіння 58.7%",
+      "2026-11-08 @ Elche 2-0 | удари 18-13, у площину 9-1, володіння 52.1%",
+      "2026-11-21 @ Sevilla 1-1 | удари 6-25, у площину 3-6, володіння 50%",
+      "2026-11-28 vs Rayo Vallecano 0-1 | удари 14-13, у площину 5-4, володіння 54.7%",
+      "2026-12-06 @ Atlético Madrid 6-5 | удари 13-15, у площину 9-7, володіння 39.4%",
+      "2026-12-12 vs Racing Santander 1-1 | удари 23-8, у площину 6-4, володіння 59.5%"
+     ]
+    },
+    "rest_days": 9
+   }
+  },
+  "data_gaps": [
+   "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+   "склади і травми футболістів недоступні",
+   "турнірна таблиця недоступна (тест на минулих матчах)"
+  ],
+  "market_lines": {
+   "totals_line": 2.5
+  },
+  "_market": {
+   "h2h": {
+    "median": {
+     "Athletic Club": 1.85,
+     "Draw": 3.81,
+     "Real Betis": 3.84
+    },
+    "novig": {
+     "Athletic Club": 0.5083018041962415,
+     "Draw": 0.24681321201129838,
+     "Real Betis": 0.24488498379246013
+    },
+    "books": "avg closing"
+   },
+   "totals": {
+    "line": 2.5,
+    "median": {
+     "Over": 1.55,
+     "Under": 2.36
+    },
+    "novig": {
+     "Over": 0.6035805626598465,
+     "Under": 0.39641943734015345
+    }
+   }
+  }
+ },
+ {
+  "id": "nba-401910187",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-26T18:00:00+00:00",
+  "match": "Portland Trail Blazers @ Washington Wizards",
+  "data": {
+   "home": {
+    "team": "Washington Wizards",
+    "record": null,
+    "games_played": 31,
+    "season": {
+     "ppg": 108.9,
+     "opp_ppg": 115.1,
+     "pace_est": 100.0,
+     "ortg_est": 108.9,
+     "drtg_est": 115.1
+    },
+    "last10": {
+     "n": 10,
+     "wins": 4,
+     "avg_margin": -4.8,
+     "avg_total": 220.8,
+     "games": [
+      "2026-12-04 @ Miami Heat 121-125",
+      "2026-12-06 @ New York Knicks 115-112",
+      "2026-12-11 vs Indiana Pacers 106-105",
+      "2026-12-13 vs Charlotte Hornets 90-96",
+      "2026-12-15 @ Boston Celtics 103-134",
+      "2026-12-17 @ Boston Celtics 114-119",
+      "2026-12-19 vs New York Knicks 108-105",
+      "2026-12-20 @ Brooklyn Nets 102-105",
+      "2026-12-23 vs Toronto Raptors 109-102",
+      "2026-12-24 vs Cleveland Cavaliers 112-125"
+     ]
+    },
+    "rest_days": 2,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "Portland Trail Blazers",
+    "record": null,
+    "games_played": 30,
+    "season": {
+     "ppg": 112.9,
+     "opp_ppg": 110.4,
+     "pace_est": 102.5,
+     "ortg_est": 110.1,
+     "drtg_est": 107.7
+    },
+    "last10": {
+     "n": 10,
+     "wins": 3,
+     "avg_margin": -6.5,
+     "avg_total": 217.7,
+     "games": [
+      "2026-12-02 vs Minnesota Timberwolves 104-113",
+      "2026-12-04 vs Utah Jazz 118-109",
+      "2026-12-06 vs Memphis Grizzlies 88-102",
+      "2026-12-11 @ Dallas Mavericks 95-129",
+      "2026-12-13 vs Atlanta Hawks 114-121",
+      "2026-12-16 vs Denver Nuggets 111-120",
+      "2026-12-18 @ Indiana Pacers 108-100",
+      "2026-12-19 @ Charlotte Hornets 119-108",
+      "2026-12-22 @ Brooklyn Nets 95-112",
+      "2026-12-24 @ Boston Celtics 104-107"
+     ]
+    },
+    "rest_days": 2,
+    "back_to_back": false,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ },
+ {
+  "id": "nba-401910188",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-26T20:30:00+00:00",
+  "match": "Charlotte Hornets @ Atlanta Hawks",
+  "data": {
+   "home": {
+    "team": "Atlanta Hawks",
+    "record": null,
+    "games_played": 29,
+    "season": {
+     "ppg": 114.2,
+     "opp_ppg": 111.4,
+     "pace_est": 102.6,
+     "ortg_est": 111.3,
+     "drtg_est": 108.6
+    },
+    "last10": {
+     "n": 10,
+     "wins": 5,
+     "avg_margin": 0.3,
+     "avg_total": 221.7,
+     "games": [
+      "2026-12-02 @ Miami Heat 100-105",
+      "2026-12-03 vs Indiana Pacers 119-127",
+      "2026-12-05 vs Philadelphia 76ers 107-98",
+      "2026-12-09 vs Boston Celtics 97-111",
+      "2026-12-13 @ Portland Trail Blazers 121-114",
+      "2026-12-15 @ Phoenix Suns 106-124",
+      "2026-12-18 @ Denver Nuggets 122-115",
+      "2026-12-20 vs Orlando Magic 99-91",
+      "2026-12-21 vs Oklahoma City Thunder 110-120",
+      "2026-12-24 vs Detroit Pistons 129-102"
+     ]
+    },
+    "rest_days": 2,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "Charlotte Hornets",
+    "record": null,
+    "games_played": 29,
+    "season": {
+     "ppg": 104.8,
+     "opp_ppg": 108.7,
+     "pace_est": 96.3,
+     "ortg_est": 108.8,
+     "drtg_est": 112.8
+    },
+    "last10": {
+     "n": 10,
+     "wins": 6,
+     "avg_margin": 4.4,
+     "avg_total": 214.2,
+     "games": [
+      "2026-12-03 @ Boston Celtics 99-105",
+      "2026-12-08 @ Toronto Raptors 111-117",
+      "2026-12-11 vs New York Knicks 103-114",
+      "2026-12-13 @ Washington Wizards 96-90",
+      "2026-12-15 vs Toronto Raptors 110-99",
+      "2026-12-17 vs LA Clippers 109-86",
+      "2026-12-19 vs Oklahoma City Thunder 121-109",
+      "2026-12-19 vs Portland Trail Blazers 108-119",
+      "2026-12-22 vs Philadelphia 76ers 107-96",
+      "2026-12-24 @ Orlando Magic 129-114"
+     ]
+    },
+    "rest_days": 2,
+    "back_to_back": false,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ },
+ {
+  "id": "nba-401910189",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-26T22:00:00+00:00",
+  "match": "Indiana Pacers @ Utah Jazz",
+  "data": {
+   "home": {
+    "team": "Utah Jazz",
+    "record": null,
+    "games_played": 31,
+    "season": {
+     "ppg": 111.4,
+     "opp_ppg": 117.3,
+     "pace_est": 102.2,
+     "ortg_est": 109.0,
+     "drtg_est": 114.8
+    },
+    "last10": {
+     "n": 10,
+     "wins": 4,
+     "avg_margin": -3.6,
+     "avg_total": 240.4,
+     "games": [
+      "2026-12-02 @ Golden State Warriors 114-110",
+      "2026-12-04 @ Portland Trail Blazers 109-118",
+      "2026-12-06 vs Milwaukee Bucks 136-109",
+      "2026-12-11 @ Los Angeles Lakers 120-119",
+      "2026-12-13 vs Denver Nuggets 123-137",
+      "2026-12-15 vs Minnesota Timberwolves 115-119",
+      "2026-12-17 @ Chicago Bulls 96-131",
+      "2026-12-19 @ Boston Celtics 129-144",
+      "2026-12-20 @ Cleveland Cavaliers 115-119",
+      "2026-12-24 @ New York Knicks 127-114"
+     ]
+    },
+    "rest_days": 2,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "Indiana Pacers",
+    "record": null,
+    "games_played": 30,
+    "season": {
+     "ppg": 113.8,
+     "opp_ppg": 112.7,
+     "pace_est": 100.5,
+     "ortg_est": 113.2,
+     "drtg_est": 112.2
+    },
+    "last10": {
+     "n": 10,
+     "wins": 7,
+     "avg_margin": 11.7,
+     "avg_total": 227.5,
+     "games": [
+      "2026-12-02 @ Cleveland Cavaliers 124-107",
+      "2026-12-03 @ Atlanta Hawks 127-119",
+      "2026-12-08 vs Miami Heat 138-110",
+      "2026-12-11 @ Washington Wizards 105-106",
+      "2026-12-13 vs Detroit Pistons 122-108",
+      "2026-12-17 vs Golden State Warriors 129-106",
+      "2026-12-18 vs Portland Trail Blazers 100-108",
+      "2026-12-21 @ LA Clippers 132-124",
+      "2026-12-22 @ Los Angeles Lakers 108-109",
+      "2026-12-24 @ Phoenix Suns 111-82"
+     ]
+    },
+    "rest_days": 2,
+    "back_to_back": false,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ },
+ {
+  "id": "nba-401910190",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-26T23:00:00+00:00",
+  "match": "New Orleans Pelicans @ Brooklyn Nets",
+  "data": {
+   "home": {
+    "team": "Brooklyn Nets",
+    "record": null,
+    "games_played": 30,
+    "season": {
+     "ppg": 109.8,
+     "opp_ppg": 114.2,
+     "pace_est": 99.7,
+     "ortg_est": 110.2,
+     "drtg_est": 114.5
+    },
+    "last10": {
+     "n": 10,
+     "wins": 6,
+     "avg_margin": 3.8,
+     "avg_total": 214.8,
+     "games": [
+      "2026-12-03 @ Oklahoma City Thunder 119-111",
+      "2026-12-08 @ Chicago Bulls 118-91",
+      "2026-12-11 vs New Orleans Pelicans 121-116",
+      "2026-12-13 vs Boston Celtics 105-115",
+      "2026-12-15 @ Detroit Pistons 108-106",
+      "2026-12-17 vs Dallas Mavericks 118-124",
+      "2026-12-19 vs Orlando Magic 97-101",
+      "2026-12-20 vs Washington Wizards 105-102",
+      "2026-12-22 vs Portland Trail Blazers 112-95",
+      "2026-12-24 vs San Antonio Spurs 90-94"
+     ]
+    },
+    "rest_days": 2,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "New Orleans Pelicans",
+    "record": null,
+    "games_played": 32,
+    "season": {
+     "ppg": 112.3,
+     "opp_ppg": 118.6,
+     "pace_est": 103.1,
+     "ortg_est": 108.9,
+     "drtg_est": 115.0
+    },
+    "last10": {
+     "n": 10,
+     "wins": 1,
+     "avg_margin": -5.5,
+     "avg_total": 223.9,
+     "games": [
+      "2026-12-03 vs Los Angeles Lakers 123-129",
+      "2026-12-08 vs Golden State Warriors 119-120",
+      "2026-12-11 @ Brooklyn Nets 116-121",
+      "2026-12-14 @ Sacramento Kings 122-110",
+      "2026-12-15 @ Los Angeles Lakers 103-111",
+      "2026-12-17 vs New York Knicks 113-114",
+      "2026-12-19 vs Sacramento Kings 112-123",
+      "2026-12-21 vs San Antonio Spurs 96-109",
+      "2026-12-22 vs Memphis Grizzlies 90-102",
+      "2026-12-24 vs Oklahoma City Thunder 98-108"
+     ]
+    },
+    "rest_days": 2,
+    "back_to_back": false,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ },
+ {
+  "id": "nba-401910191",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-27T00:00:00+00:00",
+  "match": "Toronto Raptors @ Orlando Magic",
+  "data": {
+   "home": {
+    "team": "Orlando Magic",
+    "record": null,
+    "games_played": 29,
+    "season": {
+     "ppg": 109.6,
+     "opp_ppg": 109.2,
+     "pace_est": 97.7,
+     "ortg_est": 112.1,
+     "drtg_est": 111.8
+    },
+    "last10": {
+     "n": 10,
+     "wins": 6,
+     "avg_margin": 6.2,
+     "avg_total": 219.4,
+     "games": [
+      "2026-12-03 @ Dallas Mavericks 104-96",
+      "2026-12-06 @ Cleveland Cavaliers 118-105",
+      "2026-12-11 vs Chicago Bulls 101-106",
+      "2026-12-13 @ Philadelphia 76ers 118-100",
+      "2026-12-15 vs Philadelphia 76ers 133-101",
+      "2026-12-17 vs Cleveland Cavaliers 112-130",
+      "2026-12-19 @ Brooklyn Nets 101-97",
+      "2026-12-20 @ Atlanta Hawks 91-99",
+      "2026-12-22 vs Sacramento Kings 136-103",
+      "2026-12-24 vs Charlotte Hornets 114-129"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "Toronto Raptors",
+    "record": null,
+    "games_played": 30,
+    "season": {
+     "ppg": 111.3,
+     "opp_ppg": 112.4,
+     "pace_est": 99.5,
+     "ortg_est": 111.9,
+     "drtg_est": 113.0
+    },
+    "last10": {
+     "n": 10,
+     "wins": 4,
+     "avg_margin": -6.3,
+     "avg_total": 223.7,
+     "games": [
+      "2026-12-03 @ San Antonio Spurs 109-120",
+      "2026-12-08 vs Charlotte Hornets 117-111",
+      "2026-12-11 @ Milwaukee Bucks 130-119",
+      "2026-12-13 @ Oklahoma City Thunder 110-116",
+      "2026-12-15 @ Charlotte Hornets 99-110",
+      "2026-12-17 vs San Antonio Spurs 93-106",
+      "2026-12-19 vs Golden State Warriors 115-112",
+      "2026-12-20 vs Houston Rockets 108-106",
+      "2026-12-23 @ Washington Wizards 102-109",
+      "2026-12-24 @ Memphis Grizzlies 104-141"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ },
+ {
+  "id": "nba-401910192",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-27T01:00:00+00:00",
+  "match": "Detroit Pistons @ Chicago Bulls",
+  "data": {
+   "home": {
+    "team": "Chicago Bulls",
+    "record": null,
+    "games_played": 30,
+    "season": {
+     "ppg": 115.9,
+     "opp_ppg": 118.9,
+     "pace_est": 102.8,
+     "ortg_est": 112.7,
+     "drtg_est": 115.6
+    },
+    "last10": {
+     "n": 10,
+     "wins": 5,
+     "avg_margin": 1.4,
+     "avg_total": 228.6,
+     "games": [
+      "2026-12-04 vs Cleveland Cavaliers 104-116",
+      "2026-12-08 vs Brooklyn Nets 91-118",
+      "2026-12-11 @ Orlando Magic 106-101",
+      "2026-12-13 vs Houston Rockets 115-107",
+      "2026-12-15 vs Miami Heat 120-125",
+      "2026-12-17 vs Utah Jazz 131-96",
+      "2026-12-19 @ San Antonio Spurs 111-107",
+      "2026-12-20 @ Dallas Mavericks 107-128",
+      "2026-12-22 @ Miami Heat 122-128",
+      "2026-12-24 @ Miami Heat 143-110"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "Detroit Pistons",
+    "record": null,
+    "games_played": 30,
+    "season": {
+     "ppg": 111.3,
+     "opp_ppg": 108.3,
+     "pace_est": 98.5,
+     "ortg_est": 113.0,
+     "drtg_est": 110.0
+    },
+    "last10": {
+     "n": 10,
+     "wins": 4,
+     "avg_margin": -2.8,
+     "avg_total": 221.6,
+     "games": [
+      "2026-12-03 vs Memphis Grizzlies 97-89",
+      "2026-12-06 vs Boston Celtics 103-117",
+      "2026-12-11 @ Philadelphia 76ers 110-93",
+      "2026-12-13 @ Indiana Pacers 108-122",
+      "2026-12-15 vs Brooklyn Nets 106-108",
+      "2026-12-17 vs Phoenix Suns 108-120",
+      "2026-12-19 vs Cleveland Cavaliers 118-109",
+      "2026-12-21 @ Boston Celtics 115-118",
+      "2026-12-23 @ Oklahoma City Thunder 127-117",
+      "2026-12-24 @ Atlanta Hawks 102-129"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ },
+ {
+  "id": "nba-401910193",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-27T01:00:00+00:00",
+  "match": "Phoenix Suns @ Dallas Mavericks",
+  "data": {
+   "home": {
+    "team": "Dallas Mavericks",
+    "record": null,
+    "games_played": 29,
+    "season": {
+     "ppg": 114.3,
+     "opp_ppg": 111.9,
+     "pace_est": 99.6,
+     "ortg_est": 114.8,
+     "drtg_est": 112.3
+    },
+    "last10": {
+     "n": 10,
+     "wins": 6,
+     "avg_margin": 5.0,
+     "avg_total": 229.4,
+     "games": [
+      "2026-12-01 vs Boston Celtics 101-125",
+      "2026-12-03 vs Orlando Magic 96-104",
+      "2026-12-05 vs San Antonio Spurs 122-129",
+      "2026-12-11 vs Portland Trail Blazers 129-95",
+      "2026-12-15 vs Milwaukee Bucks 119-104",
+      "2026-12-17 @ Brooklyn Nets 124-118",
+      "2026-12-18 @ Philadelphia 76ers 108-111",
+      "2026-12-20 vs Chicago Bulls 128-107",
+      "2026-12-23 @ Golden State Warriors 128-118",
+      "2026-12-24 @ Sacramento Kings 117-111"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "Phoenix Suns",
+    "record": null,
+    "games_played": 30,
+    "season": {
+     "ppg": 112.0,
+     "opp_ppg": 113.6,
+     "pace_est": 98.9,
+     "ortg_est": 113.2,
+     "drtg_est": 114.8
+    },
+    "last10": {
+     "n": 10,
+     "wins": 6,
+     "avg_margin": -0.5,
+     "avg_total": 224.1,
+     "games": [
+      "2026-12-03 vs Sacramento Kings 116-101",
+      "2026-12-06 @ Houston Rockets 110-121",
+      "2026-12-11 vs Oklahoma City Thunder 104-123",
+      "2026-12-13 vs Minnesota Timberwolves 119-131",
+      "2026-12-15 vs Atlanta Hawks 124-106",
+      "2026-12-17 @ Detroit Pistons 120-108",
+      "2026-12-19 @ Milwaukee Bucks 119-113",
+      "2026-12-20 @ Memphis Grizzlies 105-96",
+      "2026-12-22 @ Minnesota Timberwolves 119-113",
+      "2026-12-24 vs Indiana Pacers 82-111"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ },
+ {
+  "id": "nba-401910194",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-27T03:30:00+00:00",
+  "match": "Memphis Grizzlies @ LA Clippers",
+  "data": {
+   "home": {
+    "team": "LA Clippers",
+    "record": null,
+    "games_played": 29,
+    "season": {
+     "ppg": 108.3,
+     "opp_ppg": 115.8,
+     "pace_est": 100.8,
+     "ortg_est": 107.5,
+     "drtg_est": 114.9
+    },
+    "last10": {
+     "n": 10,
+     "wins": 2,
+     "avg_margin": -8.7,
+     "avg_total": 222.1,
+     "games": [
+      "2026-12-02 @ Phoenix Suns 104-94",
+      "2026-12-03 vs Minnesota Timberwolves 122-124",
+      "2026-12-07 @ Minnesota Timberwolves 104-105",
+      "2026-12-11 vs Houston Rockets 113-127",
+      "2026-12-14 @ San Antonio Spurs 106-111",
+      "2026-12-17 @ Charlotte Hornets 86-109",
+      "2026-12-19 @ Miami Heat 106-117",
+      "2026-12-21 vs Indiana Pacers 124-132",
+      "2026-12-22 vs Denver Nuggets 88-126",
+      "2026-12-24 vs Golden State Warriors 114-109"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "Memphis Grizzlies",
+    "record": null,
+    "games_played": 32,
+    "season": {
+     "ppg": 115.5,
+     "opp_ppg": 108.8,
+     "pace_est": 100.2,
+     "ortg_est": 115.3,
+     "drtg_est": 108.6
+    },
+    "last10": {
+     "n": 10,
+     "wins": 6,
+     "avg_margin": 4.7,
+     "avg_total": 217.1,
+     "games": [
+      "2026-12-03 @ Detroit Pistons 89-97",
+      "2026-12-06 @ Portland Trail Blazers 102-88",
+      "2026-12-09 vs San Antonio Spurs 91-109",
+      "2026-12-12 vs Milwaukee Bucks 136-103",
+      "2026-12-15 vs Golden State Warriors 135-129",
+      "2026-12-17 vs Miami Heat 113-106",
+      "2026-12-19 vs Houston Rockets 104-131",
+      "2026-12-20 vs Phoenix Suns 96-105",
+      "2026-12-22 @ New Orleans Pelicans 102-90",
+      "2026-12-24 vs Toronto Raptors 141-104"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ },
+ {
+  "id": "nba-401910195",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-27T20:30:00+00:00",
+  "match": "Oklahoma City Thunder @ Houston Rockets",
+  "data": {
+   "home": {
+    "team": "Houston Rockets",
+    "record": null,
+    "games_played": 30,
+    "season": {
+     "ppg": 118.2,
+     "opp_ppg": 109.0,
+     "pace_est": 98.7,
+     "ortg_est": 119.8,
+     "drtg_est": 110.4
+    },
+    "last10": {
+     "n": 10,
+     "wins": 7,
+     "avg_margin": 8.4,
+     "avg_total": 226.4,
+     "games": [
+      "2026-12-01 vs Los Angeles Lakers 110-105",
+      "2026-12-02 vs Toronto Raptors 119-114",
+      "2026-12-06 vs Phoenix Suns 121-110",
+      "2026-12-11 @ LA Clippers 127-113",
+      "2026-12-13 @ Chicago Bulls 107-115",
+      "2026-12-15 vs New York Knicks 107-113",
+      "2026-12-17 vs Milwaukee Bucks 122-111",
+      "2026-12-19 @ Memphis Grizzlies 131-104",
+      "2026-12-20 @ Toronto Raptors 106-108",
+      "2026-12-24 @ Philadelphia 76ers 124-97"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "Oklahoma City Thunder",
+    "record": null,
+    "games_played": 31,
+    "season": {
+     "ppg": 113.3,
+     "opp_ppg": 110.7,
+     "pace_est": 99.5,
+     "ortg_est": 113.8,
+     "drtg_est": 111.3
+    },
+    "last10": {
+     "n": 10,
+     "wins": 6,
+     "avg_margin": 2.9,
+     "avg_total": 225.9,
+     "games": [
+      "2026-12-03 vs Brooklyn Nets 111-119",
+      "2026-12-07 vs Los Angeles Lakers 113-117",
+      "2026-12-11 @ Phoenix Suns 123-104",
+      "2026-12-13 vs Toronto Raptors 116-110",
+      "2026-12-17 vs Sacramento Kings 113-102",
+      "2026-12-19 @ Charlotte Hornets 109-121",
+      "2026-12-21 @ Atlanta Hawks 120-110",
+      "2026-12-23 vs Detroit Pistons 117-127",
+      "2026-12-24 @ New Orleans Pelicans 108-98",
+      "2026-12-26 @ Minnesota Timberwolves 114-107"
+     ]
+    },
+    "rest_days": 1,
+    "back_to_back": true,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ },
+ {
+  "id": "nba-401910196",
+  "sport": "Basketball",
+  "competition": "NBA",
+  "start": "2026-12-27T23:00:00+00:00",
+  "match": "Washington Wizards @ Cleveland Cavaliers",
+  "data": {
+   "home": {
+    "team": "Cleveland Cavaliers",
+    "record": null,
+    "games_played": 31,
+    "season": {
+     "ppg": 115.3,
+     "opp_ppg": 116.8,
+     "pace_est": 100.9,
+     "ortg_est": 114.3,
+     "drtg_est": 115.8
+    },
+    "last10": {
+     "n": 10,
+     "wins": 5,
+     "avg_margin": -3.2,
+     "avg_total": 227.0,
+     "games": [
+      "2026-12-04 @ Chicago Bulls 116-104",
+      "2026-12-06 vs Orlando Magic 105-118",
+      "2026-12-11 @ Miami Heat 89-139",
+      "2026-12-13 vs Golden State Warriors 106-116",
+      "2026-12-16 vs San Antonio Spurs 113-117",
+      "2026-12-17 @ Orlando Magic 130-112",
+      "2026-12-19 @ Detroit Pistons 109-118",
+      "2026-12-20 vs Utah Jazz 119-115",
+      "2026-12-22 vs New York Knicks 107-100",
+      "2026-12-24 @ Washington Wizards 125-112"
+     ]
+    },
+    "rest_days": 3,
+    "back_to_back": false,
+    "injuries": null
+   },
+   "away": {
+    "team": "Washington Wizards",
+    "record": null,
+    "games_played": 32,
+    "season": {
+     "ppg": 109.3,
+     "opp_ppg": 115.0,
+     "pace_est": 100.0,
+     "ortg_est": 109.4,
+     "drtg_est": 115.0
+    },
+    "last10": {
+     "n": 10,
+     "wins": 5,
+     "avg_margin": -3.4,
+     "avg_total": 219.8,
+     "games": [
+      "2026-12-06 @ New York Knicks 115-112",
+      "2026-12-11 vs Indiana Pacers 106-105",
+      "2026-12-13 vs Charlotte Hornets 90-96",
+      "2026-12-15 @ Boston Celtics 103-134",
+      "2026-12-17 @ Boston Celtics 114-119",
+      "2026-12-19 vs New York Knicks 108-105",
+      "2026-12-20 @ Brooklyn Nets 102-105",
+      "2026-12-23 vs Toronto Raptors 109-102",
+      "2026-12-24 vs Cleveland Cavaliers 112-125",
+      "2026-12-26 vs Portland Trail Blazers 123-113"
+     ]
+    },
+    "rest_days": 1,
+    "back_to_back": true,
+    "injuries": null
+   }
+  },
+  "data_gaps": [
+   "травми станом на дату матчу недоступні (тест)"
+  ],
+  "market_lines": {
+   "totals_line": null
+  },
+  "_market": null
+ }
+]
