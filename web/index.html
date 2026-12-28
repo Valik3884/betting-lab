@@ -415,8 +415,8 @@ function item(r){
   let row3;
   if(bet){
     const st = open ? '<span class="stamp st-open">у грі</span>' : `<span class="stamp st-${state}">${RES[r.result]||state}</span>`;
-    const pnl = open ? `<span class="pnl" style="color:var(--ink2)">${num(r.stake_pct,2)} од.</span>` : `<span class="pnl ${cls(+r.pnl)}">${sign(+r.pnl)}${num(r.pnl,2)}</span>`;
-    row3 = `<div class="pick"><span class="k">Ставка</span><b>${esc(r.pick)}</b></div><span class="odds">${num(r.market_odds,2)}</span>${st}${pnl}`;
+    const pnl = open ? `<span class="pnl" style="color:var(--ink2);font-weight:500">ставка <b style="color:var(--ink)">${num(r.stake_pct,2)} од.</b></span>` : `<span class="pnl ${cls(+r.pnl)}">${sign(+r.pnl)}${num(r.pnl,2)}</span>`;
+    row3 = `<div class="pick"><span class="k">Прогноз</span><b>${esc(r.pick)}</b></div><span class="odds" title="коефіцієнт">${num(r.market_odds,2)}</span>${st}${pnl}`;
   } else {
     row3 = `<span class="stamp st-skip">Без ставки · ${esc(SKIP[r.skip_code] || r.skip_code)}</span>${r.score ? `<span class="score">рахунок <b class="n">${esc(r.score)}</b></span>` : ""}`;
   }
