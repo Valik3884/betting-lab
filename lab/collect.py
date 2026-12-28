@@ -25,9 +25,10 @@ def match_event(a, b, start, events):
     return best if score >= 0.5 else None
 
 
-def market_block(ev, with_totals):
+def market_block(ev, with_totals, sport):
+    ways = 3 if sport == "Football" else 2  # хокей/баскетбол/теніс/MMA: лише 2-way (з овертаймом), як рахує модель
     out = {"odds_event_id": ev["id"], "home_team": ev["home_team"], "away_team": ev["away_team"],
-           "h2h": odds.consensus(ev, "h2h")}
+           "h2h": odds.consensus(ev, "h2h", ways=ways)}
     if with_totals:
         line = odds.main_total_line(ev)
         if line is not None:
@@ -77,7 +78,7 @@ def run(hours, only, use_odds):
         return evs
 
     def add(lg, pkg_id, start_iso, title, data, gaps, ev):
-        mb = market_block(ev, "totals" in lg["markets"]) if ev else None
+        mb = market_block(ev, "totals" in lg["markets"], lg["sport"]) if ev else None
         rec = dict(id=pkg_id, category=lg["category"], league=lg["key"], sport=lg["sport"],
                    competition=data.pop("_competition", lg["competition"]), start=start_iso, match=title,
                    data=data, data_gaps=gaps, market_lines={"totals_line": (mb or {}).get("totals", {}).get("line")})

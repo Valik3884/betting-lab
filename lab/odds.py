@@ -48,15 +48,20 @@ def odds(sport_key, markets):
     return data
 
 
-def consensus(event, market, point=None):
-    """Середня ймовірність без маржі по всіх букмекерах + найкращий коефіцієнт на кожен вихід."""
+MIN_BOOKS = 3
+
+
+def consensus(event, market, point=None, ways=None):
+    """Середня ймовірність без маржі по всіх букмекерах + найкращий коефіцієнт на кожен вихід.
+    ways — скільки виходів має бути в маркеті букмекера (2 = переможець з овертаймом, 3 = 1X2 основного часу).
+    Без цього фільтра в NHL змішувались 2-way і 3-way лінії (помилка 28.12) — порівняння з моделлю ставало хибним."""
     probs, best, books, prices = {}, {}, 0, {}
     for bm in event.get("bookmakers", []):
         mk = next((m for m in bm.get("markets", []) if m["key"] == market), None)
         if not mk:
             continue
         outs = [o for o in mk["outcomes"] if point is None or o.get("point") == point]
-        if len(outs) < 2:
+        if len(outs) < 2 or (ways and len(outs) != ways):
             continue
         inv = {o["name"]: 1 / o["price"] for o in outs if o["price"] > 1}
         s = sum(inv.values())
@@ -66,7 +71,7 @@ def consensus(event, market, point=None):
             prices.setdefault(name, []).append(o_price(outs, name))
             if o_price(outs, name) > best.get(name, (0, ""))[0]:
                 best[name] = (o_price(outs, name), bm["key"])
-    if not books:
+    if books < (MIN_BOOKS if ways else 1):
         return None
     return dict(books=books, novig={k: round(sum(v) / len(v), 4) for k, v in probs.items()},
                 best={k: dict(price=p, book=b) for k, (p, b) in best.items()},
