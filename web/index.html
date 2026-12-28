@@ -1,32 +1,36 @@
 <!DOCTYPE html>
-<html lang="uk" data-theme="dark">
+<html lang="uk" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#090B10">
+<meta name="theme-color" content="#F7F6F2">
 <title>Betting Lab — віртуальний тест</title>
 <script>/* тема до першого малювання, щоб не блимало */
-(function(){var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;})();</script>
+(function(){var t=localStorage.getItem("theme2");if(t==="dark")document.documentElement.dataset.theme="dark";})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root,[data-theme=dark]{
+:root,[data-theme=light]{
+  color-scheme:light;
+  --bg:#F7F6F2;--card:#FFFFFF;--card2:#FFFFFF;--line:#E6E4DD;--line2:#D9D6CC;
+  --ink:#14171A;--ink2:#646E78;--ink3:#6B747E;
+  --win:#047857;--loss:#B91C1C;--win-line:#059669;--loss-line:#DC2626;--gold:#B45309;--gold-bg:#FEF3C7;--gold-line:#D97706;--bar:#257de0;--track:#EFEDE6;
+  --win-bg:#E7F6EF;--loss-bg:#FDECEC;--chip:#EFEDE6;
+  --hover:#C9C5B8;--tip-bg:#14171A;--tip-ink:#fff;--shadow:0 1px 2px rgba(20,23,26,.04);
+  --tabs-bg:#EFEDE6;--tab-ink:#5A636D;--tab-on-bg:#14171A;--tab-on-ink:#FFFFFF;--tab-on-sub:rgba(255,255,255,.72);
+  --skip-bg:#FBFAF7;--skip-ink:#2B3036;
+}
+[data-theme=dark]{
   color-scheme:dark;
   --bg:#090B10;--card:#11151F;--card2:#161B27;--line:rgba(255,255,255,.06);--line2:rgba(255,255,255,.11);
-  --ink:#F3F4F6;--ink2:#7C8596;--ink3:#5d6575;
-  --win:#10B981;--loss:#EF4444;--gold:#F59E0B;--bar:#338ced;--track:rgba(255,255,255,.06);
-  --win-bg:rgba(16,185,129,.12);--loss-bg:rgba(239,68,68,.12);--gold-bg:rgba(245,158,11,.12);--chip:rgba(255,255,255,.04);
-  --hover:rgba(255,255,255,.11);--tip-bg:#F3F4F6;--tip-ink:#090B10;
-}
-[data-theme=light]{
-  color-scheme:light;
-  --bg:#F4F5F7;--card:#FFFFFF;--card2:#F7F8FA;--line:rgba(9,11,16,.08);--line2:rgba(9,11,16,.14);
-  --ink:#0F1219;--ink2:#5A6272;--ink3:#7a8292;
-  --win:#047857;--loss:#B91C1C;--gold:#B45309;--bar:#257de0;--track:rgba(9,11,16,.07);
-  --win-bg:#E6F5EF;--loss-bg:#FCEBEB;--gold-bg:#FDF3E3;--chip:rgba(9,11,16,.03);
-  --hover:rgba(9,11,16,.2);--tip-bg:#0F1219;--tip-ink:#fff;
+  --ink:#F3F4F6;--ink2:#8B94A5;--ink3:#7C8596;
+  --win:#10B981;--loss:#EF4444;--win-line:#10B981;--loss-line:#EF4444;--gold:#F59E0B;--gold-bg:rgba(245,158,11,.12);--gold-line:#F59E0B;--bar:#338ced;--track:rgba(255,255,255,.06);
+  --win-bg:rgba(16,185,129,.12);--loss-bg:rgba(239,68,68,.12);--chip:rgba(255,255,255,.04);
+  --hover:rgba(255,255,255,.18);--tip-bg:#F3F4F6;--tip-ink:#090B10;--shadow:none;
+  --tabs-bg:#11151F;--tab-ink:#8B94A5;--tab-on-bg:#1E2433;--tab-on-ink:#F3F4F6;--tab-on-sub:#8B94A5;
+  --skip-bg:#0F131C;--skip-ink:#D5D9DF;
 }
 *{box-sizing:border-box}
 html,body{overflow-x:hidden}
@@ -40,7 +44,7 @@ svg.i{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-widt
 /* шапка */
 header{padding:calc(22px + env(safe-area-inset-top)) 0 6px}
 .top{display:flex;align-items:center;gap:12px}
-.logo{width:34px;height:34px;border-radius:9px;border:1px solid var(--line2);display:grid;place-items:center;color:var(--win);flex:none}
+.logo{width:34px;height:34px;border-radius:9px;border:1px solid var(--line2);background:var(--card);display:grid;place-items:center;color:var(--win-line);flex:none}
 .logo svg{width:18px;height:18px}
 h1{margin:0;font-size:18px;font-weight:700;letter-spacing:-.2px}
 .sub{color:var(--ink2);font-size:13px;margin-top:1px}
@@ -48,20 +52,20 @@ h1{margin:0;font-size:18px;font-weight:700;letter-spacing:-.2px}
   border-radius:9px;padding:7px 10px;font:500 13px Inter,system-ui;cursor:pointer;transition:color .15s,border-color .15s;flex:none}
 .theme:hover{color:var(--ink);border-color:var(--hover)}
 .status{display:flex;align-items:center;gap:8px;margin-top:14px;color:var(--ink2);font-size:13px}
-.status i{width:6px;height:6px;border-radius:50%;background:var(--win);box-shadow:0 0 0 3px var(--win-bg);flex:none}
+.status i{width:6px;height:6px;border-radius:50%;background:var(--win-line);box-shadow:0 0 0 3px var(--win-bg);flex:none}
 
 /* вкладки */
 .tabs{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 10px}
-.tabs-in{display:flex;gap:4px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px}
-.tab{flex:1;border:0;background:transparent;color:var(--ink2);border-radius:9px;padding:9px 8px;font:600 14px Inter,system-ui;cursor:pointer;transition:background .15s,color .15s}
-.tab small{display:block;font-weight:400;font-size:11.5px;color:var(--ink3);margin-top:1px}
+.tabs-in{display:flex;gap:4px;width:100%;background:var(--tabs-bg);border:1px solid var(--line);border-radius:12px;padding:4px}
+.tab{flex:1;border:0;background:transparent;color:var(--tab-ink);border-radius:9px;padding:9px 8px;font:600 14px Inter,system-ui;cursor:pointer;transition:background .15s,color .15s}
+.tab small{display:block;font-weight:400;font-size:11.5px;color:var(--tab-ink);margin-top:1px}
 .tab:hover{color:var(--ink)}
-.tab[aria-selected=true]{background:var(--card2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line2)}
-.tab[aria-selected=true] small{color:var(--ink2)}
+.tab[aria-selected=true]{background:var(--tab-on-bg);color:var(--tab-on-ink);box-shadow:0 1px 2px rgba(20,23,26,.12)}
+.tab[aria-selected=true] small{color:var(--tab-on-sub)}
 
 /* картки */
-section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:12px 0}
-h2{font-size:13px;font-weight:600;color:var(--ink2);margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;letter-spacing:.1px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:12px 0;box-shadow:var(--shadow)}
+h2{font-size:13.5px;font-weight:600;color:var(--ink);margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;letter-spacing:.1px}
 h2 .hint{font-weight:400;color:var(--ink3);font-size:12.5px;margin-left:auto}
 .empty{color:var(--ink2);font-size:14px}
 .pos{color:var(--win)}.neg{color:var(--loss)}
@@ -123,12 +127,12 @@ tr:last-child td{border-bottom:0}
 .slip{border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden;background:var(--card);
   transition:border-color .2s,transform .2s,opacity .2s}
 .slip:hover{border-color:var(--line2);transform:translateY(-1px)}
-.slip.skip{opacity:.7}
-.slip.skip:hover,.slip.skip[open]{opacity:1}
+.slip.skip{background:var(--skip-bg)}
+.slip.skip .teams{color:var(--skip-ink);font-weight:500}
 .slip.bet{box-shadow:inset 3px 0 0 var(--ink3)}
-.slip.bet.res-open{box-shadow:inset 3px 0 0 var(--gold)}
-.slip.bet.res-W{box-shadow:inset 3px 0 0 var(--win)}
-.slip.bet.res-L{box-shadow:inset 3px 0 0 var(--loss)}
+.slip.bet.res-open{box-shadow:inset 3px 0 0 var(--gold-line)}
+.slip.bet.res-W{box-shadow:inset 3px 0 0 var(--win-line)}
+.slip.bet.res-L{box-shadow:inset 3px 0 0 var(--loss-line)}
 .slip summary{list-style:none;cursor:pointer;padding:16px 18px;display:block}
 .slip summary::-webkit-details-marker{display:none}
 .row1{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink2);flex-wrap:wrap}
@@ -139,7 +143,7 @@ tr:last-child td{border-bottom:0}
 .pick{font-size:14px;min-width:0;flex:1}
 .pick .k{color:var(--ink3);font-size:12px;display:block}
 .odds{border:1px solid var(--line2);color:var(--ink);font-weight:700;font-size:15px;border-radius:8px;padding:4px 10px;min-width:56px;text-align:center}
-.res-open .odds{color:var(--gold);border-color:rgba(245,158,11,.45);background:var(--gold-bg)}
+.res-open .odds{color:var(--gold);border-color:var(--gold-line);background:var(--gold-bg)}
 .stamp{font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px;white-space:nowrap}
 .st-open{color:var(--gold);background:var(--gold-bg)}
 .st-W{color:var(--win);background:var(--win-bg)}
@@ -223,13 +227,13 @@ const cssv = n => getComputedStyle(document.documentElement).getPropertyValue(n)
 
 /* ---- тема ---- */
 function paintThemeBtn(){
-  const dark = document.documentElement.dataset.theme !== "light";
+  const dark = document.documentElement.dataset.theme === "dark";
   document.getElementById("theme").innerHTML = dark ? icon("sun") + "Світла" : icon("moon") + "Темна";
-  document.querySelector('meta[name=theme-color]').content = dark ? "#090B10" : "#F4F5F7";
+  document.querySelector('meta[name=theme-color]').content = dark ? "#090B10" : "#F7F6F2";
 }
 document.getElementById("theme").addEventListener("click", () => {
-  const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
-  document.documentElement.dataset.theme = next; localStorage.setItem("theme", next);
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next; localStorage.setItem("theme2", next);
   paintThemeBtn(); if(DATA) chart(DATA.rows.filter(r => r.category === CAT));
 });
 paintThemeBtn();
@@ -288,7 +292,7 @@ function chart(rows){
   const pad = Math.max((hi - lo) * 0.15, 1); lo -= pad; hi += pad;
   const x = i => pl + (W - pl - pr) * (pts.length === 1 ? 0 : i / (pts.length - 1));
   const y = v => pt + (H - pt - pb) * (1 - (v - lo) / (hi - lo));
-  const col = cssv(bal >= 100 ? "--win" : "--loss"), ink3 = cssv("--ink3"), grid = cssv("--line2"), card = cssv("--card");
+  const col = cssv(bal >= 100 ? "--win-line" : "--loss-line"), ink3 = cssv("--ink3"), grid = cssv("--line2"), card = cssv("--card");
   const ticks = [lo + pad, (lo + hi) / 2, hi - pad];
   const g = ticks.map(t => `<line x1="${pl}" x2="${W-pr}" y1="${y(t)}" y2="${y(t)}" stroke="${grid}" stroke-width="1"/>
     <text x="${pl-8}" y="${y(t)+4}" text-anchor="end" font-size="11" fill="${ink3}">${t.toFixed(1)}</text>`).join("");
