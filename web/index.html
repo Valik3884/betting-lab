@@ -1,454 +1,505 @@
 <!DOCTYPE html>
-<html lang="uk" data-theme="light">
+<html lang="uk">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
+<meta name="description" content="Віртуальний тест прогнозів ШІ на спорт: 4 стратегії управління банком на тих самих ставках, без реальних грошей.">
 <meta name="theme-color" content="#F7F6F2">
 <title>Betting Lab — віртуальний тест</title>
-<script>/* тема до першого малювання, щоб не блимало */
-(function(){var t=localStorage.getItem("theme2");if(t==="dark")document.documentElement.dataset.theme="dark";})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root,[data-theme=light]{
-  color-scheme:light;
-  --bg:#F7F6F2;--card:#FFFFFF;--card2:#FFFFFF;--line:#E6E4DD;--line2:#D9D6CC;
-  --ink:#14171A;--ink2:#646E78;--ink3:#6B747E;
-  --win:#047857;--loss:#B91C1C;--win-line:#059669;--loss-line:#DC2626;--gold:#B45309;--gold-bg:#FEF3C7;--gold-line:#D97706;--bar:#257de0;--track:#EFEDE6;
-  --win-bg:#E7F6EF;--loss-bg:#FDECEC;--chip:#EFEDE6;
-  --hover:#C9C5B8;--tip-bg:#14171A;--tip-ink:#fff;--shadow:0 1px 2px rgba(20,23,26,.04);
-  --tabs-bg:#EFEDE6;--tab-ink:#5A636D;--tab-on-bg:#14171A;--tab-on-ink:#FFFFFF;--tab-on-sub:rgba(255,255,255,.72);
-  --skip-bg:#FBFAF7;--skip-ink:#2B3036;
-}
-[data-theme=dark]{
-  color-scheme:dark;
-  --bg:#090B10;--card:#11151F;--card2:#161B27;--line:rgba(255,255,255,.06);--line2:rgba(255,255,255,.11);
-  --ink:#F3F4F6;--ink2:#8B94A5;--ink3:#7C8596;
-  --win:#10B981;--loss:#EF4444;--win-line:#10B981;--loss-line:#EF4444;--gold:#F59E0B;--gold-bg:rgba(245,158,11,.12);--gold-line:#F59E0B;--bar:#338ced;--track:rgba(255,255,255,.06);
-  --win-bg:rgba(16,185,129,.12);--loss-bg:rgba(239,68,68,.12);--chip:rgba(255,255,255,.04);
-  --hover:rgba(255,255,255,.18);--tip-bg:#F3F4F6;--tip-ink:#090B10;--shadow:none;
-  --tabs-bg:#11151F;--tab-ink:#8B94A5;--tab-on-bg:#1E2433;--tab-on-ink:#F3F4F6;--tab-on-sub:#8B94A5;
-  --skip-bg:#0F131C;--skip-ink:#D5D9DF;
+:root{
+  --bg:#F7F6F2;--card:#FFFFFF;--line:#E6E4DD;--line2:#D9D6CC;--ink:#14171A;--ink2:#646E78;--ink3:#6B747E;
+  --win:#047857;--loss:#B91C1C;--win-line:#059669;--loss-line:#DC2626;--win-bg:#E7F6EF;--loss-bg:#FDECEC;
+  --gold:#B45309;--gold-bg:#FEF3C7;--gold-line:#D97706;--chip:#EFEDE6;--track:#EFEDE6;--soft:#FBFAF7;
+  --tip-bg:#14171A;--tip-ink:#fff;--shadow:0 1px 2px rgba(20,23,26,.04);
 }
 *{box-sizing:border-box}
 html,body{overflow-x:hidden}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  font-feature-settings:"cv11","ss01";-webkit-font-smoothing:antialiased;padding-bottom:calc(32px + env(safe-area-inset-bottom));
-  transition:background .2s,color .2s}
-.n,.big,.odds,.mini .v,.roi,td,.pnl,.when,.src b,.prob{font-variant-numeric:tabular-nums}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-svg.i{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  -webkit-font-smoothing:antialiased;padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+.n,.big,td,.res,.pill,.odds,.stk{font-variant-numeric:tabular-nums}
+.wrap{max-width:940px;margin:0 auto;padding:0 16px}
+svg.i{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+button{font-family:inherit}
 
 /* шапка */
-header{padding:calc(22px + env(safe-area-inset-top)) 0 6px}
-.top{display:flex;align-items:center;gap:12px}
-.logo{width:34px;height:34px;border-radius:9px;border:1px solid var(--line2);background:var(--card);display:grid;place-items:center;color:var(--win-line);flex:none}
-.logo svg{width:18px;height:18px}
+header{padding:calc(20px + env(safe-area-inset-top)) 0 4px}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{width:34px;height:34px;border-radius:9px;border:1px solid var(--line2);background:var(--card);display:grid;place-items:center;color:var(--ink);flex:none}
 h1{margin:0;font-size:18px;font-weight:700;letter-spacing:-.2px}
-.sub{color:var(--ink2);font-size:13px;margin-top:1px}
-.theme{margin-left:auto;display:flex;align-items:center;gap:6px;border:1px solid var(--line2);background:var(--chip);color:var(--ink2);
-  border-radius:9px;padding:7px 10px;font:500 13px Inter,system-ui;cursor:pointer;transition:color .15s,border-color .15s;flex:none}
-.theme:hover{color:var(--ink);border-color:var(--hover)}
-.status{display:flex;align-items:center;gap:8px;margin-top:14px;color:var(--ink2);font-size:13px}
+.sub{color:var(--ink2);font-size:13px}
+.pill{margin-left:auto;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);background:var(--card);
+  color:var(--ink2);border-radius:99px;padding:5px 11px;font-size:13px;font-weight:500;white-space:nowrap}
+.pill b{color:var(--ink);font-weight:600}
+.status{display:flex;align-items:center;gap:8px;margin-top:12px;color:var(--ink2);font-size:13px;flex-wrap:wrap}
 .status i{width:6px;height:6px;border-radius:50%;background:var(--win-line);box-shadow:0 0 0 3px var(--win-bg);flex:none}
+.status span{flex:1;min-width:0}
 
 /* вкладки */
-.tabs{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 10px}
-.tabs-in{display:flex;gap:4px;width:100%;background:var(--tabs-bg);border:1px solid var(--line);border-radius:12px;padding:4px}
-.tab{flex:1;border:0;background:transparent;color:var(--tab-ink);border-radius:9px;padding:9px 8px;font:600 14px Inter,system-ui;cursor:pointer;transition:background .15s,color .15s}
-.tab small{display:block;font-weight:400;font-size:11.5px;color:var(--tab-ink);margin-top:1px}
-.tab:hover{color:var(--ink)}
-.tab[aria-selected=true]{background:var(--tab-on-bg);color:var(--tab-on-ink);box-shadow:0 1px 2px rgba(20,23,26,.12)}
-.tab[aria-selected=true] small{color:var(--tab-on-sub)}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 8px}
+.tabs-in{display:flex;gap:4px;background:#EFEDE6;border:1px solid var(--line);border-radius:12px;padding:4px}
+.tab{flex:1;border:0;background:transparent;color:#5A636D;border-radius:9px;padding:9px 8px;font-weight:600;font-size:14px;cursor:pointer}
+.tab small{display:block;font-weight:400;font-size:11.5px;margin-top:1px}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;box-shadow:0 1px 2px rgba(20,23,26,.12)}
+.tab[aria-selected=true] small{color:rgba(255,255,255,.72)}
 
-/* картки */
-section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:12px 0;box-shadow:var(--shadow)}
-h2{font-size:13.5px;font-weight:600;color:var(--ink);margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;letter-spacing:.1px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0;box-shadow:var(--shadow)}
+h2{font-size:14px;font-weight:600;margin:0 0 14px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 h2 .hint{font-weight:400;color:var(--ink3);font-size:12.5px;margin-left:auto}
-.empty{color:var(--ink2);font-size:14px}
+.muted{color:var(--ink2)}
 .pos{color:var(--win)}.neg{color:var(--loss)}
+.empty{color:var(--ink2);font-size:14px;line-height:1.6;background:var(--soft);border:1px dashed var(--line2);border-radius:11px;padding:16px;text-align:center}
+.banner{background:var(--gold-bg);color:#7C3E06;border:1px solid #F5DFA8;border-radius:12px;padding:12px 14px;font-size:14px;margin:12px 0}
+#state{padding:70px 0;text-align:center;color:var(--ink2)}
 
-/* банкрол */
-.bank{display:grid;grid-template-columns:1.15fr 1fr;gap:12px}
-@media(max-width:520px){.bank{grid-template-columns:1fr}}
-.board .l{font-size:13px;color:var(--ink2)}
-.big{font-size:44px;font-weight:700;letter-spacing:-1.5px;line-height:1.1;margin-top:4px}
-.big small{font-size:16px;font-weight:500;color:var(--ink2);letter-spacing:0;margin-left:5px}
-.delta{display:inline-flex;gap:6px;margin-top:10px;border-radius:7px;padding:3px 9px;font-size:13px;font-weight:600;background:var(--chip);color:var(--ink2)}
+/* картки рахунків */
+.accs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+@media(max-width:860px){.accs{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.accs{grid-template-columns:1fr}}
+.acc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;box-shadow:var(--shadow);min-width:0}
+.acc.burned{background:var(--soft)}
+.acc .name{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
+.acc .rule{font-size:12px;color:var(--ink3);margin-top:2px}
+.big{font-size:28px;font-weight:700;letter-spacing:-1px;line-height:1.15;margin:8px 0 6px}
+.kv{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--ink2)}
+.delta{border-radius:7px;padding:2px 8px;font-weight:600;background:var(--chip);color:var(--ink2)}
 .delta.pos{background:var(--win-bg);color:var(--win)}.delta.neg{background:var(--loss-bg);color:var(--loss)}
-.minis{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.mini{border:1px solid var(--line);border-radius:11px;padding:12px 13px;min-width:0;transition:border-color .2s}
-.mini:hover{border-color:var(--line2)}
-.mini .l{font-size:12px;color:var(--ink2)}
-.mini .v{font-size:21px;font-weight:700;margin-top:2px;letter-spacing:-.3px}
-.mini .d{font-size:12px;color:var(--ink3)}
+.meter{height:5px;background:var(--track);border-radius:99px;overflow:hidden;margin-top:12px}
+.meter i{display:block;height:100%;background:var(--ink3);border-radius:99px}
+.cap{font-size:12px;color:var(--ink3);margin-top:6px;display:flex;justify-content:space-between;gap:8px}
+.burnt{margin-left:auto;font-size:11px;font-weight:600;color:#fff;background:var(--loss);border-radius:5px;padding:1px 7px}
+@media(max-width:560px){
+  .acc{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 12px;padding:13px 14px}
+  .acc .name,.acc .rule{grid-column:1/-1}
+  .big{font-size:24px;margin:4px 0 0}
+  .acc .kv{justify-content:flex-end}
+  .acc .meter,.acc .cap{grid-column:1/-1}
+}
 
 /* графік */
+.legend{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.lg{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:8px;
+  padding:5px 10px;font-size:13px;cursor:pointer}
+.lg .sw{width:14px;height:3px;border-radius:2px}
+.lg[aria-pressed=false]{color:var(--ink3);background:var(--soft)}
+.lg[aria-pressed=false] .sw{opacity:.25}
 .chart{position:relative;touch-action:pan-y}
-.chart svg{display:block;width:100%;height:200px;overflow:visible}
-.tip{position:absolute;pointer-events:none;background:var(--tip-bg);color:var(--tip-ink);font-size:12.5px;border-radius:8px;padding:6px 9px;white-space:nowrap;transform:translate(-50%,-118%);display:none;z-index:2}
-
-/* шкали */
-.meter{height:6px;background:var(--track);border-radius:99px;overflow:hidden}
-.meter i{display:block;height:100%;border-radius:99px;background:var(--bar)}
-.src{margin:12px 0}
-.src .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-bottom:7px}
-.src b{font-weight:600}
-.best{font-size:11px;font-weight:600;color:var(--win);background:var(--win-bg);border-radius:6px;padding:1px 7px;margin-left:8px}
-.grp{font-size:12px;color:var(--ink3);margin-top:16px}
-.grp:first-child{margin-top:0}
-.note{font-size:13px;color:var(--ink2);margin-top:14px;line-height:1.5}
-
-/* впевненість */
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.cbox{border:1px solid var(--line);border-radius:12px;padding:16px;transition:border-color .2s}
-.cbox:hover{border-color:var(--line2)}
-.cbox .tag{font-size:12px;color:var(--ink2)}
-.cbox .roi{font-size:28px;font-weight:700;letter-spacing:-.5px;margin:4px 0 2px}
-.cbox .d{font-size:12.5px;color:var(--ink3)}
+.chart svg{display:block;width:100%;height:230px;overflow:visible}
+.chart text{font-size:11px;fill:var(--ink3);font-variant-numeric:tabular-nums}
+.tip{position:absolute;pointer-events:none;background:var(--tip-bg);color:var(--tip-ink);font-size:12.5px;border-radius:8px;padding:7px 10px;
+  white-space:nowrap;display:none;z-index:2;line-height:1.5}
+.tip .r{display:flex;align-items:center;gap:6px}
+.tip .r b{margin-left:auto;padding-left:12px;font-weight:600}
 
 /* таблиці */
-table{width:100%;border-collapse:collapse;font-size:14px}
-th{font-size:12px;color:var(--ink3);font-weight:500;text-align:right;padding:0 4px 8px;border-bottom:1px solid var(--line)}
-td{text-align:right;padding:11px 4px;border-bottom:1px solid var(--line)}
+.tw{overflow-x:auto;margin:0 -4px;padding:0 4px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{font-size:12px;color:var(--ink3);font-weight:500;text-align:right;padding:0 5px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{text-align:right;padding:10px 5px;border-bottom:1px solid var(--line);white-space:nowrap}
 th:first-child,td:first-child{text-align:left}
 tr:last-child td{border-bottom:0}
-.skipbar{display:grid;grid-template-columns:1fr auto;gap:7px 10px;align-items:center;margin:12px 0;font-size:14px}
-.skipbar .meter{grid-column:1/-1}
-.skipbar .meter i{background:var(--ink3)}
+td .dot{margin-right:7px;vertical-align:1px}
+@media(max-width:420px){table{font-size:12.5px}th,td{padding-left:3px;padding-right:3px}}
+.tt{font-size:12.5px;color:var(--ink2);margin:16px 0 8px;font-weight:600}
+.tt:first-child{margin-top:0}
+.note{font-size:12.5px;color:var(--ink3);margin-top:12px;line-height:1.55}
+.tag-burn{font-size:11px;font-weight:600;color:var(--loss);background:var(--loss-bg);border-radius:5px;padding:1px 6px}
+.tag-burn{margin-left:6px}
+@media(max-width:560px){.hm{display:none}details.acc2>summary .hint{display:none}details.acc2>summary .chev{margin-left:auto}}
 
-/* купони */
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
-.chip{border:1px solid var(--line2);background:transparent;color:var(--ink2);border-radius:8px;padding:6px 12px;font:500 13px Inter,system-ui;cursor:pointer;transition:color .15s,border-color .15s,background .15s}
-.chip:hover{color:var(--ink);border-color:var(--hover)}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.slip{border:1px solid var(--line);border-radius:12px;margin:10px 0;overflow:hidden;background:var(--card);
-  transition:border-color .2s,transform .2s,opacity .2s}
-.slip:hover{border-color:var(--line2);transform:translateY(-1px)}
-.slip.skip{background:var(--skip-bg)}
-.slip.skip .teams{color:var(--skip-ink);font-weight:500}
-.slip.bet{box-shadow:inset 3px 0 0 var(--ink3)}
-.slip.bet.res-open{box-shadow:inset 3px 0 0 var(--gold-line)}
-.slip.bet.res-W{box-shadow:inset 3px 0 0 var(--win-line)}
-.slip.bet.res-L{box-shadow:inset 3px 0 0 var(--loss-line)}
-.slip summary{list-style:none;cursor:pointer;padding:16px 18px;display:block}
-.slip summary::-webkit-details-marker{display:none}
-.row1{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink2);flex-wrap:wrap}
-.badge{font-size:11px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;border:1px solid var(--line2);border-radius:5px;padding:1px 6px;color:var(--ink2)}
-.when{margin-left:auto;white-space:nowrap}
-.teams{font-weight:600;font-size:15.5px;margin:6px 0 10px;overflow-wrap:anywhere;letter-spacing:-.1px}
-.row3{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.pick{font-size:14px;min-width:0;flex:1}
-.pick .k{color:var(--ink3);font-size:12px;display:block}
-.odds{border:1px solid var(--line2);color:var(--ink);font-weight:700;font-size:15px;border-radius:8px;padding:4px 10px;min-width:56px;text-align:center}
-.res-open .odds{color:var(--gold);border-color:var(--gold-line);background:var(--gold-bg)}
-.stamp{font-size:12px;font-weight:600;border-radius:6px;padding:3px 8px;white-space:nowrap}
-.st-open{color:var(--gold);background:var(--gold-bg)}
-.st-W{color:var(--win);background:var(--win-bg)}
-.st-L{color:var(--loss);background:var(--loss-bg)}
-.st-P,.st-V,.st-skip{color:var(--ink2);background:var(--chip);border:1px solid var(--line)}
-.pnl{font-weight:700;font-size:14px;white-space:nowrap}
-.score{font-size:13px;color:var(--ink2);margin-left:auto}
-.score b{color:var(--ink)}
-.det{border-top:1px solid var(--line);padding:14px 18px 16px;font-size:14px;color:var(--ink)}
-.det p{margin:8px 0;line-height:1.55}
-.det .k{color:var(--ink2)}
-.prob{display:grid;grid-template-columns:auto repeat(3,1fr);gap:5px 12px;margin:10px 0;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+/* спільні результати */
+.minis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media(max-width:560px){.minis{grid-template-columns:1fr 1fr}}
+.mini{border:1px solid var(--line);border-radius:11px;padding:11px 13px;min-width:0}
+.mini .l{font-size:12px;color:var(--ink2)}
+.mini .v{font-size:20px;font-weight:700;margin-top:2px;letter-spacing:-.3px;font-variant-numeric:tabular-nums}
+.mini .d{font-size:12px;color:var(--ink3)}
+
+/* акордеон */
+details.acc2{border:1px solid var(--line);border-radius:14px;background:var(--card);margin:12px 0;box-shadow:var(--shadow);overflow:hidden}
+details.acc2>summary{list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;font-size:14px;display:flex;align-items:center;gap:10px}
+details.acc2>summary::-webkit-details-marker{display:none}
+details.acc2>summary .hint{font-weight:400;color:var(--ink3);font-size:12.5px;margin-left:auto}
+details.acc2>summary .chev{transition:transform .2s;color:var(--ink3)}
+details.acc2[open]>summary .chev{transform:rotate(180deg)}
+.acc2 .body{padding:0 18px 18px}
+.src{margin:12px 0}
+.src .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-bottom:7px}
+.src .meter{margin-top:0;height:6px}
+.best{font-size:11px;font-weight:600;color:var(--win);background:var(--win-bg);border-radius:6px;padding:1px 7px;margin-left:8px}
+.skipbar{display:grid;grid-template-columns:1fr auto;gap:7px 10px;align-items:center;margin:12px 0;font-size:14px}
+.skipbar .meter{grid-column:1/-1;margin-top:0}
+.budget{display:grid;gap:14px}
+.budget .row{display:grid;grid-template-columns:1fr auto;gap:7px 10px;align-items:center;font-size:14px}
+.budget .row .meter{grid-column:1/-1;margin-top:0}
+
+/* журнал */
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.chip{border:1px solid var(--line2);background:transparent;color:var(--ink2);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:500;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip .c{opacity:.6;margin-left:4px}
+.item{border:1px solid var(--line);border-radius:12px;margin:8px 0;overflow:hidden;background:var(--card);box-shadow:inset 3px 0 0 var(--line2)}
+.item.t-W{box-shadow:inset 3px 0 0 var(--win-line)}.item.t-L{box-shadow:inset 3px 0 0 var(--loss-line)}
+.item.t-open{box-shadow:inset 3px 0 0 var(--gold-line)}
+.item.t-skip{background:var(--soft)}
+.item summary{list-style:none;cursor:pointer;padding:13px 15px;display:grid;grid-template-columns:1fr auto;gap:3px 10px;align-items:center}
+.item summary::-webkit-details-marker{display:none}
+.row1{grid-column:1/-1;display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--ink2);flex-wrap:wrap}
+.row1 .when{margin-left:auto;white-space:nowrap}
+.match{font-weight:700;font-size:15.5px;overflow-wrap:anywhere;letter-spacing:-.1px}
+.item.t-skip .match{font-weight:600;color:#2B3036}
+.pick{font-size:13.5px;color:var(--ink);margin-top:2px}
+.pick .odds{display:inline-block;border:1px solid var(--line2);border-radius:6px;padding:0 7px;font-weight:700;margin-left:6px}
+.badge{font-size:11px;font-weight:600;letter-spacing:.3px;border:1px solid var(--line2);border-radius:5px;padding:1px 6px;color:var(--ink2)}
+.badge.gray{background:var(--chip);border-color:var(--chip);color:var(--ink2)}
+.badge.amber{background:var(--gold-bg);border-color:var(--gold-bg);color:var(--gold)}
+.badge.W{background:var(--win-bg);border-color:var(--win-bg);color:var(--win)}
+.badge.L{background:var(--loss-bg);border-color:var(--loss-bg);color:var(--loss)}
+.res{text-align:right;font-weight:700;font-size:15px}
+.res small{display:block;font-weight:500;font-size:12px;color:var(--ink3)}
+.res.dim{color:var(--ink2);font-weight:600;font-size:13.5px}
+.stk{grid-column:1/-1;display:flex;gap:4px 12px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2);margin-top:4px}
+.stk span{display:inline-flex;align-items:center;gap:5px}
+.stk .pos,.stk .neg{font-weight:600}
+.stk .dot{width:7px;height:7px}
+.more{padding:0 15px 15px;font-size:13.5px}
+.more p{margin:10px 0 0;line-height:1.55}
+.more .k{color:var(--ink2)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px 14px;padding-top:10px;border-top:1px solid var(--line)}
+.grid2 div span{display:block;font-size:11.5px;color:var(--ink3)}
+.grid2 div b{font-weight:600;font-variant-numeric:tabular-nums}
+.prob{display:grid;grid-template-columns:auto repeat(3,1fr);gap:5px 12px;margin:12px 0 0;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-variant-numeric:tabular-nums}
 .prob div{text-align:right}.prob div:nth-child(4n+1){text-align:left;color:var(--ink2)}
 .prob .h{color:var(--ink3);font-size:12px}
-.more{width:100%;margin-top:10px;border:1px solid var(--line2);background:transparent;color:var(--ink);border-radius:10px;padding:11px;font:500 14px Inter,system-ui;cursor:pointer}
-.more:hover{border-color:var(--hover)}
-
-/* бюджет */
-.budget{display:grid;gap:16px}
-.budget .row{display:grid;grid-template-columns:auto 1fr auto;gap:8px 10px;align-items:center;font-size:14px}
-.budget .row .meter{grid-column:1/-1}
-.budget svg.i{color:var(--ink2)}
-footer{color:var(--ink3);font-size:12px;text-align:center;margin:22px 0 0}
-#state{padding:70px 0;text-align:center;color:var(--ink2)}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.aibox{margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--soft)}
+.aibox p{margin:6px 0 0}
+.aibox .da{border-left:3px solid var(--gold-line);padding-left:10px;margin-top:10px}
+.aibox .da b{display:block;font-size:12px;color:var(--gold);margin-bottom:2px}
+.btn{display:block;width:100%;margin-top:10px;border:1px solid var(--line2);background:var(--card);border-radius:10px;padding:10px;font-size:14px;font-weight:500;color:var(--ink);cursor:pointer}
+footer{color:var(--ink3);font-size:12.5px;line-height:1.6;margin-top:18px}
+footer a{color:var(--ink2)}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-logo" viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
-  <symbol id="i-signal" viewBox="0 0 24 24"><path d="M4 20v-4M9 20v-8M14 20V8M19 20V4"/></symbol>
-</svg>
 <div class="wrap">
-  <header>
-    <div class="top">
-      <div class="logo"><svg class="i"><use href="#i-logo"/></svg></div>
-      <div><h1>Betting Lab</h1><div class="sub">Віртуальний тест прогнозів · без реальних грошей</div></div>
-      <button class="theme" id="theme" type="button" aria-label="Змінити тему"></button>
-    </div>
-    <div class="status"><i></i><span id="upd">завантаження…</span></div>
-  </header>
-  <div class="tabs"><div class="tabs-in" role="tablist">
-    <button class="tab" role="tab" data-cat="core">Core<small>NBA · топ-ліги · теніс</small></button>
-    <button class="tab" role="tab" data-cat="test">Test<small>Бундесліга · NHL · UFC</small></button>
-  </div></div>
-  <div id="state">Завантаження…</div>
-  <main id="app" hidden>
-    <section><h2>Банкрол<span class="hint">старт 100 од.</span></h2><div class="bank" id="bank"></div></section>
-    <section><h2>Динаміка балансу<span class="hint">після кожної закритої ставки</span></h2><div class="chart" id="chart"></div></section>
-    <section><h2>Купони<span class="hint">натисніть, щоб розгорнути</span></h2><div class="chips" id="filters"></div><div id="list"></div></section>
-    <section><h2>Точність прогнозів<span class="hint">Brier · менше — краще</span></h2><div id="brier"></div></section>
-    <section><h2>За впевненістю ШІ</h2><div id="conf"></div></section>
-    <section><h2>За лігами</h2><div id="leagues"></div></section>
-    <section><h2>Чому без ставки</h2><div id="skips"></div></section>
-    <section><h2>Бюджет</h2><div class="budget" id="budget"></div></section>
-  </main>
-  <footer>Betting Lab · віртуальний експеримент · не є порадою робити реальні ставки</footer>
+<header>
+  <div class="top">
+    <div class="logo"><svg viewBox="0 0 24 24" class="i" style="width:18px;height:18px"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/></svg></div>
+    <div><h1>Betting Lab</h1><div class="sub">Віртуальний тест прогнозів · без реальних грошей</div></div>
+    <span class="pill" id="aipill" title="Витрати на ШІ">ШІ: <b>—</b></span>
+  </div>
+  <div class="status" id="status"><i></i><span>Завантаження…</span></div>
+</header>
+
+<div class="tabs"><div class="tabs-in" role="tablist">
+  <button class="tab" role="tab" data-cat="core" aria-selected="true">Core<small>NBA · топ-ліги · теніс</small></button>
+  <button class="tab" role="tab" data-cat="test" aria-selected="false">Test<small>Бундесліга · NHL · UFC</small></button>
+</div></div>
+
+<div id="state">Завантаження…</div>
+<main id="app" hidden>
+<div id="banner"></div>
+<div class="accs" id="accs"></div>
+
+<section>
+  <h2>Баланс у часі <span class="hint" id="charthint"></span></h2>
+  <div class="legend" id="legend"></div>
+  <div class="chart" id="chart"></div>
+</section>
+
+<section>
+  <h2>Порівняння стратегій <span class="hint">ті самі ставки — різний розмір</span></h2>
+  <div id="compare"></div>
+</section>
+
+<section>
+  <h2>Якість прогнозів <span class="hint">спільна для всіх 4 стратегій</span></h2>
+  <div id="common"></div>
+</section>
+
+<details class="acc2">
+  <summary>Точність прогнозів <span class="hint">Brier: ШІ, формула, ринок</span>
+    <svg class="i chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+  <div class="body" id="brier"></div>
+</details>
+<details class="acc2">
+  <summary>За впевненістю ШІ і лігами <span class="hint">ROI на поставлене</span>
+    <svg class="i chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+  <div class="body" id="split"></div>
+</details>
+<details class="acc2">
+  <summary>Чому без ставки <span class="hint" id="skiphint"></span>
+    <svg class="i chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+  <div class="body" id="skips"></div>
+</details>
+<details class="acc2">
+  <summary>Бюджет <span class="hint">ШІ і запити коефіцієнтів</span>
+    <svg class="i chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+  <div class="body"><div class="budget" id="budget"></div></div>
+</details>
+
+<section>
+  <h2>Журнал <span class="hint" id="jhint"></span></h2>
+  <div class="chips" id="filters"></div>
+  <div id="journal"></div>
+</section>
+</main>
+
+<footer>
+  4 стратегії ставлять на одні й ті самі матчі за тими самими прогнозами. Відрізняється лише розмір ставки:
+  Надійна — 1% банку, Збалансована — ¼ Келлі (0.5–3%), Ризикова — ½ Келлі (1–6%), Екстремальна — 10% банку.
+  Ставка рахується від балансу на початок вечора. Ризикова й Екстремальна «згорають» при балансі нижче $10.
+  Кожен рахунок стартує з $100, окремо для Core і Test. Запуск щодня о 18:00 за Варшавою. Не є порадою робити реальні ставки.
+  <br><a href="https://github.com/Valik3884/betting-lab" rel="noopener">Код і правила</a>
+</footer>
 </div>
+
 <script>
 "use strict";
-const TZ = "Europe/Warsaw";
-const SKIP = {LOW_DATA:"мало даних", ODDS_RANGE:"коефіцієнт поза 1.35–3.50", LOW_CONFIDENCE:"низька впевненість",
-  LOW_EDGE:"перевага менше 3.5%", SUSPICIOUS_EDGE:"підозріло велика перевага", LATE:"відповідь після старту",
-  NO_ODDS:"немає коефіцієнтів", DATA_ERROR:"анульовано: помилка даних"};
-const RES = {W:"виграш", L:"програш", P:"повернення", V:"скасовано"};
-const OUT = {home:"господарі", away:"гості", draw:"нічия", over:"більше", under:"менше",
-  player_a:"гравець A", player_b:"гравець B", fighter_a:"боєць A", fighter_b:"боєць B"};
-let DATA = null, CAT = "core", FILTER = "all", SHOWN = 30;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const minus=s=>s.replace("-","−");
+const usd=(x,sign)=>x==null||isNaN(x)?"—":minus((sign&&x>0?"+":"")+(x<0?"-":"")+"$"+Math.abs(x).toFixed(2));
+const pct=(x,sign=true,d=1)=>x==null?"—":minus((sign&&x>0?"+":"")+(x*100).toFixed(d)+"%");
+const num=(v,d=2)=>v===null||v===undefined||v===""||isNaN(v)?"—":Number(v).toFixed(d);
+const cls=x=>x>0?"pos":x<0?"neg":"";
+const MON=["січ","лют","бер","кві","тра","чер","лип","сер","вер","жов","лис","гру"];
+const dshort=s=>{if(!s)return"";const[y,m,d]=s.slice(0,10).split("-");return `${+d} ${MON[m-1]}`;};
+const dfull=s=>{if(!s)return"";const[y,m,d]=s.slice(0,10).split("-");return `${d}.${m}.${y}`;};
+const TZ="Europe/Warsaw";
+const when=iso=>iso?new Date(iso).toLocaleString("uk-UA",{timeZone:TZ,day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}):"";
+const plural=(n,a,b,c)=>{const m=n%10,h=n%100;return m===1&&h!==11?a:m>=2&&m<=4&&(h<12||h>14)?b:c;};
+const meter=p=>`<div class="meter"><i style="width:${Math.max(2,Math.min(100,p))}%"></i></div>`;
+const SKIP={LOW_DATA:"мало даних",ODDS_RANGE:"коефіцієнт поза 1.35–3.50",LOW_CONFIDENCE:"низька впевненість ШІ",
+  LOW_EDGE:"перевага менше 3.5%",SUSPICIOUS_EDGE:"підозріло велика перевага",LATE:"відповідь після старту",
+  NO_ODDS:"немає коефіцієнтів",DATA_ERROR:"анульовано: помилка даних"};
+const RES={W:"виграш",L:"програш",P:"повернення",V:"скасовано"};
+const OUT={home:"господарі",away:"гості",draw:"нічия",over:"більше",under:"менше",player_a:"гравець A",player_b:"гравець B",fighter_a:"боєць A",fighter_b:"боєць B"};
+const FILTERS=[["all","Усі"],["bet","Ставки"],["open","У грі"],["skip","Без ставки"]];
+let ST=null,ROWS=[],S=[],cat="core",filter="all",shown=20,hidden={};
 
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const num = (v, d=2) => (v === null || v === undefined || v === "" || isNaN(v)) ? "—" : Number(v).toFixed(d);
-const sign = v => v > 0 ? "+" : "";
-const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "";
-const fmtDate = iso => iso ? new Date(iso).toLocaleString("uk-UA", {timeZone:TZ, day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"}) : "";
-const meter = pct => `<div class="meter"><i style="width:${Math.max(2, Math.min(100, pct))}%"></i></div>`;
-const icon = id => `<svg class="i"><use href="#i-${id}"/></svg>`;
-const cssv = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+Promise.all([fetch("stats.json?"+Date.now()),fetch("journal.json?"+Date.now())])
+  .then(async([a,b])=>{if(!a.ok||!b.ok)throw new Error("HTTP "+a.status);ST=await a.json();ROWS=await b.json();init();})
+  .catch(e=>{$("#state").textContent="Не вдалося завантажити дані ("+e.message+"). Спробуйте оновити сторінку.";$("#status").innerHTML="<i></i><span>немає зв’язку</span>";});
 
-/* ---- тема ---- */
-function paintThemeBtn(){
-  const dark = document.documentElement.dataset.theme === "dark";
-  document.getElementById("theme").innerHTML = dark ? icon("sun") + "Світла" : icon("moon") + "Темна";
-  document.querySelector('meta[name=theme-color]').content = dark ? "#090B10" : "#F7F6F2";
+function init(){
+  S=ST.strategies;
+  const b=ST.budget||{};
+  $("#aipill").innerHTML=`ШІ: <b>${usd(b.ai_spent_total)}</b> / $${num(b.ai_cap_total)}`;
+  $("#status").innerHTML=`<i></i><span>Оновлено ${when(b.last_run||ST.updated_at)} · щодня о 18:00 · записів у журналі ${ROWS.length}</span>`;
+  const h=location.hash.slice(1);if(["core","test"].includes(h))cat=h;
+  document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{cat=t.dataset.cat;shown=20;history.replaceState(null,"","#"+cat);render();});
+  let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(chart,120);});
+  $("#state").hidden=true;$("#app").hidden=false;
+  budget(b);render();
 }
-document.getElementById("theme").addEventListener("click", () => {
-  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = next; localStorage.setItem("theme2", next);
-  paintThemeBtn(); if(DATA) chart(DATA.rows.filter(r => r.category === CAT));
-});
-paintThemeBtn();
-
-async function load(){
-  try{
-    const v = Date.now();
-    const [s, j] = await Promise.all([fetch("stats.json?v="+v), fetch("journal.json?v="+v)]);
-    if(!s.ok || !j.ok) throw new Error("HTTP " + s.status + "/" + j.status);
-    DATA = {stats: await s.json(), rows: await j.json()};
-  }catch(e){
-    document.getElementById("state").textContent = "Не вдалося завантажити дані (" + e.message + "). Спробуйте оновити сторінку.";
-    document.getElementById("upd").textContent = "немає зв’язку";
-    return;
-  }
-  const h = location.hash.slice(1);
-  CAT = ["core","test"].includes(h) ? h : (localStorage.getItem("cat") || "core");
-  document.getElementById("state").hidden = true;
-  document.getElementById("app").hidden = false;
-  const b = DATA.stats.budget || {};
-  document.getElementById("upd").textContent = "Оновлено " + fmtDate(b.last_run || DATA.stats.updated_at) + " · щодня о 18:00";
-  budget(b); render();
-}
+const C=()=>ST.categories[cat];
+const lab=k=>(S.find(s=>s.key===k)||{}).label||k;
+const col=k=>(S.find(s=>s.key===k)||{}).color||"#888";
 
 function render(){
-  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t.dataset.cat === CAT));
-  const c = DATA.stats.categories[CAT];
-  const rows = DATA.rows.filter(r => r.category === CAT);
-  bank(c); chart(rows); list(rows); brier(c); conf(c); leagues(c); skips(c);
+  document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.cat===cat));
+  banner();accs();legend();chart();compare();common();brier();split();skips();filters();journal();
 }
 
-function bank(c){
-  const b = c.bets, bal = 100 + (b.profit || 0);
-  const mini = (l, v, d) => `<div class="mini"><div class="l">${l}</div><div class="v">${v}</div><div class="d">${d}</div></div>`;
-  document.getElementById("bank").innerHTML =
-    `<div class="board"><div class="l">Віртуальний баланс</div>
-       <div class="big">${num(bal,2)}<small>од.</small></div>
-       <span class="delta ${cls(b.profit)}"><span class="n">${sign(b.profit)}${num(b.profit,2)} од.</span><span>·</span><span class="n">ROI ${b.roi_pct===null?"—":sign(b.roi_pct)+num(b.roi_pct,1)+"%"}</span></span></div>
-     <div class="minis">
-       ${mini("Закрито", b.n, `${b.wins} В · ${b.losses} П${b.pushes?" · "+b.pushes+" пов.":""}`)}
-       ${mini("У грі", `<span style="color:${c.open_bets ? "var(--gold)" : "inherit"}">${c.open_bets}</span>`, "відкриті ставки")}
-       ${mini("Влучність", b.hit_rate_pct===null?"—":num(b.hit_rate_pct,0)+"%", "частка виграшів")}
-       ${mini("Сер. коефіцієнт", num(b.avg_odds,2), `поставлено ${num(b.staked,2)} од.`)}
-     </div>`;
+function banner(){
+  const c=C(),n=c.accounts[0].bets,open=c.accounts[0].open_bets;
+  $("#banner").innerHTML=n||open?"":`<div class="banner">Закритих ставок у ${cat==="core"?"Core":"Test"} ще немає. Усі 4 рахунки стоять на $${ST.start_balance}. Перші ставки з’являться після вечірнього запуску о 18:00.</div>`;
 }
 
-function chart(rows){
-  const el = document.getElementById("chart");
-  const bets = rows.filter(r => r.decision === "BET" && ["W","L","P"].includes(r.result))
-    .sort((a,b) => (a.settled_at+a.start).localeCompare(b.settled_at+b.start));
-  if(!bets.length){ el.innerHTML = '<div class="empty">Ще немає закритих ставок — графік з’явиться після першої.</div>'; return; }
-  let bal = 100; const pts = [{bal:100, r:null}];
-  bets.forEach(r => { bal += Number(r.pnl); pts.push({bal, r}); });
-  const W = Math.max(el.clientWidth, 260), H = 200, pl = 40, pr = 10, pt = 10, pb = 22;
-  const vals = pts.map(p => p.bal); let lo = Math.min(...vals, 100), hi = Math.max(...vals, 100);
-  const pad = Math.max((hi - lo) * 0.15, 1); lo -= pad; hi += pad;
-  const x = i => pl + (W - pl - pr) * (pts.length === 1 ? 0 : i / (pts.length - 1));
-  const y = v => pt + (H - pt - pb) * (1 - (v - lo) / (hi - lo));
-  const col = cssv(bal >= 100 ? "--win-line" : "--loss-line"), ink3 = cssv("--ink3"), grid = cssv("--line2"), card = cssv("--card");
-  const ticks = [lo + pad, (lo + hi) / 2, hi - pad];
-  const g = ticks.map(t => `<line x1="${pl}" x2="${W-pr}" y1="${y(t)}" y2="${y(t)}" stroke="${grid}" stroke-width="1"/>
-    <text x="${pl-8}" y="${y(t)+4}" text-anchor="end" font-size="11" fill="${ink3}">${t.toFixed(1)}</text>`).join("");
-  const line = pts.map((p,i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p.bal).toFixed(1)}`).join("");
-  const area = `${line}L${x(pts.length-1).toFixed(1)},${H-pb}L${x(0).toFixed(1)},${H-pb}Z`;
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Баланс від 100 до ${bal.toFixed(2)} одиниць за ${bets.length} ставок" font-family="Inter,system-ui">
-    <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".18"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
-    ${g}
-    <line x1="${pl}" x2="${W-pr}" y1="${y(100)}" y2="${y(100)}" stroke="${ink3}" stroke-dasharray="3 4"/>
-    <text x="${W-pr}" y="${y(100)-6}" text-anchor="end" font-size="11" fill="${ink3}">старт 100</text>
-    <path d="${area}" fill="url(#ga)"/>
-    <path d="${line}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-    <line id="cx" y1="${pt}" y2="${H-pb}" stroke="${ink3}" visibility="hidden"/>
-    <circle id="cd" r="5" fill="${col}" stroke="${card}" stroke-width="2.5" visibility="hidden"/>
-    <text x="${pl}" y="${H-5}" font-size="11" fill="${ink3}">старт</text>
-    <text x="${W-pr}" y="${H-5}" text-anchor="end" font-size="11" fill="${ink3}">ставка ${bets.length}</text>
-  </svg><div class="tip" id="tip"></div>`;
-  const svg = el.querySelector("svg"), tip = el.querySelector("#tip"), cx = el.querySelector("#cx"), cd = el.querySelector("#cd");
-  const move = ev => {
-    const rect = svg.getBoundingClientRect(), px = (ev.touches ? ev.touches[0].clientX : ev.clientX) - rect.left;
-    let i = Math.round((px / rect.width * W - pl) / (W - pl - pr) * (pts.length - 1)); i = Math.max(0, Math.min(pts.length - 1, i));
-    const p = pts[i];
-    cx.setAttribute("x1", x(i)); cx.setAttribute("x2", x(i)); cx.setAttribute("visibility","visible");
-    cd.setAttribute("cx", x(i)); cd.setAttribute("cy", y(p.bal)); cd.setAttribute("visibility","visible");
-    tip.style.display = "block"; tip.style.left = (x(i) / W * rect.width) + "px"; tip.style.top = (y(p.bal) / H * rect.height) + "px";
-    tip.innerHTML = p.r ? `${esc(p.r.match)}<br>${RES[p.r.result]} ${sign(+p.r.pnl)}${num(p.r.pnl,2)} · баланс <b>${p.bal.toFixed(2)}</b>` : "Старт · 100 од.";
-  };
-  const hide = () => { tip.style.display = "none"; cx.setAttribute("visibility","hidden"); cd.setAttribute("visibility","hidden"); };
-  svg.addEventListener("pointermove", move); svg.addEventListener("touchmove", move, {passive:true});
-  svg.addEventListener("pointerleave", hide); svg.addEventListener("touchend", () => setTimeout(hide, 1500));
+function accs(){
+  $("#accs").innerHTML=C().accounts.map(a=>{
+    const s=S.find(x=>x.key===a.strategy),n=a.bets,need=ST.min_bets;
+    return `<div class="acc ${a.burned?"burned":""}">
+      <div class="name"><span class="dot" style="background:${s.color}"></span>${esc(s.label)}${a.burned?`<span class="burnt">згорів</span>`:""}</div>
+      <div class="rule">${esc(s.rule)}</div>
+      <div class="big n">${usd(a.balance)}</div>
+      <div class="kv"><span class="delta ${cls(a.roi)}">${pct(a.roi)}</span><span title="найбільше падіння від піку">просід. ${pct(a.max_dd,false)}</span></div>
+      <div class="meter"><i style="width:${Math.min(100,n/need*100)}%"></i></div>
+      <div class="cap"><span>${n} / ${need} до висновку</span>${a.open_bets?`<span>у грі ${usd(a.open_stake)}</span>`:""}</div>
+    </div>`;}).join("");
 }
 
-function brier(c){
-  const s = c.brier_same, el = document.getElementById("brier");
-  if(!s || !s.n){ el.innerHTML = '<div class="empty">Ще немає закритих матчів з оцінками ШІ, бази й ринку.</div>'; return; }
-  const src = [["ШІ (Claude)","model"],["База (формула)","baseline"],["Ринок букмекерів","market"]];
-  const block = (mk, title) => {
-    const vals = src.map(([,k]) => s[k][mk][0]).filter(v => v !== null);
-    if(!vals.length) return "";
-    const best = Math.min(...vals), worst = Math.max(...vals, 0.0001);
-    return `<div class="grp">${title}</div>` + src.map(([n,k]) => { const v = s[k][mk][0]; if(v === null) return "";
-      return `<div class="src"><div class="row"><span>${n}${v===best?'<span class="best">найточніше</span>':""}</span><b>${num(v,3)}</b></div>${meter(v/worst*100)}</div>`; }).join("");
-  };
-  el.innerHTML = block("h2h", "Хто переможе") + block("totals", "Тотал") +
-    `<div class="note">Порівняння на тих самих ${s.n} матчах. Коротша смуга — точніший прогноз. Щоб мати сенс, ШІ має бути не гіршим за ринок.</div>`;
+function series(){const c=C();return S.map(s=>({key:s.key,label:s.label,color:s.color,pts:c.curves[s.key]||[]}));}
+
+function legend(){
+  $("#legend").innerHTML=series().map(s=>`<button class="lg" data-k="${s.key}" aria-pressed="${!hidden[s.key]}">
+    <span class="sw" style="background:${s.color}"></span>${esc(s.label)}</button>`).join("");
+  document.querySelectorAll(".lg").forEach(b=>b.onclick=()=>{hidden[b.dataset.k]=!hidden[b.dataset.k];legend();chart();});
 }
 
-function cbox(label, b){
-  return `<div class="cbox"><div class="tag">Впевненість ${label}</div>
-    <div class="roi ${cls(b.roi_pct)}">${b.roi_pct===null?"—":sign(b.roi_pct)+num(b.roi_pct,1)+"%"}</div>
-    <div class="d">ROI · ${b.n} ставок · ${b.wins}–${b.losses}</div>
-    <div class="d ${cls(b.profit)}">${sign(b.profit)}${num(b.profit,2)} од.</div></div>`;
+function chart(){
+  const box=$("#chart"),all=series(),SS=all.filter(s=>!hidden[s.key]&&s.pts.length);
+  const dates=[...new Set(all.flatMap(s=>s.pts.map(p=>p[0])))].sort();
+  $("#charthint").textContent=dates.length?`${dshort(dates[0])} — ${dshort(dates.at(-1))}`:"";
+  const moved=all.some(s=>s.pts.some(p=>p[1]!==ST.start_balance));
+  if(dates.length<2||!moved){box.innerHTML=`<div class="empty">Графік з’явиться після першої закритої ставки.<br>Зараз усі 4 рахунки стоять на $${ST.start_balance}.</div>`;return;}
+  if(!SS.length){box.innerHTML=`<div class="empty">Усі лінії сховано — натисніть на легенду вище.</div>`;return;}
+  const W=box.clientWidth||600,H=230,L=46,R=10,T=10,B=24;
+  const vals=SS.flatMap(s=>s.pts.map(p=>p[1])).concat([ST.start_balance]);
+  let lo=Math.min(...vals),hi=Math.max(...vals);const pad=Math.max((hi-lo)*.12,0.5);lo-=pad;hi+=pad;
+  const x=i=>L+(W-L-R)*(dates.length===1?0:i/(dates.length-1)),y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+  const di=Object.fromEntries(dates.map((d,i)=>[d,i]));
+  let g=niceTicks(lo,hi,4).map(t=>`<line x1="${L}" x2="${W-R}" y1="${y(t)}" y2="${y(t)}" stroke="#EFEDE6"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end">$${t%1?t.toFixed(1):t}</text>`).join("");
+  g+=`<line x1="${L}" x2="${W-R}" y1="${y(ST.start_balance)}" y2="${y(ST.start_balance)}" stroke="#D9D6CC" stroke-dasharray="3 3"/>`;
+  const nx=Math.min(5,dates.length);for(let k=0;k<nx;k++){const i=Math.round(k*(dates.length-1)/(nx-1||1));
+    g+=`<text x="${x(i)}" y="${H-6}" text-anchor="${k===0?"start":k===nx-1?"end":"middle"}">${dshort(dates[i])}</text>`;}
+  SS.forEach(s=>{const d=s.pts.map((p,j)=>`${j?"L":"M"}${x(di[p[0]]).toFixed(1)},${y(p[1]).toFixed(1)}`).join("");
+    g+=`<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;});
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Баланс 4 рахунків у часі">${g}<line id="cx" y1="${T}" y2="${H-B}" stroke="#14171A" stroke-opacity=".25" style="display:none"/><g id="cd"></g>
+    <rect x="${L}" y="0" width="${W-L-R}" height="${H}" fill="transparent" id="hit"/></svg><div class="tip" id="tip"></div>`;
+  const hit=$("#hit"),tip=$("#tip"),cx=$("#cx"),cd=$("#cd");
+  const move=ev=>{const r=box.getBoundingClientRect(),px=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;
+    const i=Math.max(0,Math.min(dates.length-1,Math.round((px-L)/(W-L-R)*(dates.length-1)))),d=dates[i];
+    cx.setAttribute("x1",x(i));cx.setAttribute("x2",x(i));cx.style.display="";
+    const rows=SS.map(s=>{const p=s.pts.find(q=>q[0]===d);return p?{s,v:p[1]}:null;}).filter(Boolean);
+    cd.innerHTML=rows.map(o=>`<circle cx="${x(i)}" cy="${y(o.v)}" r="4" fill="${o.s.color}" stroke="#fff" stroke-width="2"/>`).join("");
+    tip.innerHTML=`<div style="opacity:.7;margin-bottom:2px">${dfull(d)}</div>`+rows.map(o=>`<div class="r"><span class="dot" style="background:${o.s.color}"></span>${esc(o.s.label)}<b>${usd(o.v)}</b></div>`).join("");
+    tip.style.display="block";const tw=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(W-tw,x(i)-tw/2))+"px";tip.style.top="-8px";tip.style.transform="translateY(-100%)";};
+  const out=()=>{tip.style.display="none";cx.style.display="none";cd.innerHTML="";};
+  hit.addEventListener("mousemove",move);hit.addEventListener("touchstart",move,{passive:true});hit.addEventListener("touchmove",move,{passive:true});
+  hit.addEventListener("mouseleave",out);hit.addEventListener("touchend",()=>setTimeout(out,1500));
 }
-function conf(c){
-  document.getElementById("conf").innerHTML = `<div class="duo">${cbox("5–6", c.bets_conf_5_6)}${cbox("7–10", c.bets_conf_7_10)}</div>
-    <div class="note">Поріг знижено до 5 на тестовий період. Якщо 5–6 стабільно гірші за 7+, поріг повернемо до 7.</div>`;
+function niceTicks(lo,hi,n){const st=[0.5,1,2,2.5,5,10,20,25,50,100];const raw=(hi-lo)/n;const s=st.find(v=>v>=raw)||raw;
+  const out=[];for(let v=Math.ceil(lo/s)*s;v<=hi;v+=s)out.push(+v.toFixed(2));return out;}
+
+function compare(){
+  const A=C().accounts;
+  $("#compare").innerHTML=`<div class="tw"><table><tr><th>Стратегія</th><th>Баланс</th><th>Прибуток</th><th>Просід.</th><th class="hm">Макс. ставка</th><th class="hm">Серія програшів</th></tr>`+
+    A.map(a=>`<tr><td><span class="dot" style="background:${col(a.strategy)}"></span>${esc(lab(a.strategy))}${a.burned?`<span class="tag-burn">згорів</span>`:""}</td><td>${usd(a.balance)}</td>
+      <td class="${cls(a.roi)}">${pct(a.roi)}</td><td>${pct(a.max_dd,false)}</td><td class="hm">${a.max_stake?usd(a.max_stake):"—"}</td>
+      <td class="hm">${a.worst_streak||"—"}</td></tr>`).join("")+`</table></div>
+    <div class="note">Усі 4 рахунки ставлять на одні й ті самі матчі, тому кількість виграшів однакова. Різниця лише в розмірі ставок, і її видно в балансі, просіданні (найбільшому падінні від піку) та серіях програшів. «Згорів» — баланс упав нижче $10, рахунок заморожено. До висновку потрібно ${ST.min_bets} закритих ставок.</div>`;
 }
 
-function leagues(c){
-  const L = Object.entries(c.by_league || {}).filter(([,b]) => b.n);
-  const names = {}; DATA.rows.forEach(r => names[r.league] = r.competition);
-  document.getElementById("leagues").innerHTML = L.length ? `<table><tr><th>Ліга</th><th>Ставок</th><th>В–П</th><th>Прибуток</th><th>ROI</th></tr>` +
-    L.map(([k,b]) => `<tr><td>${esc(names[k]||k)}</td><td>${b.n}</td><td>${b.wins}–${b.losses}</td><td class="${cls(b.profit)}">${sign(b.profit)}${num(b.profit,2)}</td><td class="${cls(b.roi_pct)}">${b.roi_pct===null?"—":sign(b.roi_pct)+num(b.roi_pct,1)+"%"}</td></tr>`).join("") + "</table>"
-    : '<div class="empty">Ще немає закритих ставок.</div>';
+function common(){
+  const a=C().accounts[0],b=C().bets;
+  const mini=(l,v,d)=>`<div class="mini"><div class="l">${l}</div><div class="v">${v}</div><div class="d">${d}</div></div>`;
+  $("#common").innerHTML=`<div class="minis">
+    ${mini("Закрито ставок",a.bets,`${a.wins} В · ${a.losses} П${a.pushes?` · ${a.pushes} пов.`:""}`)}
+    ${mini("У грі",a.open_bets,"ще не закриті")}
+    ${mini("Влучність",b.hit_rate_pct==null?"—":Math.round(b.hit_rate_pct)+"%","частка виграшів")}
+    ${mini("Сер. коефіцієнт",num(b.avg_odds),"по закритих")}</div>`;
 }
 
-function skips(c){
-  const e = Object.entries(c.skip_codes || {}).sort((a,b) => b[1]-a[1]);
-  const max = e.length ? e[0][1] : 1;
-  document.getElementById("skips").innerHTML = e.length ? e.map(([k,v]) =>
-    `<div class="skipbar"><span>${esc(SKIP[k]||k)}</span><b class="n">${v}</b>${meter(v/max*100)}</div>`).join("")
-    : '<div class="empty">Пропусків ще немає.</div>';
+function brier(){
+  const s=C().brier_same,el=$("#brier");
+  if(!s||!s.n){el.innerHTML=`<div class="empty">Ще немає закритих матчів з оцінками ШІ, формули й ринку.</div>`;return;}
+  const src=[["ШІ (Claude)","model"],["Формула (база)","baseline"],["Ринок букмекерів","market"]];
+  const block=(mk,title)=>{const vals=src.map(([,k])=>s[k][mk][0]).filter(v=>v!==null);if(!vals.length)return"";
+    const best=Math.min(...vals),worst=Math.max(...vals,0.0001);
+    return `<div class="tt">${title}</div>`+src.map(([n,k])=>{const v=s[k][mk][0];if(v===null)return"";
+      return `<div class="src"><div class="row"><span>${n}${v===best?'<span class="best">найточніше</span>':""}</span><b class="n">${num(v,3)}</b></div>${meter(v/worst*100)}</div>`;}).join("");};
+  el.innerHTML=block("h2h","Хто переможе")+block("totals","Тотал")+
+    `<div class="note">Brier — помилка прогнозу ймовірностей: менше — точніше. Порівняння на тих самих ${s.n} ${plural(s.n,"матчі","матчах","матчах")}. Щоб ставки мали сенс на дистанції, ШІ має бути не гіршим за ринок.</div>`;
+}
+
+function split(){
+  const c=C(),roi=b=>b.roi_pct==null?"—":minus((b.roi_pct>0?"+":"")+num(b.roi_pct,1)+"%");
+  const names={};ROWS.forEach(r=>names[r.league]=r.competition);
+  const L=Object.entries(c.by_league||{}).filter(([,b])=>b.n);
+  const row=(n,b)=>`<tr><td>${esc(n)}</td><td>${b.n}</td><td>${b.wins}–${b.losses}</td><td class="${cls(b.roi_pct)}">${roi(b)}</td></tr>`;
+  $("#split").innerHTML=`<div class="tt">За впевненістю ШІ</div><table><tr><th>Впевненість</th><th>Ставок</th><th>В–П</th><th>ROI</th></tr>
+      ${row("5–6",c.bets_conf_5_6)}${row("7–10",c.bets_conf_7_10)}</table>
+    <div class="tt">За лігами</div>${L.length?`<table><tr><th>Ліга</th><th>Ставок</th><th>В–П</th><th>ROI</th></tr>${L.map(([k,b])=>row(names[k]||k,b)).join("")}</table>`:`<div class="empty">Ще немає закритих ставок.</div>`}
+    <div class="note">ROI — прибуток на кожен поставлений долар. Тут він спільний для стратегій, бо ставки ті самі. Поріг впевненості на тест знижено до 5; якщо 5–6 стабільно гірші за 7+, повернемо поріг 7.</div>`;
+}
+
+function skips(){
+  const e=Object.entries(C().skip_codes||{}).sort((a,b)=>b[1]-a[1]),max=e.length?e[0][1]:1,tot=e.reduce((s,[,v])=>s+v,0);
+  $("#skiphint").textContent=tot?`${tot} ${plural(tot,"матч","матчі","матчів")}`:"";
+  $("#skips").innerHTML=e.length?e.map(([k,v])=>`<div class="skipbar"><span>${esc(SKIP[k]||k)}</span><b class="n">${v}</b>${meter(v/max*100)}</div>`).join(""):`<div class="empty">Пропусків ще немає.</div>`;
 }
 
 function budget(b){
-  const ai = b.ai_cap_total ? b.ai_spent_total / b.ai_cap_total * 100 : 0;
-  const od = b.odds_cap_month ? b.odds_credits_month / b.odds_cap_month * 100 : 0;
-  document.getElementById("budget").innerHTML =
-    `<div class="row">${icon("cpu")}<span>Витрати на ШІ</span><b class="n">$${num(b.ai_spent_total,2)} / $${num(b.ai_cap_total,2)}</b>${meter(ai)}</div>
-     <div class="row">${icon("signal")}<span>Запити коефіцієнтів цього місяця</span><b class="n">${b.odds_credits_month ?? "—"} / ${b.odds_cap_month ?? "—"}</b>${meter(od)}</div>`;
+  const ai=b.ai_cap_total?b.ai_spent_total/b.ai_cap_total*100:0,od=b.odds_cap_month?b.odds_credits_month/b.odds_cap_month*100:0;
+  $("#budget").innerHTML=`<div class="row"><span>Витрати на ШІ (усього)</span><b class="n">${usd(b.ai_spent_total)} / $${num(b.ai_cap_total)}</b>${meter(ai)}</div>
+    <div class="row"><span>Запити коефіцієнтів цього місяця</span><b class="n">${b.odds_credits_month??"—"} / ${b.odds_cap_month??"—"}</b>${meter(od)}</div>
+    <div class="note">4 стратегії використовують ту саму відповідь ШІ, тож додаткових витрат немає.</div>`;
 }
 
-const FILTERS = [["all","Усі"],["bet","Ставки"],["open","У грі"],["skip","Пропуски"]];
-function list(rows){
-  document.getElementById("filters").innerHTML = FILTERS.map(([k,n]) => `<button class="chip" data-f="${k}" aria-pressed="${FILTER===k}">${n}</button>`).join("");
-  const f = rows.filter(r => FILTER==="all" || (FILTER==="bet" && r.decision==="BET") || (FILTER==="open" && r.status==="open" && r.decision==="BET") || (FILTER==="skip" && r.decision==="SKIP"))
-    .sort((a,b) => (b.decision==="BET") - (a.decision==="BET") || b.start.localeCompare(a.start));
-  const el = document.getElementById("list");
-  if(!f.length){ el.innerHTML = '<div class="empty">Тут поки порожньо.</div>'; return; }
-  el.innerHTML = f.slice(0, SHOWN).map(item).join("") + (f.length > SHOWN ? `<button class="more" id="more">Показати ще (${f.length - SHOWN})</button>` : "");
+function rowsCat(){return ROWS.filter(r=>r.category===cat);}
+function pass(r){return filter==="all"||(filter==="bet"&&r.decision==="BET")||(filter==="open"&&r.decision==="BET"&&r.status==="open")||(filter==="skip"&&r.decision==="SKIP");}
+function filters(){
+  const R=rowsCat(),cnt=k=>R.filter(r=>{const f=filter;filter=k;const ok=pass(r);filter=f;return ok;}).length;
+  $("#filters").innerHTML=FILTERS.map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${filter===k}">${l}<span class="c">${cnt(k)}</span></button>`).join("");
+  document.querySelectorAll("#filters .chip").forEach(b=>b.onclick=()=>{filter=b.dataset.k;shown=20;filters();journal();});
 }
 
-function marketPct(h, o, r){
-  if(!h) return "—";
-  if(o === "draw") return h.Draw !== undefined ? num(h.Draw*100,1) : "—";
-  const names = Object.keys(h).filter(n => n !== "Draw");
-  const [home, away] = (r.match.includes(" @ ") ? r.match.split(" @ ").reverse() : r.match.split(" vs "));
-  const target = (o === "home" || o.endsWith("_a")) ? home : away;
-  const n = names.find(n => n === target) || names.find(n => target && (n.includes(target) || target.includes(n)));
-  return n ? num(h[n]*100,1) : "—";
+function journal(){
+  const R=rowsCat(),J=R.filter(pass).sort((a,b)=>(b.decision==="BET")-(a.decision==="BET")||b.start.localeCompare(a.start));
+  $("#jhint").textContent=J.length?`${J.length} ${plural(J.length,"запис","записи","записів")}`:"";
+  if(!R.length){$("#journal").innerHTML=`<div class="empty">Матчів у ${cat==="core"?"Core":"Test"} ще не було. Бот перевіряє розклад щодня о 18:00.</div>`;return;}
+  if(!J.length){$("#journal").innerHTML=`<div class="empty">За цим фільтром записів немає.</div>`;return;}
+  $("#journal").innerHTML=J.slice(0,shown).map(card).join("")+(J.length>shown?`<button class="btn" id="morebtn">Показати ще ${Math.min(20,J.length-shown)}</button>`:"");
+  const mb=$("#morebtn");if(mb)mb.onclick=()=>{shown+=20;journal();};
+}
+
+function marketPct(h,o,r){
+  if(!h)return"—";if(o==="draw")return h.Draw!==undefined?num(h.Draw*100,1):"—";
+  const names=Object.keys(h).filter(n=>n!=="Draw");
+  const [home,away]=(r.match.includes(" @ ")?r.match.split(" @ ").reverse():r.match.split(" vs "));
+  const target=(o==="home"||o.endsWith("_a"))?home:away;
+  const n=names.find(n=>n===target)||names.find(n=>target&&(n.includes(target)||target.includes(n)));
+  return n?num(h[n]*100,1):"—";
 }
 function probTable(r){
-  let m = {}, b = {}, k = {};
-  try{ m = JSON.parse(r.probs_json || "{}"); b = JSON.parse(r.baseline_json || "{}"); k = JSON.parse(r.market_novig_json || "{}"); }catch(e){}
-  if(!m.h2h) return "";
-  let html = '<div class="prob"><div class="h">шанси, %</div><div class="h">ШІ</div><div class="h">База</div><div class="h">Ринок</div>';
-  const mt = k.totals ? [k.totals.Over, k.totals.Under] : [];
-  Object.keys(m.h2h).forEach(o => {
-    html += `<div>${OUT[o]||o}</div><div>${num(m.h2h[o],1)}</div><div>${b.h2h ? num(b.h2h[o],1) : "—"}</div><div>${marketPct(k.h2h, o, r)}</div>`;
-  });
-  if(m.totals) ["over","under"].forEach((o,i) => {
-    html += `<div>${OUT[o]} ${esc(r.totals_line)}</div><div>${num(m.totals[o],1)}</div><div>${b.totals ? num(b.totals[o],1) : "—"}</div><div>${mt.length ? num(mt[i]*100,1) : "—"}</div>`;
-  });
-  return html + "</div>";
+  let m={},b={},k={};try{m=JSON.parse(r.probs_json||"{}");b=JSON.parse(r.baseline_json||"{}");k=JSON.parse(r.market_novig_json||"{}");}catch(e){}
+  if(!m.h2h)return"";
+  let h='<div class="prob"><div class="h">шанси, %</div><div class="h">ШІ</div><div class="h">Формула</div><div class="h">Ринок</div>';
+  const mt=k.totals?[k.totals.Over,k.totals.Under]:[];
+  Object.keys(m.h2h).forEach(o=>{h+=`<div>${OUT[o]||o}</div><div>${num(m.h2h[o],1)}</div><div>${b.h2h?num(b.h2h[o],1):"—"}</div><div>${marketPct(k.h2h,o,r)}</div>`;});
+  if(m.totals)["over","under"].forEach((o,i)=>{h+=`<div>${OUT[o]} ${esc(r.totals_line)}</div><div>${num(m.totals[o],1)}</div><div>${b.totals?num(b.totals[o],1):"—"}</div><div>${mt.length?num(mt[i]*100,1):"—"}</div>`;});
+  return h+"</div>";
 }
 
-function item(r){
-  const bet = r.decision === "BET", open = bet && r.status === "open";
-  const state = open ? "open" : esc(r.result);
-  let row3;
+function card(r){
+  const bet=r.decision==="BET",open=bet&&r.status==="open",st=r.stakes||{};
+  let t="t-skip",res="",tag=`<span class="badge">${esc(r.competition)}</span>`,stk="";
   if(bet){
-    const st = open ? '<span class="stamp st-open">у грі</span>' : `<span class="stamp st-${state}">${RES[r.result]||state}</span>`;
-    const pnl = open ? `<span class="pnl" style="color:var(--ink2);font-weight:500">ставка <b style="color:var(--ink)">${num(r.stake_pct,2)} од.</b></span>` : `<span class="pnl ${cls(+r.pnl)}">${sign(+r.pnl)}${num(r.pnl,2)}</span>`;
-    row3 = `<div class="pick"><span class="k">Прогноз</span><b>${esc(r.pick)}</b></div><span class="odds" title="коефіцієнт">${num(r.market_odds,2)}</span>${st}${pnl}`;
-  } else {
-    row3 = `<span class="stamp st-skip">Без ставки · ${esc(SKIP[r.skip_code] || r.skip_code)}</span>${r.score ? `<span class="score">рахунок <b class="n">${esc(r.score)}</b></span>` : ""}`;
+    t=open?"t-open":"t-"+r.result;
+    const b=st.balanced||{};
+    if(open){tag+=`<span class="badge amber">у грі</span>`;res=`<div class="res dim">чекаємо<small>результат</small></div>`;}
+    else{tag+=`<span class="badge ${r.result}">${RES[r.result]||esc(r.result)}</span>`;
+      res=`<div class="res dim">${r.score?esc(r.score):"—"}<small>рахунок</small></div>`;}
+    stk=`<div class="stk">${S.map(s=>{const v=st[s.key];const val=!v||!v.stake?"—":open?usd(v.stake):usd(v.pnl,true);
+      return `<span title="${esc(s.label)}: ${open?"ставка":"результат"}" class="${open||!v||!v.stake?"":cls(v.pnl)}"><span class="dot" style="background:${s.color}"></span>${val}</span>`;}).join("")}</div>`;
+  }else{
+    res=`<div class="res dim">без ставки<small>${esc(SKIP[r.skip_code]||r.skip_code)}</small></div>`;
   }
-  return `<details class="slip ${bet ? "bet res-" + state : "skip"}"><summary>
-      <div class="row1"><span class="badge">${esc(r.competition)}</span>${r.confidence?`<span>впевненість ${esc(r.confidence)}/10</span>`:""}<span class="when">${fmtDate(r.start)}</span></div>
-      <div class="teams">${esc(r.match)}</div>
-      <div class="row3">${row3}</div></summary>
-    <div class="det">
-      ${bet ? `<p><span class="k">Перевага</span> <b class="pos n">+${num(r.edge_pct,1)}%</b> · <span class="k">справедливий коефіцієнт</span> <span class="n">${num(r.fair_odds,2)}</span>${r.best_odds?` · <span class="k">найкращий</span> <span class="n">${num(r.best_odds,2)}</span>`:""} · <span class="k">ставка</span> <span class="n">${num(r.stake_pct,2)} од.</span></p>` : ""}
-      ${r.skip_reason ? `<p><span class="k">Причина:</span> ${esc(r.skip_reason)}</p>` : ""}
-      ${r.score ? `<p><span class="k">Рахунок:</span> <b class="n">${esc(r.score)}</b>${r.winner?` · переміг ${esc(r.winner)}`:""}</p>` : ""}
-      ${probTable(r)}
-      ${r.data_quality ? `<p><span class="k">Якість даних:</span> <span class="n">${esc(r.data_quality)}/10</span></p>` : ""}
-      ${r.summary ? `<p><span class="k">Висновок ШІ:</span> ${esc(r.summary)}</p>` : ""}
-      ${r.adjustment ? `<p><span class="k">Корекція бази:</span> ${esc(r.adjustment)}</p>` : ""}
-      ${r.risk ? `<p><span class="k">Адвокат диявола:</span> ${esc(r.risk)}</p>` : ""}
-    </div></details>`;
+  const pick=bet?`<div class="pick">${esc(r.pick)}<span class="odds">${num(r.market_odds)}</span></div>`:"";
+  let more="";
+  if(bet){
+    more+=`<div class="grid2">
+      <div><span>Перевага над ринком</span><b class="pos">+${num(r.edge_pct,1)}%</b></div>
+      <div><span>Шанс за ШІ</span><b>${num(r.p_pct,1)}%</b></div>
+      <div><span>Справедливий коефіцієнт</span><b>${num(r.fair_odds)}</b></div>
+      ${r.best_odds?`<div><span>Найкращий коефіцієнт</span><b>${num(r.best_odds)}</b></div>`:""}
+      ${r.confidence?`<div><span>Впевненість ШІ</span><b>${esc(r.confidence)} / 10</b></div>`:""}</div>
+      <div class="tw" style="margin-top:12px"><table><tr><th>Рахунок</th><th>Ставка</th><th>Результат</th></tr>${S.map(s=>{const v=st[s.key]||{};
+        return `<tr><td><span class="dot" style="background:${s.color}"></span>${esc(s.label)}</td><td>${v.stake?usd(v.stake):"— (заморожено)"}${v.scaled?" ↓":""}</td>
+        <td class="${open?"":cls(v.pnl)}">${open?"у грі":usd(v.pnl,true)}</td></tr>`;}).join("")}</table></div>
+      ${S.some(s=>(st[s.key]||{}).scaled)?`<div class="note">↓ — ставки цього вечора зменшено пропорційно, щоб не поставити більше, ніж є на рахунку.</div>`:""}`;
+  }else{
+    more+=`<div class="grid2">${r.confidence?`<div><span>Впевненість ШІ</span><b>${esc(r.confidence)} / 10</b></div>`:""}
+      ${r.edge_pct!==""&&r.edge_pct!=null?`<div><span>Перевага</span><b>${num(r.edge_pct,1)}%</b></div>`:""}
+      ${r.score?`<div><span>Рахунок</span><b>${esc(r.score)}</b></div>`:""}</div>
+      ${r.skip_reason?`<p><span class="k">Причина:</span> ${esc(r.skip_reason)}</p>`:""}`;
+  }
+  more+=probTable(r);
+  if(r.summary||r.risk||r.adjustment)more+=`<div class="aibox">${r.summary?`<p><span class="k">Висновок ШІ:</span> ${esc(r.summary)}</p>`:""}
+    ${r.adjustment?`<p><span class="k">Корекція формули:</span> ${esc(r.adjustment)}</p>`:""}
+    ${r.risk?`<div class="da"><b>Адвокат диявола</b>${esc(r.risk)}</div>`:""}</div>`;
+  return `<details class="item ${t}"><summary>
+      <div class="row1">${tag}<span class="when">${when(r.start)}</span></div>
+      <div><div class="match">${esc(r.match)}</div>${pick}</div>${res}${stk}
+    </summary><div class="more">${more}</div></details>`;
 }
-
-document.querySelector(".tabs").addEventListener("click", e => {
-  const t = e.target.closest(".tab"); if(!t || !DATA) return;
-  CAT = t.dataset.cat; localStorage.setItem("cat", CAT); history.replaceState(null, "", "#" + CAT); SHOWN = 30; render();
-});
-document.getElementById("filters").addEventListener("click", e => {
-  const c = e.target.closest(".chip"); if(!c) return; FILTER = c.dataset.f; SHOWN = 30;
-  list(DATA.rows.filter(r => r.category === CAT));
-});
-document.getElementById("list").addEventListener("click", e => {
-  if(e.target.id === "more"){ SHOWN += 30; list(DATA.rows.filter(r => r.category === CAT)); }
-});
-let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => DATA && chart(DATA.rows.filter(r => r.category === CAT)), 200); });
-load();
 </script>
 </body>
 </html>

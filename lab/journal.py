@@ -1,6 +1,7 @@
 """Журнал прогнозів (data/journal.csv): лише доповнюється; закриття заповнює тільки поля результату.
 
-Банк: 100 одиниць, ставка = suggested_stake_pct одиниць (від стартового банку, без складних відсотків).
+Гроші рахує lab/bank.py: 4 стратегії × core/test, кожен рахунок $100, ставка — % від поточного балансу.
+Поле stake_pct у журналі — довідкова ¼ Келлі у % (ROI за впевненістю й лігами рахується з нього; ROI не залежить від масштабу).
 Статистика рахується ОКРЕМО для core і test; Brier — по всіх прогнозах з ймовірностями (BET і SKIP).
 """
 import csv, json, os, datetime as dt
@@ -262,7 +263,9 @@ def _bets(rows):
 
 def stats():
     rows = load()
-    out = {"updated_at": utcnow().isoformat(), "bank_start": 100, "categories": {}}
+    from . import bank
+    acc, _ = bank.accounts(rows)
+    out = {"updated_at": utcnow().isoformat(), "bank_start": bank.START, "categories": {}, **bank.meta()}
     for cat in ("core", "test"):
         R = [r for r in rows if r["category"] == cat]
         settled = [r for r in R if r["status"] == "settled"]
@@ -278,6 +281,7 @@ def stats():
                                        market=_brier(S, "market_novig_json")))(
                 [r for r in settled if r["probs_json"] and r["baseline_json"] and r["market_novig_json"]]),
             skip_codes={c: sum(r["skip_code"] == c for r in R) for c in sorted({r["skip_code"] for r in R if r["decision"] == "SKIP"})},
+            accounts=acc[cat]["accounts"], curves=acc[cat]["curves"],
             by_league={lg: _bets([r for r in settled if r["league"] == lg]) for lg in sorted({r["league"] for r in R})})
     save_json(STATS, out)
     return out

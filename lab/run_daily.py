@@ -46,6 +46,8 @@ def main(hours, dry):
     gate.mark_done()
     print(f"Додано в журнал: {added} | витрати ШІ цього запуску: ${cost:.4f}")
     for cat, c in st["categories"].items():
+        print(f"  [{cat}] рахунки: " + " | ".join(
+            f'{a["strategy"]} ${a["balance"]:.2f}{" (згорів)" if a["burned"] else ""}' for a in c["accounts"]))
         b = c["bets"]
         print(f"  [{cat}] записів {c['total']} (відкрито {c['open']}, ставок у грі {c['open_bets']}) | "
               f"закрито ставок {b['n']}: ROI {b['roi_pct']}% | Brier ШІ/база/ринок (h2h): "

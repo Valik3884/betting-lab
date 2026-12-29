@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T16:40:14+00:00",
- "bank_start": 100,
+ "updated_at": "2026-12-29T13:22:57+00:00",
+ "bank_start": 100.0,
  "categories": {
   "core": {
    "total": 4,
@@ -107,6 +107,110 @@
    "skip_codes": {
     "LOW_CONFIDENCE": 2,
     "LOW_EDGE": 1
+   },
+   "accounts": [
+    {
+     "strategy": "conservative",
+     "balance": 100.0,
+     "profit": 0.0,
+     "roi": 0.0,
+     "max_dd": 0.0,
+     "bets": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "roi_turnover": null,
+     "open_bets": 1,
+     "open_stake": 1.0,
+     "max_stake": 1.0,
+     "worst_streak": 0,
+     "burned": false,
+     "burned_at": null
+    },
+    {
+     "strategy": "balanced",
+     "balance": 100.0,
+     "profit": 0.0,
+     "roi": 0.0,
+     "max_dd": 0.0,
+     "bets": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "roi_turnover": null,
+     "open_bets": 1,
+     "open_stake": 1.91,
+     "max_stake": 1.91,
+     "worst_streak": 0,
+     "burned": false,
+     "burned_at": null
+    },
+    {
+     "strategy": "aggressive",
+     "balance": 100.0,
+     "profit": 0.0,
+     "roi": 0.0,
+     "max_dd": 0.0,
+     "bets": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "roi_turnover": null,
+     "open_bets": 1,
+     "open_stake": 3.82,
+     "max_stake": 3.82,
+     "worst_streak": 0,
+     "burned": false,
+     "burned_at": null
+    },
+    {
+     "strategy": "extreme",
+     "balance": 100.0,
+     "profit": 0.0,
+     "roi": 0.0,
+     "max_dd": 0.0,
+     "bets": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "roi_turnover": null,
+     "open_bets": 1,
+     "open_stake": 10.0,
+     "max_stake": 10.0,
+     "worst_streak": 0,
+     "burned": false,
+     "burned_at": null
+    }
+   ],
+   "curves": {
+    "conservative": [
+     [
+      "2026-12-28",
+      100.0
+     ]
+    ],
+    "balanced": [
+     [
+      "2026-12-28",
+      100.0
+     ]
+    ],
+    "aggressive": [
+     [
+      "2026-12-28",
+      100.0
+     ]
+    ],
+    "extreme": [
+     [
+      "2026-12-28",
+      100.0
+     ]
+    ]
    },
    "by_league": {
     "nba": {
@@ -230,6 +334,110 @@
     "LOW_EDGE": 1,
     "SUSPICIOUS_EDGE": 3
    },
+   "accounts": [
+    {
+     "strategy": "conservative",
+     "balance": 100.0,
+     "profit": 0.0,
+     "roi": 0.0,
+     "max_dd": 0.0,
+     "bets": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "roi_turnover": null,
+     "open_bets": 0,
+     "open_stake": 0,
+     "max_stake": 0,
+     "worst_streak": 0,
+     "burned": false,
+     "burned_at": null
+    },
+    {
+     "strategy": "balanced",
+     "balance": 100.0,
+     "profit": 0.0,
+     "roi": 0.0,
+     "max_dd": 0.0,
+     "bets": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "roi_turnover": null,
+     "open_bets": 0,
+     "open_stake": 0,
+     "max_stake": 0,
+     "worst_streak": 0,
+     "burned": false,
+     "burned_at": null
+    },
+    {
+     "strategy": "aggressive",
+     "balance": 100.0,
+     "profit": 0.0,
+     "roi": 0.0,
+     "max_dd": 0.0,
+     "bets": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "roi_turnover": null,
+     "open_bets": 0,
+     "open_stake": 0,
+     "max_stake": 0,
+     "worst_streak": 0,
+     "burned": false,
+     "burned_at": null
+    },
+    {
+     "strategy": "extreme",
+     "balance": 100.0,
+     "profit": 0.0,
+     "roi": 0.0,
+     "max_dd": 0.0,
+     "bets": 0,
+     "wins": 0,
+     "losses": 0,
+     "pushes": 0,
+     "staked": 0,
+     "roi_turnover": null,
+     "open_bets": 0,
+     "open_stake": 0,
+     "max_stake": 0,
+     "worst_streak": 0,
+     "burned": false,
+     "burned_at": null
+    }
+   ],
+   "curves": {
+    "conservative": [
+     [
+      "2026-12-28",
+      100.0
+     ]
+    ],
+    "balanced": [
+     [
+      "2026-12-28",
+      100.0
+     ]
+    ],
+    "aggressive": [
+     [
+      "2026-12-28",
+      100.0
+     ]
+    ],
+    "extreme": [
+     [
+      "2026-12-28",
+      100.0
+     ]
+    ]
+   },
    "by_league": {
     "nhl": {
      "n": 0,
@@ -244,5 +452,37 @@
     }
    }
   }
- }
+ },
+ "start_balance": 100.0,
+ "min_bets": 100,
+ "strategies": [
+  {
+   "key": "conservative",
+   "label": "Надійна",
+   "color": "#2563EB",
+   "rule": "1% банку",
+   "burn": null
+  },
+  {
+   "key": "balanced",
+   "label": "Збалансована",
+   "color": "#0F9D74",
+   "rule": "¼ Келлі · 0.5–3%",
+   "burn": null
+  },
+  {
+   "key": "aggressive",
+   "label": "Ризикова",
+   "color": "#E8590C",
+   "rule": "½ Келлі · 1–6%",
+   "burn": 10.0
+  },
+  {
+   "key": "extreme",
+   "label": "Екстремальна",
+   "color": "#9F1239",
+   "rule": "10% банку",
+   "burn": 10.0
+  }
+ ]
 }

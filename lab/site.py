@@ -1,7 +1,7 @@
 """Збирає статичну сторінку для GitHub Pages у папку site/: index.html + дані (без жодних ключів)."""
 import json, os, shutil
 from .common import ROOT
-from . import journal, odds, llm
+from . import journal, odds, llm, bank
 
 SITE = os.path.join(ROOT, "site")
 PUBLIC = ["id", "category", "league", "competition", "sport", "start", "match", "decision", "skip_code", "skip_reason",
@@ -16,7 +16,9 @@ def build():
     os.makedirs(SITE)
     shutil.copy(os.path.join(ROOT, "web", "index.html"), SITE)
     st = journal.stats()
-    rows = [{k: r.get(k, "") for k in PUBLIC} for r in journal.load()]
+    J = journal.load()
+    _, stakes = bank.accounts(J)
+    rows = [{**{k: r.get(k, "") for k in PUBLIC}, "stakes": stakes.get(r["id"], {})} for r in J]
     L = llm._ledger()
     try:
         last = json.load(open(os.path.join(ROOT, "data", "last_run.json"), encoding="utf-8"))
