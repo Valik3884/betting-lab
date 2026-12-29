@@ -1,0 +1,13 @@
+{
+ "balances": {
+  "conservative|core": 99.0,
+  "balanced|core": 98.09,
+  "aggressive|core": 96.18,
+  "extreme|core": 90.0,
+  "conservative|test": 100.0,
+  "balanced|test": 100.0,
+  "aggressive|test": 100.0,
+  "extreme|test": 100.0
+ },
+ "at": "2026-12-29T18:45:45+00:00"
+}
