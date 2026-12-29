@@ -23,8 +23,12 @@ from . import bank, journal, llm
 PAGE = "https://valik3884.github.io/betting-lab/"
 SNAP = os.path.join(ROOT, "data", "telegram.json")
 LAST = os.path.join(ROOT, "data", "last_run.json")
-CATS = {"core": "Core · NBA, топ-ліги, теніс", "test": "Test · Бундесліга, NHL, UFC"}
-RES = {"W": "✅ виграш", "L": "❌ програш", "P": "↩️ повернення", "V": "скасовано"}
+CATS = {"core": ("⭐", "CORE", "NBA, топ-ліги, теніс"), "test": ("🔬", "TEST", "Бундесліга, NHL, UFC")}
+DOT = {"conservative": "🔵", "balanced": "🟢", "aggressive": "🟠", "extreme": "🔴"}  # як лінії на сайті
+SPORT = {"Basketball": "🏀", "Football": "⚽", "Tennis": "🎾", "Hockey": "🏒", "MMA": "🥊"}
+RES = {"W": "✅", "L": "❌", "P": "↩️", "V": "🚫"}
+MONTHS = ["січня", "лютого", "березня", "квітня", "травня", "червня", "липня", "серпня", "вересня", "жовтня",
+          "листопада", "грудня"]
 TZ = ZoneInfo("Europe/Warsaw")
 MAX_ITEMS = 5
 
@@ -40,12 +44,13 @@ def money(x, sign=False):
     return ("−" if x < 0 else "") + s
 
 
-def change(now, before):
+def trend(now, before):
+    """«▲ +$1.50 (+1.5%)» / «▼ −$1.00 (−1.0%)» / «· без змін»."""
     d = round(now - before, 2)
     if d == 0:
-        return "⚪", "без змін"
-    p = f" / {'+' if d > 0 else '−'}{abs(d / before * 100):.1f}%" if before else ""
-    return ("🟢" if d > 0 else "🔴"), money(d, True) + p
+        return "<i>· без змін</i>"
+    p = f" ({'+' if d > 0 else '−'}{abs(d / before * 100):.1f}%)" if before else ""
+    return ("▲ " if d > 0 else "▼ ") + money(d, True) + p
 
 
 def short(s, n=150):
@@ -76,58 +81,65 @@ def summary(snap=None, test=False, rows=None, last=None):
         return t > since if since else t.astimezone(TZ).date().isoformat() == day
 
     L_ = llm._ledger()
-    L = [f"<b>🎯 Betting Lab</b> · {'.'.join(reversed(day.split('-')))}" + (" · <i>тест</i>" if test else ""),
-         f"ШІ: {money(L_.get('total', 0))} / {money(llm.TOTAL_CAP)}"]
     prev, new_bal = snap.get("balances", {}), {}
     labels = {s["key"]: s["label"] for s in bank.STRATEGIES}
-    for cat, title in CATS.items():
-        L += ["", f"<b>{title}</b>"]
-        for a in acc[cat]["accounts"]:
-            key = f"{a['strategy']}|{cat}"
-            new_bal[key] = a["balance"]
-            ic, ch = change(a["balance"], prev.get(key, bank.START))
-            if a["burned"]:
-                ic, ch = "🔥", ch + " · згорів"
-            L.append(f"{ic} {e(labels[a['strategy']])}: <b>{money(a['balance'])}</b> ({ch})")
-
     new = [r for r in rows if fresh(r["created_at"])]
-    bets = [r for r in new if r["decision"] == "BET"]
+    bets = sorted([r for r in new if r["decision"] == "BET"], key=lambda r: r["start"])
     analysed = [r for r in new if r.get("prompt_version") not in ("", "prefilter")]
     closed = [r for r in rows if r["decision"] == "BET" and r["status"] == "settled" and fresh(r["settled_at"])]
 
-    L += ["", "<b>Події за день</b>"]
-    if closed:
-        w = sum(r["result"] == "W" for r in closed)
-        l_ = sum(r["result"] == "L" for r in closed)
-        L.append(f"• Закрито ставок: {len(closed)} ({w} В · {l_} П)")
-        for r in closed[:MAX_ITEMS]:
-            st = stakes.get(r["id"], {})
-            L.append(f"   {RES.get(r['result'], e(r['result']))} · {e(r['match'])} · {e(r['pick'])} @{e(r['market_odds'])}"
-                     + (f" ({e(r['score'])})" if r.get("score") else ""))
-            if r["result"] in ("W", "L"):
-                L.append("   " + " · ".join(f"{labels[k][0]} " + (money(st[k]["pnl"], True) if st.get(k, {}).get("stake") else "—")
-                                        for k in labels))
-        if len(closed) > MAX_ITEMS:
-            L.append(f"   … і ще {len(closed) - MAX_ITEMS}")
-    if bets:
-        L.append(f"• Нових ставок: {len(bets)} (ШІ переглянув матчів: {len(analysed)})")
-        for r in sorted(bets, key=lambda r: r["start"])[:MAX_ITEMS]:
-            L.append(f"   {e(r['competition'])}: {e(r['match'])} — <b>{e(r['pick'])}</b> @{e(r['market_odds'])}"
-                     f" · перевага +{e(r['edge_pct'])}% · впевненість {e(r['confidence'])}/10")
-            if r.get("risk"):
-                L.append(f"   <i>Адвокат диявола: {e(short(r['risk']))}</i>")
-        if len(bets) > MAX_ITEMS:
-            L.append(f"   … і ще {len(bets) - MAX_ITEMS}")
-    elif analysed:
-        L.append(f"• ШІ переглянув матчів: {len(analysed)} — жодної ставки, що пройшла б фільтри. Чекаємо.")
-    if not closed and not bets and not analysed:
-        L.append("Сьогодні нових сигналів немає — чекаємо.")
-    if closed:
-        L.append("   <i>Н — Надійна, З — Збалансована, Р — Ризикова, Е — Екстремальна</i>")
-    L += ["", f'<a href="{PAGE}">Відкрити дашборд →</a>']
-    text = "\n".join(L)
-    if len(text) > 4000:  # ліміт Telegram — 4096 символів
-        text = text[:3900].rsplit("\n", 1)[0] + f'\n…\n\n<a href="{PAGE}">Повністю — на дашборді →</a>'
+    def row_money(st, field):  # «🔵 −$1.00  🟢 −$1.91 …» — кольори як на сайті
+        return "  ".join(f"{DOT[k]} " + (money(st[k][field], field == "pnl") if st.get(k, {}).get("stake") else "—")
+                         for k in labels)
+
+    def build(n):
+        y, m, d = day.split("-")
+        L = [f"🎯 <b>BETTING LAB</b>" + ("  ·  🧪 <i>тест</i>" if test else ""),
+             f"<i>{int(d)} {MONTHS[int(m) - 1]} {y} · вечірній звіт</i>",
+             f"🤖 ШІ: {money(L_.get('total', 0))} / {money(llm.TOTAL_CAP)}"]
+        for cat, (icon, title, sub) in CATS.items():
+            L += ["", f"{icon} <b>{title}</b> · <i>{sub}</i>"]
+            for a in acc[cat]["accounts"]:
+                key = f"{a['strategy']}|{cat}"
+                new_bal[key] = a["balance"]
+                line = f"{DOT[a['strategy']]} {e(labels[a['strategy']])} — <b>{money(a['balance'])}</b>  {trend(a['balance'], prev.get(key, bank.START))}"
+                L.append(line + ("  🔥 <b>згорів</b>" if a["burned"] else ""))
+
+        L += ["", "📋 <b>ПОДІЇ ЗА ДЕНЬ</b>"]
+        if closed:
+            w, l_ = sum(r["result"] == "W" for r in closed), sum(r["result"] == "L" for r in closed)
+            L.append(f"🏁 Закрито ставок: <b>{len(closed)}</b>  ·  ✅ {w}  ❌ {l_}")
+            for r in closed[:n]:
+                L += ["", f"{RES.get(r['result'], '•')} <b>{e(r['match'])}</b>",
+                      f"      {e(r['pick'])} @{e(r['market_odds'])}" + (f"  ·  рахунок <b>{e(r['score'])}</b>" if r.get("score") else "")]
+                if r["result"] in ("W", "L"):
+                    L.append("      " + row_money(stakes.get(r["id"], {}), "pnl"))
+            if len(closed) > n:
+                L.append(f"<i>… і ще {len(closed) - n} — на дашборді</i>")
+        if bets:
+            if closed:
+                L.append("")
+            L.append(f"🆕 Нових ставок: <b>{len(bets)}</b>  ·  ШІ переглянув матчів: {len(analysed)}")
+            for r in bets[:n]:
+                L += ["", f"{SPORT.get(r['sport'], '🎟')} <b>{e(r['competition'])}</b> · {e(r['match'])}",
+                      f"🎯 <b>{e(r['pick'])}</b> @{e(r['market_odds'])}  ·  перевага +{e(r['edge_pct'])}%  ·  впевненість {e(r['confidence'])}/10",
+                      "💵 " + row_money(stakes.get(r["id"], {}), "stake")]
+                if r.get("risk"):
+                    L.append(f"<blockquote>😈 <b>Адвокат диявола:</b> {e(short(r['risk'], 170))}</blockquote>")
+            if len(bets) > n:
+                L.append(f"<i>… і ще {len(bets) - n} — на дашборді</i>")
+        elif analysed:
+            L.append(f"🔎 ШІ переглянув матчів: {len(analysed)} — жодна ставка не пройшла фільтри. Чекаємо 🧘")
+        if not closed and not bets and not analysed:
+            L.append("😌 Сьогодні нових сигналів немає — чекаємо.")
+        L += ["", f'👉 <a href="{PAGE}"><b>Відкрити дашборд</b></a>']
+        return "\n".join(L)
+
+    text = ""
+    for n in (MAX_ITEMS, 3, 1, 0):  # ліміт Telegram — 4096 символів: зменшуємо списки, не ріжемо HTML
+        text = build(n)
+        if len(text) <= 4000:
+            break
     return text, dict(balances=new_bal, at=utcnow().isoformat())
 
 
