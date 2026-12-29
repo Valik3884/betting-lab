@@ -3,11 +3,14 @@
   python -m lab.notify                  зведення останнього запуску → Telegram; оновлює знімок data/telegram.json
   python -m lab.notify --test-telegram  тестове повідомлення (з поточних даних), знімок НЕ змінюється
   python -m lab.notify --print          лише показати текст у консолі, нічого не надсилати
+  python -m lab.notify --alert-failed   «❌ запуск не вдався» (крок workflow при збої; посилання на лог — RUN_URL)
+  python -m lab.notify --watchdog       «сторож»: якщо сьогодні запуску не було і він не йде зараз — «⚠️ не відбувся»
 
 Токен і chat_id — ЛИШЕ зі змінних оточення TELEGRAM_BOT_TOKEN і TELEGRAM_CHAT_ID (у GitHub — Secrets).
 Немає змінних або Telegram недоступний → пише в лог і завершується успішно: основний запуск не ламається ніколи.
 «Сьогодні» = ставки, створені й закриті після попереднього зведення; зміна балансу — теж відносно нього.
 """
+import datetime as dt
 import html
 import json
 import os
@@ -172,7 +175,78 @@ def send(text):
     return False
 
 
+REPO = "Valik3884/betting-lab"
+DAILY_URL = f"https://github.com/{REPO}/actions/workflows/daily.yml"
+
+
+def alert_failed():
+    run = os.environ.get("RUN_URL") or DAILY_URL
+    now = utcnow().astimezone(TZ)
+    return "\n".join([
+        "❌ <b>BETTING LAB · запуск не вдався</b>",
+        f"<i>{now:%d.%m.%Y, %H:%M}</i>",
+        "",
+        "Щось зламалось під час щоденного запуску. Дані, що встигли зібратись, збережено.",
+        "🔁 Якщо до 19:47 лишилась запасна спроба — вона повторить роботу сама.",
+        "Якщо звичайне зведення так і не прийде — натисни <b>Запустити вручну</b> нижче.",
+        "",
+        f'🔎 <a href="{run}">Що саме сталося (лог)</a>',
+        f'▶️ <a href="{DAILY_URL}">Запустити вручну</a>'])
+
+
+def _daily_running():
+    """Чи йде / стоїть у черзі щоденний запуск зараз (щоб сторож не здіймав хибної тривоги)."""
+    tok = os.environ.get("GH_TOKEN", "")
+    for status in ("in_progress", "queued"):
+        try:
+            req = urllib.request.Request(f"https://api.github.com/repos/{REPO}/actions/workflows/daily.yml/runs?status={status}&per_page=5",
+                                         headers={"Accept": "application/vnd.github+json", **({"Authorization": f"Bearer {tok}"} if tok else {})})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                if json.loads(r.read().decode()).get("total_count"):
+                    return True
+        except Exception as err:  # noqa: BLE001
+            print(f"Сторож: не вдалося перевірити поточні запуски ({type(err).__name__})")
+    return False
+
+
+def _when(iso):
+    if not iso:
+        return "—"
+    t = dt.datetime.fromisoformat(iso).astimezone(TZ)
+    return f"{t:%d.%m} о {t:%H:%M}"
+
+
+def watchdog():
+    """→ текст тривоги або None, якщо все гаразд."""
+    today = utcnow().astimezone(TZ).date().isoformat()
+    last = _json(LAST, {})
+    if last.get("date") == today:
+        print(f"Сторож: сьогоднішній запуск був ({last.get('at')}) — усе гаразд")
+        return None
+    if _daily_running():
+        print("Сторож: щоденний запуск зараз іде або в черзі — тривогу не надсилаю")
+        return None
+    return "\n".join([
+        "⚠️ <b>BETTING LAB · сьогодні запуску не було</b>",
+        f"<i>{utcnow().astimezone(TZ):%d.%m.%Y, %H:%M}</i>",
+        "",
+        "GitHub не запустив бота за розкладом (усі 4 спроби: 18:07, 18:37, 19:17, 19:47).",
+        f"Останній запуск: {_when(last.get('at'))}.",
+        "",
+        f'▶️ <a href="{DAILY_URL}"><b>Натисни тут → Run workflow</b></a>',
+        "<i>Матчі, що вже почались, бот пропустить сам.</i>"])
+
+
 def main(argv):
+    if "--alert-failed" in argv or "--watchdog" in argv:
+        try:
+            text = alert_failed() if "--alert-failed" in argv else watchdog()
+        except Exception as err:  # noqa: BLE001
+            print(f"Telegram: не вдалося скласти тривогу ({type(err).__name__}: {err})")
+            return
+        if text:
+            print(text) if "--print" in argv else send(text)
+        return
     test, only_print = "--test-telegram" in argv, "--print" in argv
     try:
         text, new = summary(_json(SNAP, {}), test)

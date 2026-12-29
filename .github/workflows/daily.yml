@@ -53,7 +53,7 @@ jobs:
         run: python -m lab.run_daily
 
       - name: Зведення в Telegram
-        if: always() && steps.gate.outputs.run == 'true'
+        if: success() && steps.gate.outputs.run == 'true'
         continue-on-error: true            # Telegram не має ламати запуск і оновлення сторінки
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -79,6 +79,16 @@ jobs:
         if: steps.gate.outputs.run == 'true' || github.event_name != 'schedule'
         with:
           path: site
+
+      - name: Тривога в Telegram, якщо запуск зламався
+        if: failure() && steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          PYTHONIOENCODING: utf-8
+        run: python -m lab.notify --alert-failed
 
   deploy:
     needs: run
