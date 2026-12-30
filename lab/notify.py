@@ -217,17 +217,22 @@ def _when(iso):
 
 
 def watchdog():
-    """→ текст тривоги або None, якщо все гаразд."""
-    today = utcnow().astimezone(TZ).date().isoformat()
+    """→ текст тривоги або None, якщо все гаразд.
+
+    GitHub може запустити сторожа на години пізніше (навіть після півночі). Тому перевіряємо не «сьогодні»,
+    а останній вечір, коли запуск уже мав бути: після 18:00 — сьогоднішній, до 18:00 — учорашній.
+    """
+    now = utcnow().astimezone(TZ)
+    day = now.date() if now.hour >= 18 else now.date() - dt.timedelta(days=1)
     last = _json(LAST, {})
-    if last.get("date") == today:
-        print(f"Сторож: сьогоднішній запуск був ({last.get('at')}) — усе гаразд")
+    if (last.get("date") or "") >= day.isoformat():
+        print(f"Сторож: запуск за {day:%d.%m} був ({last.get('at')}) — усе гаразд")
         return None
     if _daily_running():
         print("Сторож: щоденний запуск зараз іде або в черзі — тривогу не надсилаю")
         return None
     return "\n".join([
-        "⚠️ <b>BETTING LAB · сьогодні запуску не було</b>",
+        f"⚠️ <b>BETTING LAB · {day:%d.%m} запуску не було</b>",
         f"<i>{utcnow().astimezone(TZ):%d.%m.%Y, %H:%M}</i>",
         "",
         "GitHub не запустив бота за розкладом (усі 4 спроби: 18:07, 18:37, 19:17, 19:47).",
