@@ -187,11 +187,33 @@ def alert_failed():
         f"<i>{now:%d.%m.%Y, %H:%M}</i>",
         "",
         "Щось зламалось під час щоденного запуску. Дані, що встигли зібратись, збережено.",
-        "🔁 Якщо до 19:47 лишилась запасна спроба — вона повторить роботу сама.",
+        f"🔁 Якщо до {(attempts() or ['19:47'])[-1]} лишилась запасна спроба — вона повторить роботу сама.",
         "Якщо звичайне зведення так і не прийде — натисни <b>Запустити вручну</b> нижче.",
         "",
         f'🔎 <a href="{run}">Що саме сталося (лог)</a>',
         f'▶️ <a href="{DAILY_URL}">Запустити вручну</a>'])
+
+
+def attempts(day=None):
+    """Час спроб щоденного запуску за Варшавою на цей день — з cron у daily.yml (єдине джерело правди).
+    Лише ті, що пройдуть gate (18:00 і пізніше). Взимку й улітку результат різний — тому рахуємо, а не пишемо руками."""
+    import re
+    day = day or utcnow().astimezone(TZ).date()
+    try:
+        yml = open(os.path.join(ROOT, ".github", "workflows", "daily.yml"), encoding="utf-8").read()
+    except OSError:
+        return []
+    out = set()
+    for m, h in re.findall(r'cron:\s*"(\d+) (\d+) \* \* \*"', yml):
+        t = dt.datetime(day.year, day.month, day.day, int(h), int(m), tzinfo=dt.timezone.utc).astimezone(TZ)
+        if t.hour >= 18:
+            out.add(t.strftime("%H:%M"))
+    return sorted(out)
+
+
+def _attempts_text(day=None):
+    a = attempts(day)
+    return f"{len(a)} спроб з {a[0]} до {a[-1]}" if a else "усі спроби за розкладом"
 
 
 def _daily_running():
@@ -223,7 +245,11 @@ def watchdog():
     а останній вечір, коли запуск уже мав бути: після 18:00 — сьогоднішній, до 18:00 — учорашній.
     """
     now = utcnow().astimezone(TZ)
-    day = now.date() if now.hour >= 18 else now.date() - dt.timedelta(days=1)
+    # Сьогоднішній вечір перевіряємо лише після останньої спроби + 30 хв (раніше — ще може запуститись).
+    last_try = (attempts(now.date()) or ["19:47"])[-1]
+    h, m = map(int, last_try.split(":"))
+    ready = now >= now.replace(hour=h, minute=m, second=0, microsecond=0) + dt.timedelta(minutes=30)
+    day = now.date() if ready else now.date() - dt.timedelta(days=1)
     last = _json(LAST, {})
     if (last.get("date") or "") >= day.isoformat():
         print(f"Сторож: запуск за {day:%d.%m} був ({last.get('at')}) — усе гаразд")
@@ -235,7 +261,7 @@ def watchdog():
         f"⚠️ <b>BETTING LAB · {day:%d.%m} запуску не було</b>",
         f"<i>{utcnow().astimezone(TZ):%d.%m.%Y, %H:%M}</i>",
         "",
-        "GitHub не запустив бота за розкладом (усі 4 спроби: 18:07, 18:37, 19:17, 19:47).",
+        f"GitHub не запустив бота за розкладом ({_attempts_text(day)}).",
         f"Останній запуск: {_when(last.get('at'))}.",
         "",
         f'▶️ <a href="{DAILY_URL}"><b>Натисни тут → Run workflow</b></a>',
