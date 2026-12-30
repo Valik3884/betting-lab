@@ -1,32 +1,32 @@
 {
- "updated_at": "2026-12-29T18:45:44+00:00",
+ "updated_at": "2026-12-30T20:39:39+00:00",
  "bank_start": 100.0,
  "categories": {
   "core": {
-   "total": 18,
-   "open": 14,
-   "open_bets": 7,
+   "total": 24,
+   "open": 11,
+   "open_bets": 5,
    "bets": {
-    "n": 1,
-    "wins": 0,
-    "losses": 1,
+    "n": 6,
+    "wins": 4,
+    "losses": 2,
     "pushes": 0,
-    "staked": 1.91,
-    "profit": -1.91,
-    "roi_pct": -100.0,
-    "avg_odds": 1.91,
-    "hit_rate_pct": 0.0
+    "staked": 14.54,
+    "profit": 5.19,
+    "roi_pct": 35.68,
+    "avg_odds": 2.17,
+    "hit_rate_pct": 66.7
    },
    "bets_conf_5_6": {
-    "n": 1,
-    "wins": 0,
-    "losses": 1,
+    "n": 6,
+    "wins": 4,
+    "losses": 2,
     "pushes": 0,
-    "staked": 1.91,
-    "profit": -1.91,
-    "roi_pct": -100.0,
-    "avg_odds": 1.91,
-    "hit_rate_pct": 0.0
+    "staked": 14.54,
+    "profit": 5.19,
+    "roi_pct": 35.68,
+    "avg_odds": 2.17,
+    "hit_rate_pct": 66.7
    },
    "bets_conf_7_10": {
     "n": 0,
@@ -42,107 +42,108 @@
    "brier": {
     "model": {
      "h2h": [
-      0.3463,
-      4
+      0.4004,
+      13
      ],
      "totals": [
-      0.2422,
-      4
+      0.2559,
+      13
      ]
     },
     "baseline": {
      "h2h": [
-      0.348,
-      4
+      0.4053,
+      13
      ],
      "totals": [
-      0.2794,
-      4
+      0.2676,
+      13
      ]
     },
     "market": {
      "h2h": [
-      0.3479,
-      4
+      0.3734,
+      13
      ],
      "totals": [
-      0.2499,
-      4
+      0.2606,
+      13
      ]
     }
    },
    "brier_same": {
-    "n": 4,
+    "n": 13,
     "model": {
      "h2h": [
-      0.3463,
-      4
+      0.4004,
+      13
      ],
      "totals": [
-      0.2422,
-      4
+      0.2559,
+      13
      ]
     },
     "baseline": {
      "h2h": [
-      0.348,
-      4
+      0.4053,
+      13
      ],
      "totals": [
-      0.2794,
-      4
+      0.2676,
+      13
      ]
     },
     "market": {
      "h2h": [
-      0.3479,
-      4
+      0.3734,
+      13
      ],
      "totals": [
-      0.2499,
-      4
+      0.2606,
+      13
      ]
     }
    },
    "skip_codes": {
-    "LOW_CONFIDENCE": 3,
-    "LOW_EDGE": 6,
+    "LOW_CONFIDENCE": 4,
+    "LOW_DATA": 1,
+    "LOW_EDGE": 7,
     "SUSPICIOUS_EDGE": 1
    },
    "accounts": [
     {
      "strategy": "conservative",
-     "balance": 99.0,
-     "profit": -1.0,
-     "roi": -0.01,
+     "balance": 102.27,
+     "profit": 2.27,
+     "roi": 0.0227,
      "max_dd": -0.01,
-     "bets": 1,
-     "wins": 0,
-     "losses": 1,
+     "bets": 6,
+     "wins": 4,
+     "losses": 2,
      "pushes": 0,
-     "staked": 1.0,
-     "roi_turnover": -1.0,
-     "open_bets": 7,
-     "open_stake": 6.93,
-     "max_stake": 1.0,
+     "staked": 5.95,
+     "roi_turnover": 0.3815,
+     "open_bets": 5,
+     "open_stake": 5.04,
+     "max_stake": 1.02,
      "worst_streak": 1,
      "burned": false,
      "burned_at": null
     },
     {
      "strategy": "balanced",
-     "balance": 98.09,
-     "profit": -1.91,
-     "roi": -0.0191,
-     "max_dd": -0.0191,
-     "bets": 1,
-     "wins": 0,
-     "losses": 1,
+     "balance": 105.04,
+     "profit": 5.04,
+     "roi": 0.0504,
+     "max_dd": -0.0293,
+     "bets": 6,
+     "wins": 4,
+     "losses": 2,
      "pushes": 0,
-     "staked": 1.91,
-     "roi_turnover": -1.0,
-     "open_bets": 7,
-     "open_stake": 15.48,
+     "staked": 14.28,
+     "roi_turnover": 0.3529,
+     "open_bets": 5,
+     "open_stake": 8.37,
      "max_stake": 2.94,
      "worst_streak": 1,
      "burned": false,
@@ -150,18 +151,18 @@
     },
     {
      "strategy": "aggressive",
-     "balance": 96.18,
-     "profit": -3.82,
-     "roi": -0.0382,
-     "max_dd": -0.0382,
-     "bets": 1,
-     "wins": 0,
-     "losses": 1,
+     "balance": 109.82,
+     "profit": 9.82,
+     "roi": 0.0982,
+     "max_dd": -0.0573,
+     "bets": 6,
+     "wins": 4,
+     "losses": 2,
      "pushes": 0,
-     "staked": 3.82,
-     "roi_turnover": -1.0,
-     "open_bets": 7,
-     "open_stake": 30.37,
+     "staked": 28.1,
+     "roi_turnover": 0.3495,
+     "open_bets": 5,
+     "open_stake": 17.1,
      "max_stake": 5.77,
      "worst_streak": 1,
      "burned": false,
@@ -169,19 +170,19 @@
     },
     {
      "strategy": "extreme",
-     "balance": 90.0,
-     "profit": -10.0,
-     "roi": -0.1,
+     "balance": 119.7,
+     "profit": 19.7,
+     "roi": 0.197,
      "max_dd": -0.1,
-     "bets": 1,
-     "wins": 0,
-     "losses": 1,
+     "bets": 6,
+     "wins": 4,
+     "losses": 2,
      "pushes": 0,
-     "staked": 10.0,
-     "roi_turnover": -1.0,
-     "open_bets": 7,
-     "open_stake": 63.0,
-     "max_stake": 10.0,
+     "staked": 55.0,
+     "roi_turnover": 0.3582,
+     "open_bets": 5,
+     "open_stake": 53.91,
+     "max_stake": 11.97,
      "worst_streak": 1,
      "burned": false,
      "burned_at": null
@@ -196,6 +197,10 @@
      [
       "2026-12-29",
       99.0
+     ],
+     [
+      "2026-12-30",
+      102.27
      ]
     ],
     "balanced": [
@@ -206,6 +211,10 @@
      [
       "2026-12-29",
       98.09
+     ],
+     [
+      "2026-12-30",
+      105.04
      ]
     ],
     "aggressive": [
@@ -216,6 +225,10 @@
      [
       "2026-12-29",
       96.18
+     ],
+     [
+      "2026-12-30",
+      109.82
      ]
     ],
     "extreme": [
@@ -226,59 +239,63 @@
      [
       "2026-12-29",
       90.0
+     ],
+     [
+      "2026-12-30",
+      119.7
      ]
     ]
    },
    "by_league": {
     "epl": {
-     "n": 0,
-     "wins": 0,
+     "n": 1,
+     "wins": 1,
      "losses": 0,
      "pushes": 0,
-     "staked": 0,
-     "profit": 0,
-     "roi_pct": null,
-     "avg_odds": null,
-     "hit_rate_pct": null
+     "staked": 1.72,
+     "profit": 2.37,
+     "roi_pct": 138.02,
+     "avg_odds": 2.38,
+     "hit_rate_pct": 100.0
     },
     "nba": {
-     "n": 1,
-     "wins": 0,
-     "losses": 1,
+     "n": 5,
+     "wins": 3,
+     "losses": 2,
      "pushes": 0,
-     "staked": 1.91,
-     "profit": -1.91,
-     "roi_pct": -100.0,
-     "avg_odds": 1.91,
-     "hit_rate_pct": 0.0
+     "staked": 12.82,
+     "profit": 2.81,
+     "roi_pct": 21.95,
+     "avg_odds": 2.13,
+     "hit_rate_pct": 60.0
     }
    }
   },
   "test": {
-   "total": 18,
-   "open": 11,
-   "open_bets": 5,
+   "total": 27,
+   "open": 9,
+   "open_bets": 6,
    "bets": {
-    "n": 0,
-    "wins": 0,
-    "losses": 0,
+    "n": 5,
+    "wins": 1,
+    "losses": 4,
     "pushes": 0,
-    "staked": 0,
-    "profit": 0,
-    "roi_pct": null,
-    "avg_odds": null,
-    "hit_rate_pct": null
+    "staked": 12.95,
+    "profit": -7.71,
+    "roi_pct": -59.56,
+    "avg_odds": 1.95,
+    "hit_rate_pct": 20.0
    },
    "bets_conf_5_6": {
-    "n": 0,
-    "wins": 0,
-    "losses": 0,
+    "n": 5,
+    "wins": 1,
+    "losses": 4,
     "pushes": 0,
-    "staked": 0,
-    "profit": 0,
-    "roi_pct": null,
-    "avg_odds": null,
-    "hit_rate_pct": null
+    "staked": 12.95,
+    "profit": -7.71,
+    "roi_pct": -59.56,
+    "avg_odds": 1.95,
+    "hit_rate_pct": 20.0
    },
    "bets_conf_7_10": {
     "n": 0,
@@ -294,148 +311,148 @@
    "brier": {
     "model": {
      "h2h": [
-      0.4585,
-      7
+      0.4759,
+      18
      ],
      "totals": [
-      0.234,
-      7
+      0.251,
+      18
      ]
     },
     "baseline": {
      "h2h": [
-      0.4589,
-      7
+      0.4959,
+      18
      ],
      "totals": [
-      0.2325,
-      7
+      0.2534,
+      18
      ]
     },
     "market": {
      "h2h": [
-      null,
-      0
+      0.4269,
+      11
      ],
      "totals": [
-      null,
-      0
+      0.2365,
+      11
      ]
     }
    },
    "brier_same": {
-    "n": 0,
+    "n": 11,
     "model": {
      "h2h": [
-      null,
-      0
+      0.4869,
+      11
      ],
      "totals": [
-      null,
-      0
+      0.2618,
+      11
      ]
     },
     "baseline": {
      "h2h": [
-      null,
-      0
+      0.5193,
+      11
      ],
      "totals": [
-      null,
-      0
+      0.2667,
+      11
      ]
     },
     "market": {
      "h2h": [
-      null,
-      0
+      0.4269,
+      11
      ],
      "totals": [
-      null,
-      0
+      0.2365,
+      11
      ]
     }
    },
    "skip_codes": {
     "DATA_ERROR": 1,
-    "LOW_CONFIDENCE": 5,
-    "LOW_EDGE": 4,
+    "LOW_CONFIDENCE": 6,
+    "LOW_EDGE": 6,
     "SUSPICIOUS_EDGE": 3
    },
    "accounts": [
     {
      "strategy": "conservative",
-     "balance": 100.0,
-     "profit": 0.0,
-     "roi": 0.0,
-     "max_dd": 0.0,
-     "bets": 0,
-     "wins": 0,
-     "losses": 0,
+     "balance": 97.03,
+     "profit": -2.97,
+     "roi": -0.0297,
+     "max_dd": -0.03,
+     "bets": 5,
+     "wins": 1,
+     "losses": 4,
      "pushes": 0,
-     "staked": 0,
-     "roi_turnover": null,
-     "open_bets": 5,
-     "open_stake": 5.0,
+     "staked": 5.0,
+     "roi_turnover": -0.594,
+     "open_bets": 6,
+     "open_stake": 5.82,
      "max_stake": 1.0,
-     "worst_streak": 0,
+     "worst_streak": 3,
      "burned": false,
      "burned_at": null
     },
     {
      "strategy": "balanced",
-     "balance": 100.0,
-     "profit": 0.0,
-     "roi": 0.0,
-     "max_dd": 0.0,
-     "bets": 0,
-     "wins": 0,
-     "losses": 0,
+     "balance": 92.29,
+     "profit": -7.71,
+     "roi": -0.0771,
+     "max_dd": -0.0889,
+     "bets": 5,
+     "wins": 1,
+     "losses": 4,
      "pushes": 0,
-     "staked": 0,
-     "roi_turnover": null,
-     "open_bets": 5,
-     "open_stake": 12.95,
+     "staked": 12.95,
+     "roi_turnover": -0.5954,
+     "open_bets": 6,
+     "open_stake": 10.01,
      "max_stake": 3.0,
-     "worst_streak": 0,
+     "worst_streak": 3,
      "burned": false,
      "burned_at": null
     },
     {
      "strategy": "aggressive",
-     "balance": 100.0,
-     "profit": 0.0,
-     "roi": 0.0,
-     "max_dd": 0.0,
-     "bets": 0,
-     "wins": 0,
-     "losses": 0,
+     "balance": 84.57,
+     "profit": -15.43,
+     "roi": -0.1543,
+     "max_dd": -0.1755,
+     "bets": 5,
+     "wins": 1,
+     "losses": 4,
      "pushes": 0,
-     "staked": 0,
-     "roi_turnover": null,
-     "open_bets": 5,
-     "open_stake": 25.9,
+     "staked": 25.9,
+     "roi_turnover": -0.5958,
+     "open_bets": 6,
+     "open_stake": 18.39,
      "max_stake": 6.0,
-     "worst_streak": 0,
+     "worst_streak": 3,
      "burned": false,
      "burned_at": null
     },
     {
      "strategy": "extreme",
-     "balance": 100.0,
-     "profit": 0.0,
-     "roi": 0.0,
-     "max_dd": 0.0,
-     "bets": 0,
-     "wins": 0,
-     "losses": 0,
+     "balance": 70.3,
+     "profit": -29.7,
+     "roi": -0.297,
+     "max_dd": -0.2991,
+     "bets": 5,
+     "wins": 1,
+     "losses": 4,
      "pushes": 0,
-     "staked": 0,
-     "roi_turnover": null,
-     "open_bets": 5,
-     "open_stake": 50.0,
+     "staked": 50.0,
+     "roi_turnover": -0.594,
+     "open_bets": 6,
+     "open_stake": 42.18,
      "max_stake": 10.0,
-     "worst_streak": 0,
+     "worst_streak": 3,
      "burned": false,
      "burned_at": null
     }
@@ -449,6 +466,10 @@
      [
       "2026-12-29",
       100.0
+     ],
+     [
+      "2026-12-30",
+      97.03
      ]
     ],
     "balanced": [
@@ -459,6 +480,10 @@
      [
       "2026-12-29",
       100.0
+     ],
+     [
+      "2026-12-30",
+      92.29
      ]
     ],
     "aggressive": [
@@ -469,6 +494,10 @@
      [
       "2026-12-29",
       100.0
+     ],
+     [
+      "2026-12-30",
+      84.57
      ]
     ],
     "extreme": [
@@ -479,20 +508,24 @@
      [
       "2026-12-29",
       100.0
+     ],
+     [
+      "2026-12-30",
+      70.3
      ]
     ]
    },
    "by_league": {
     "nhl": {
-     "n": 0,
-     "wins": 0,
-     "losses": 0,
+     "n": 5,
+     "wins": 1,
+     "losses": 4,
      "pushes": 0,
-     "staked": 0,
-     "profit": 0,
-     "roi_pct": null,
-     "avg_odds": null,
-     "hit_rate_pct": null
+     "staked": 12.95,
+     "profit": -7.71,
+     "roi_pct": -59.56,
+     "avg_odds": 1.95,
+     "hit_rate_pct": 20.0
     }
    }
   }

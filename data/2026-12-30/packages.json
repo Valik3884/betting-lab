@@ -1,0 +1,2264 @@
+{
+ "meta": {
+  "created_at": "2026-12-30T20:37:10+00:00",
+  "window": [
+   "2026-12-30T21:37:10+00:00",
+   "2026-12-31T21:37:10+00:00"
+  ],
+  "credits_this_run": [
+   [
+    "nba",
+    "basketball_nba",
+    2
+   ],
+   [
+    "nhl",
+    "icehockey_nhl",
+    2
+   ]
+  ],
+  "odds_credits_month": 18,
+  "errors": []
+ },
+ "packages": [
+  {
+   "id": "nba-401910220",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T00:00:00+00:00",
+   "match": "New Orleans Pelicans @ Detroit Pistons",
+   "data": {
+    "home": {
+     "team": "Detroit Pistons",
+     "record": {
+      "overall": "19-13",
+      "Home": "8-7",
+      "Road": "11-6"
+     },
+     "games_played": 32,
+     "season": {
+      "ppg": 111.2,
+      "opp_ppg": 107.9,
+      "pace_est": 98.5,
+      "ortg_est": 112.9,
+      "drtg_est": 109.6
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "avg_margin": -0.6,
+      "avg_total": 223.2,
+      "games": [
+       "2026-12-11 @ Philadelphia 76ers 110-93",
+       "2026-12-13 @ Indiana Pacers 108-122",
+       "2026-12-15 vs Brooklyn Nets 106-108",
+       "2026-12-17 vs Phoenix Suns 108-120",
+       "2026-12-19 vs Cleveland Cavaliers 118-109",
+       "2026-12-21 @ Boston Celtics 115-118",
+       "2026-12-23 @ Oklahoma City Thunder 127-117",
+       "2026-12-24 @ Atlanta Hawks 102-129",
+       "2026-12-27 @ Chicago Bulls 115-106",
+       "2026-12-28 vs Portland Trail Blazers 104-97"
+      ]
+     },
+     "rest_days": 3,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Ugonna Onyenso",
+       "status": "Day-To-Day",
+       "detail": "Onyenso agreed to a two-way contract with the Pistons on Thursday."
+      },
+      {
+       "player": "Tolu Smith",
+       "status": "Day-To-Day",
+       "detail": "Smith (knee) is questionable for Wednesday's game against the Pelicans."
+      },
+      {
+       "player": "Jalen Duren",
+       "status": "Out",
+       "detail": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans."
+      },
+      {
+       "player": "John Collins",
+       "status": "Out",
+       "detail": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Ath"
+      },
+      {
+       "player": "Taurean Prince",
+       "status": "Out",
+       "detail": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
+      },
+      {
+       "player": "Cade Cunningham",
+       "status": "Out",
+       "detail": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
+      }
+     ]
+    },
+    "away": {
+     "team": "New Orleans Pelicans",
+     "record": {
+      "overall": "8-26",
+      "Home": "4-15",
+      "Road": "4-11"
+     },
+     "games_played": 34,
+     "season": {
+      "ppg": 111.8,
+      "opp_ppg": 118.1,
+      "pace_est": 102.9,
+      "ortg_est": 108.6,
+      "drtg_est": 114.8
+     },
+     "last10": {
+      "n": 10,
+      "wins": 1,
+      "avg_margin": -6.4,
+      "avg_total": 217.4,
+      "games": [
+       "2026-12-11 @ Brooklyn Nets 116-121",
+       "2026-12-14 @ Sacramento Kings 122-110",
+       "2026-12-15 @ Los Angeles Lakers 103-111",
+       "2026-12-17 vs New York Knicks 113-114",
+       "2026-12-19 vs Sacramento Kings 112-123",
+       "2026-12-21 vs San Antonio Spurs 96-109",
+       "2026-12-22 vs Memphis Grizzlies 90-102",
+       "2026-12-24 vs Oklahoma City Thunder 98-108",
+       "2026-12-26 @ Brooklyn Nets 110-113",
+       "2026-12-29 @ Toronto Raptors 95-108"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Saddiq Bey",
+       "status": "Out",
+       "detail": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
+      },
+      {
+       "player": "Michael Porter Jr.",
+       "status": "Day-To-Day",
+       "detail": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": 5.7,
+      "total": 224.5
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 67.5,
+       "away": 32.5
+      },
+      "totals": {
+       "over": 65.2,
+       "under": 34.8
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 217.5
+   }
+  },
+  {
+   "id": "nba-401910221",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T00:30:00+00:00",
+   "match": "Washington Wizards @ Toronto Raptors",
+   "data": {
+    "home": {
+     "team": "Toronto Raptors",
+     "record": {
+      "overall": "13-19",
+      "Home": "8-8",
+      "Road": "5-11"
+     },
+     "games_played": 32,
+     "season": {
+      "ppg": 110.3,
+      "opp_ppg": 111.3,
+      "pace_est": 99.5,
+      "ortg_est": 110.9,
+      "drtg_est": 111.8
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "avg_margin": -5.5,
+      "avg_total": 216.1,
+      "games": [
+       "2026-12-11 @ Milwaukee Bucks 130-119",
+       "2026-12-13 @ Oklahoma City Thunder 110-116",
+       "2026-12-15 @ Charlotte Hornets 99-110",
+       "2026-12-17 vs San Antonio Spurs 93-106",
+       "2026-12-19 vs Golden State Warriors 115-112",
+       "2026-12-20 vs Houston Rockets 108-106",
+       "2026-12-23 @ Washington Wizards 102-109",
+       "2026-12-24 @ Memphis Grizzlies 104-141",
+       "2026-12-27 @ Orlando Magic 84-94",
+       "2026-12-29 vs New Orleans Pelicans 108-95"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Nate Bittle",
+       "status": "Day-To-Day",
+       "detail": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards."
+      },
+      {
+       "player": "Immanuel Quickley",
+       "status": "Day-To-Day",
+       "detail": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca."
+      },
+      {
+       "player": "Scottie Barnes",
+       "status": "Out",
+       "detail": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, p"
+      },
+      {
+       "player": "Trayce Jackson-Davis",
+       "status": "Out",
+       "detail": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports."
+      },
+      {
+       "player": "Kawhi Leonard",
+       "status": "Out",
+       "detail": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter M"
+      }
+     ]
+    },
+    "away": {
+     "team": "Washington Wizards",
+     "record": {
+      "overall": "12-21",
+      "Home": "7-9",
+      "Road": "5-12"
+     },
+     "games_played": 33,
+     "season": {
+      "ppg": 109.2,
+      "opp_ppg": 115.2,
+      "pace_est": 100.0,
+      "ortg_est": 109.2,
+      "drtg_est": 115.3
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "avg_margin": -5.6,
+      "avg_total": 219.8,
+      "games": [
+       "2026-12-11 vs Indiana Pacers 106-105",
+       "2026-12-13 vs Charlotte Hornets 90-96",
+       "2026-12-15 @ Boston Celtics 103-134",
+       "2026-12-17 @ Boston Celtics 114-119",
+       "2026-12-19 vs New York Knicks 108-105",
+       "2026-12-20 @ Brooklyn Nets 102-105",
+       "2026-12-23 vs Toronto Raptors 109-102",
+       "2026-12-24 vs Cleveland Cavaliers 112-125",
+       "2026-12-26 vs Portland Trail Blazers 123-113",
+       "2026-12-27 @ Cleveland Cavaliers 104-123"
+      ]
+     },
+     "rest_days": 4,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Draymond Green",
+       "status": "Out",
+       "detail": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
+      },
+      {
+       "player": "Will Riley",
+       "status": "Out",
+       "detail": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
+      },
+      {
+       "player": "Kyshawn George",
+       "status": "Out",
+       "detail": "George (groin) has been ruled out for Wednesday's game against Toronto."
+      },
+      {
+       "player": "Felix Okpara",
+       "status": "Day-To-Day",
+       "detail": "Okpara (illness) is available for Friday's game against Toronto."
+      },
+      {
+       "player": "Kristaps Porzingis",
+       "status": "Out",
+       "detail": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins"
+      },
+      {
+       "player": "Moses Moody",
+       "status": "Out",
+       "detail": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com."
+      },
+      {
+       "player": "Tristan Vukcevic",
+       "status": "Out",
+       "detail": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
+      },
+      {
+       "player": "Justin Champagnie",
+       "status": "Out",
+       "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
+      },
+      {
+       "player": "Jamir Watkins",
+       "status": "Out",
+       "detail": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": 3.4,
+      "total": 223.0
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 60.6,
+       "away": 39.4
+      },
+      "totals": {
+       "over": 60.0,
+       "under": 40.0
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 218.5
+   }
+  },
+  {
+   "id": "nba-401910222",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T01:00:00+00:00",
+   "match": "Boston Celtics @ Chicago Bulls",
+   "data": {
+    "home": {
+     "team": "Chicago Bulls",
+     "record": {
+      "overall": "13-19",
+      "Home": "6-10",
+      "Road": "7-9"
+     },
+     "games_played": 32,
+     "season": {
+      "ppg": 115.4,
+      "opp_ppg": 118.5,
+      "pace_est": 103.1,
+      "ortg_est": 111.9,
+      "drtg_est": 114.9
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "avg_margin": 4.3,
+      "avg_total": 230.1,
+      "games": [
+       "2026-12-11 @ Orlando Magic 106-101",
+       "2026-12-13 vs Houston Rockets 115-107",
+       "2026-12-15 vs Miami Heat 120-125",
+       "2026-12-17 vs Utah Jazz 131-96",
+       "2026-12-19 @ San Antonio Spurs 111-107",
+       "2026-12-20 @ Dallas Mavericks 107-128",
+       "2026-12-22 @ Miami Heat 122-128",
+       "2026-12-24 @ Miami Heat 143-110",
+       "2026-12-27 vs Detroit Pistons 106-115",
+       "2026-12-30 @ Atlanta Hawks 111-112"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Zach Collins",
+       "status": "Day-To-Day",
+       "detail": "Collins (illness) is probable for Wednesday's game against the Celtics."
+      },
+      {
+       "player": "Nic Claxton",
+       "status": "Day-To-Day",
+       "detail": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics."
+      },
+      {
+       "player": "Jalen Smith",
+       "status": "Out",
+       "detail": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
+      }
+     ]
+    },
+    "away": {
+     "team": "Boston Celtics",
+     "record": {
+      "overall": "24-8",
+      "Home": "14-2",
+      "Road": "10-6"
+     },
+     "games_played": 33,
+     "season": {
+      "ppg": 114.2,
+      "opp_ppg": 103.8,
+      "pace_est": 99.6,
+      "ortg_est": 114.6,
+      "drtg_est": 104.2
+     },
+     "last10": {
+      "n": 10,
+      "wins": 10,
+      "avg_margin": 15.1,
+      "avg_total": 226.3,
+      "games": [
+       "2026-12-09 @ Atlanta Hawks 111-97",
+       "2026-12-12 vs San Antonio Spurs 94-84",
+       "2026-12-13 @ Brooklyn Nets 115-105",
+       "2026-12-15 vs Washington Wizards 134-103",
+       "2026-12-17 vs Washington Wizards 119-114",
+       "2026-12-19 vs Utah Jazz 144-129",
+       "2026-12-21 vs Detroit Pistons 118-115",
+       "2026-12-24 vs Portland Trail Blazers 107-104",
+       "2026-12-25 vs Miami Heat 131-85",
+       "2026-12-29 vs Cleveland Cavaliers 134-120"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Devin Carter",
+       "status": "Out",
+       "detail": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": -6.7,
+      "total": 225.8
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 29.5,
+       "away": 70.5
+      },
+      "totals": {
+       "over": 48.5,
+       "under": 51.5
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 226.5
+   }
+  },
+  {
+   "id": "nba-401910223",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T02:00:00+00:00",
+   "match": "Philadelphia 76ers @ Phoenix Suns",
+   "data": {
+    "home": {
+     "team": "Phoenix Suns",
+     "record": {
+      "overall": "16-16",
+      "Home": "8-9",
+      "Road": "8-7"
+     },
+     "games_played": 32,
+     "season": {
+      "ppg": 111.9,
+      "opp_ppg": 113.5,
+      "pace_est": 98.9,
+      "ortg_est": 113.1,
+      "drtg_est": 114.8
+     },
+     "last10": {
+      "n": 10,
+      "wins": 6,
+      "avg_margin": -1.4,
+      "avg_total": 223.6,
+      "games": [
+       "2026-12-11 vs Oklahoma City Thunder 104-123",
+       "2026-12-13 vs Minnesota Timberwolves 119-131",
+       "2026-12-15 vs Atlanta Hawks 124-106",
+       "2026-12-17 @ Detroit Pistons 120-108",
+       "2026-12-19 @ Milwaukee Bucks 119-113",
+       "2026-12-20 @ Memphis Grizzlies 105-96",
+       "2026-12-22 @ Minnesota Timberwolves 119-113",
+       "2026-12-24 vs Indiana Pacers 82-111",
+       "2026-12-27 @ Dallas Mavericks 109-117",
+       "2026-12-29 vs Golden State Warriors 110-107"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Dillon Brooks",
+       "status": "Out",
+       "detail": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports."
+      },
+      {
+       "player": "Koa Peat",
+       "status": "Out",
+       "detail": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports."
+      },
+      {
+       "player": "Mark Williams",
+       "status": "Out",
+       "detail": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of"
+      }
+     ]
+    },
+    "away": {
+     "team": "Philadelphia 76ers",
+     "record": {
+      "overall": "22-11",
+      "Home": "11-6",
+      "Road": "11-5"
+     },
+     "games_played": 33,
+     "season": {
+      "ppg": 111.5,
+      "opp_ppg": 111.4,
+      "pace_est": 99.2,
+      "ortg_est": 112.4,
+      "drtg_est": 112.3
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "avg_margin": -4.4,
+      "avg_total": 218.2,
+      "games": [
+       "2026-12-05 @ Atlanta Hawks 98-107",
+       "2026-12-11 vs Detroit Pistons 93-110",
+       "2026-12-13 vs Orlando Magic 100-118",
+       "2026-12-15 @ Orlando Magic 101-133",
+       "2026-12-18 vs Dallas Mavericks 111-108",
+       "2026-12-22 @ Charlotte Hornets 96-107",
+       "2026-12-24 vs Houston Rockets 97-124",
+       "2026-12-25 @ Los Angeles Lakers 126-104",
+       "2026-12-28 @ LA Clippers 119-117",
+       "2026-12-30 @ Sacramento Kings 128-85"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Joel Embiid",
+       "status": "Out",
+       "detail": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
+      },
+      {
+       "player": "LeBron James",
+       "status": "Out",
+       "detail": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
+      },
+      {
+       "player": "Ariel Hukporti",
+       "status": "Out",
+       "detail": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": 2.4,
+      "total": 224.2
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 57.5,
+       "away": 42.5
+      },
+      "totals": {
+       "over": 55.9,
+       "under": 44.1
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 221.5
+   }
+  },
+  {
+   "id": "nba-401910224",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T02:00:00+00:00",
+   "match": "New York Knicks @ Utah Jazz",
+   "data": {
+    "home": {
+     "team": "Utah Jazz",
+     "record": {
+      "overall": "9-24",
+      "Home": "3-13",
+      "Road": "6-11"
+     },
+     "games_played": 33,
+     "season": {
+      "ppg": 111.8,
+      "opp_ppg": 117.3,
+      "pace_est": 102.2,
+      "ortg_est": 109.4,
+      "drtg_est": 114.8
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "avg_margin": -3.0,
+      "avg_total": 242.4,
+      "games": [
+       "2026-12-06 vs Milwaukee Bucks 136-109",
+       "2026-12-11 @ Los Angeles Lakers 120-119",
+       "2026-12-13 vs Denver Nuggets 123-137",
+       "2026-12-15 vs Minnesota Timberwolves 115-119",
+       "2026-12-17 @ Chicago Bulls 96-131",
+       "2026-12-19 @ Boston Celtics 129-144",
+       "2026-12-20 @ Cleveland Cavaliers 115-119",
+       "2026-12-24 @ New York Knicks 127-114",
+       "2026-12-26 vs Indiana Pacers 114-118",
+       "2026-12-27 @ Sacramento Kings 122-117"
+      ]
+     },
+     "rest_days": 4,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Jaxson Hayes",
+       "status": "Day-To-Day",
+       "detail": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks."
+      },
+      {
+       "player": "Jusuf Nurkic",
+       "status": "Out",
+       "detail": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
+      },
+      {
+       "player": "Josh Green",
+       "status": "Out",
+       "detail": "Green (ankle) was cleared to return to practice Saturday."
+      },
+      {
+       "player": "Darryn Peterson",
+       "status": "Out",
+       "detail": "Peterson (adductor) will be re-evaluated in one week."
+      }
+     ]
+    },
+    "away": {
+     "team": "New York Knicks",
+     "record": {
+      "overall": "16-16",
+      "Home": "8-8",
+      "Road": "8-8"
+     },
+     "games_played": 32,
+     "season": {
+      "ppg": 108.8,
+      "opp_ppg": 106.8,
+      "pace_est": 97.5,
+      "ortg_est": 111.6,
+      "drtg_est": 109.5
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "avg_margin": -0.7,
+      "avg_total": 215.9,
+      "games": [
+       "2026-12-06 vs Washington Wizards 112-115",
+       "2026-12-11 @ Charlotte Hornets 114-103",
+       "2026-12-13 @ Miami Heat 98-104",
+       "2026-12-15 @ Houston Rockets 113-107",
+       "2026-12-17 @ New Orleans Pelicans 114-113",
+       "2026-12-19 @ Washington Wizards 105-108",
+       "2026-12-22 @ Cleveland Cavaliers 100-107",
+       "2026-12-24 vs Utah Jazz 114-127",
+       "2026-12-25 vs San Antonio Spurs 91-93",
+       "2026-12-27 vs Brooklyn Nets 115-106"
+      ]
+     },
+     "rest_days": 4,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Miles McBride",
+       "status": "Out",
+       "detail": "McBride (groin) is out for Wednesday's game against the Jazz."
+      },
+      {
+       "player": "Tyler Nickel",
+       "status": "Day-To-Day",
+       "detail": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to th"
+      },
+      {
+       "player": "Mohamed Diawara",
+       "status": "Out",
+       "detail": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": -1.9,
+      "total": 222.3
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 43.8,
+       "away": 56.2
+      },
+      "totals": {
+       "over": 43.0,
+       "under": 57.0
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 225.5
+   }
+  },
+  {
+   "id": "nba-401910225",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T03:00:00+00:00",
+   "match": "Houston Rockets @ Golden State Warriors",
+   "data": {
+    "home": {
+     "team": "Golden State Warriors",
+     "record": {
+      "overall": "16-17",
+      "Home": "11-4",
+      "Road": "5-13"
+     },
+     "games_played": 33,
+     "season": {
+      "ppg": 112.6,
+      "opp_ppg": 113.4,
+      "pace_est": 100.4,
+      "ortg_est": 112.2,
+      "drtg_est": 112.9
+     },
+     "last10": {
+      "n": 10,
+      "wins": 3,
+      "avg_margin": -3.2,
+      "avg_total": 228.4,
+      "games": [
+       "2026-12-13 @ Cleveland Cavaliers 116-106",
+       "2026-12-15 @ Memphis Grizzlies 129-135",
+       "2026-12-17 @ Indiana Pacers 106-129",
+       "2026-12-19 @ Toronto Raptors 112-115",
+       "2026-12-21 @ Milwaukee Bucks 116-101",
+       "2026-12-23 vs Dallas Mavericks 118-128",
+       "2026-12-24 @ LA Clippers 109-114",
+       "2026-12-26 vs Denver Nuggets 108-116",
+       "2026-12-28 vs Minnesota Timberwolves 105-104",
+       "2026-12-29 @ Phoenix Suns 107-110"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Gary Payton II",
+       "status": "Day-To-Day",
+       "detail": "Payton (ankle) is available for Tuesday's game against Dallas."
+      },
+      {
+       "player": "Will Richard",
+       "status": "Day-To-Day",
+       "detail": "Richard (back) is listed as questionable for Wednesday's game against the Rockets."
+      },
+      {
+       "player": "De'Anthony Melton",
+       "status": "Out",
+       "detail": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
+      },
+      {
+       "player": "Stephen Curry",
+       "status": "Out",
+       "detail": "Curry (knee) has been ruled out for Wednesday's game against Houston."
+      },
+      {
+       "player": "Anthony Davis",
+       "status": "Out",
+       "detail": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
+      },
+      {
+       "player": "Jimmy Butler III",
+       "status": "Out",
+       "detail": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice"
+      }
+     ]
+    },
+    "away": {
+     "team": "Houston Rockets",
+     "record": {
+      "overall": "22-10",
+      "Home": "14-3",
+      "Road": "8-7"
+     },
+     "games_played": 32,
+     "season": {
+      "ppg": 117.6,
+      "opp_ppg": 110.0,
+      "pace_est": 98.7,
+      "ortg_est": 119.1,
+      "drtg_est": 111.4
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "avg_margin": 3.9,
+      "avg_total": 228.1,
+      "games": [
+       "2026-12-06 vs Phoenix Suns 121-110",
+       "2026-12-11 @ LA Clippers 127-113",
+       "2026-12-13 @ Chicago Bulls 107-115",
+       "2026-12-15 vs New York Knicks 107-113",
+       "2026-12-17 vs Milwaukee Bucks 122-111",
+       "2026-12-19 @ Memphis Grizzlies 131-104",
+       "2026-12-20 @ Toronto Raptors 106-108",
+       "2026-12-24 @ Philadelphia 76ers 124-97",
+       "2026-12-27 vs Oklahoma City Thunder 102-119",
+       "2026-12-30 @ Los Angeles Lakers 113-131"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Julian Phillips",
+       "status": "Day-To-Day",
+       "detail": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports."
+      },
+      {
+       "player": "Tari Eason",
+       "status": "Day-To-Day",
+       "detail": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": -1.3,
+      "total": 226.8
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 45.9,
+       "away": 54.1
+      },
+      "totals": {
+       "over": 61.5,
+       "under": 38.5
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 221.5
+   }
+  },
+  {
+   "id": "nhl-401893031",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2026-12-31T00:00:00+00:00",
+   "match": "Buffalo Sabres @ Florida Panthers",
+   "data": {
+    "home": {
+     "team": "Florida Panthers",
+     "record": {
+      "overall": "23-11-5",
+      "Home": "12-5-0",
+      "Road": "11-6-5"
+     },
+     "games_played": 39,
+     "season": {
+      "goals_per_game": 3.33,
+      "goals_against_per_game": 2.85,
+      "save_pct": 0.896,
+      "shots_against_per_game": 26.1,
+      "power_play_goals": 35.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 6,
+      "goals_for": 3.8,
+      "goals_against": 3.0,
+      "games": [
+       "2026-12-05 @ Montreal Canadiens 2-4",
+       "2026-12-09 vs Boston Bruins 7-3",
+       "2026-12-11 vs Pittsburgh Penguins 2-0",
+       "2026-12-13 @ Detroit Red Wings 5-4",
+       "2026-12-15 @ Philadelphia Flyers 3-4",
+       "2026-12-16 @ Boston Bruins 3-4",
+       "2026-12-19 vs Calgary Flames 4-1",
+       "2026-12-22 vs St. Louis Blues 5-7",
+       "2026-12-26 vs Tampa Bay Lightning 4-1",
+       "2026-12-29 vs Nashville Predators 3-2"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Jonah Gadjovich",
+       "status": "Injured Reserve",
+       "detail": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+      }
+     ]
+    },
+    "away": {
+     "team": "Buffalo Sabres",
+     "record": {
+      "overall": "20-14-5",
+      "Home": "10-9-0",
+      "Road": "10-5-5"
+     },
+     "games_played": 39,
+     "season": {
+      "goals_per_game": 3.28,
+      "goals_against_per_game": 3.23,
+      "save_pct": 0.887,
+      "shots_against_per_game": 27.6,
+      "power_play_goals": 16.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 7,
+      "goals_for": 3.5,
+      "goals_against": 3.1,
+      "games": [
+       "2026-12-07 @ Seattle Kraken 3-5",
+       "2026-12-11 vs Edmonton Oilers 1-3",
+       "2026-12-13 vs Anaheim Ducks 3-2",
+       "2026-12-14 @ Ottawa Senators 4-3",
+       "2026-12-16 vs Calgary Flames 4-3",
+       "2026-12-19 vs Montreal Canadiens 4-3",
+       "2026-12-20 vs Los Angeles Kings 5-2",
+       "2026-12-23 @ Pittsburgh Penguins 4-3",
+       "2026-12-27 vs New Jersey Devils 5-1",
+       "2026-12-29 vs Detroit Red Wings 2-6"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Jack Quinn",
+       "status": "Out",
+       "detail": "Quinn (undisclosed) will miss Wednesday's game against Florida, per Mike Harrington of The Buffalo News."
+      },
+      {
+       "player": "Josh Norris",
+       "status": "Out",
+       "detail": "Head coach Lindy Ruff said after Monday's 6-2 loss to Detroit that Norris (leg) will be out for at least a month, Matthew Fairburn of The At"
+      },
+      {
+       "player": "Mattias Samuelsson",
+       "status": "Injured Reserve",
+       "detail": "Samuelsson (lower body) won't play against Detroit on Monday, but he is getting close to returning, per Justin Alpert and Jourdon LaBarber o"
+      },
+      {
+       "player": "Noah Ostlund",
+       "status": "Injured Reserve",
+       "detail": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday."
+      },
+      {
+       "player": "Matt Grzelcyk",
+       "status": "Injured Reserve",
+       "detail": "Grzelcyk (lower body) suffered a \"flare-up\" and could be out for at least \"a few days,\" head coach Lindy Ruff told Rachel Lenzi of The Buffa"
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 3.27,
+      "away": 2.85
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 57.0,
+       "away": 43.0
+      },
+      "totals": {
+       "over": 46.2,
+       "under": 53.8
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.5
+   }
+  },
+  {
+   "id": "nhl-401893032",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2026-12-31T00:30:00+00:00",
+   "match": "Edmonton Oilers @ Boston Bruins",
+   "data": {
+    "home": {
+     "team": "Boston Bruins",
+     "record": {
+      "overall": "21-17-1",
+      "Home": "13-10-0",
+      "Road": "8-7-1"
+     },
+     "games_played": 39,
+     "season": {
+      "goals_per_game": 3.36,
+      "goals_against_per_game": 3.13,
+      "save_pct": 0.897,
+      "shots_against_per_game": 28.7,
+      "power_play_goals": 28.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "goals_for": 3.0,
+      "goals_against": 3.5,
+      "games": [
+       "2026-12-11 @ Tampa Bay Lightning 5-1",
+       "2026-12-12 vs New Jersey Devils 3-5",
+       "2026-12-13 @ Carolina Hurricanes 1-4",
+       "2026-12-16 vs Florida Panthers 4-3",
+       "2026-12-18 vs St. Louis Blues 3-5",
+       "2026-12-19 @ New Jersey Devils 2-5",
+       "2026-12-20 vs Philadelphia Flyers 1-4",
+       "2026-12-23 @ New York Islanders 2-5",
+       "2026-12-27 vs New York Islanders 5-2",
+       "2026-12-28 @ New Jersey Devils 4-1"
+      ]
+     },
+     "rest_days": 3,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Will Borgen",
+       "status": "Injured Reserve",
+       "detail": "Borgen (undisclosed) was placed on injured reserve Saturday, per the NHL media site."
+      },
+      {
+       "player": "Hampus Lindholm",
+       "status": "Injured Reserve",
+       "detail": "Lindholm (upper body) was designated for injured reserve Thursday, per the NHL media site."
+      },
+      {
+       "player": "Nikita Zadorov",
+       "status": "Injured Reserve",
+       "detail": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site."
+      },
+      {
+       "player": "Elias Lindholm",
+       "status": "Injured Reserve",
+       "detail": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal."
+      }
+     ]
+    },
+    "away": {
+     "team": "Edmonton Oilers",
+     "record": {
+      "overall": "28-9-4",
+      "Home": "12-5-2",
+      "Road": "16-4-2"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 3.54,
+      "goals_against_per_game": 2.66,
+      "save_pct": 0.905,
+      "shots_against_per_game": 26.7,
+      "power_play_goals": 38.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 8,
+      "goals_for": 3.1,
+      "goals_against": 2.0,
+      "games": [
+       "2026-12-07 @ Chicago Blackhawks 4-2",
+       "2026-12-09 @ Minnesota Wild 5-1",
+       "2026-12-11 @ Buffalo Sabres 3-1",
+       "2026-12-13 @ Ottawa Senators 1-0",
+       "2026-12-15 @ Montreal Canadiens 1-4",
+       "2026-12-18 vs Dallas Stars 5-1",
+       "2026-12-19 vs Utah Mammoth 3-2",
+       "2026-12-21 vs Anaheim Ducks 3-2",
+       "2026-12-27 @ Columbus Blue Jackets 4-3",
+       "2026-12-29 @ Washington Capitals 2-4"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Shakir Mukhamadullin",
+       "status": "Injured Reserve",
+       "detail": "Mukhamadullin (undisclosed) was placed on injured reserve Wednesday."
+      },
+      {
+       "player": "Trent Frederic",
+       "status": "Injured Reserve",
+       "detail": "Frederic (undisclosed) was put on injured reserve Thursday."
+      },
+      {
+       "player": "Frederik Andersen",
+       "status": "Injured Reserve",
+       "detail": "Andersen (knee) has begun working on the ice and taking shots from straight-on angles, Janson Duench of The Athletic reports Wednesday."
+      },
+      {
+       "player": "Zach Hyman",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Filip Hallander",
+       "status": "Injured Reserve",
+       "detail": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.63,
+      "away": 3.06
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 43.4,
+       "away": 56.6
+      },
+      "totals": {
+       "over": 39.2,
+       "under": 60.8
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.5
+   }
+  },
+  {
+   "id": "nhl-401893033",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2026-12-31T02:30:00+00:00",
+   "match": "Seattle Kraken @ Vancouver Canucks",
+   "data": {
+    "home": {
+     "team": "Vancouver Canucks",
+     "record": {
+      "overall": "8-31-2",
+      "Home": "3-16-0",
+      "Road": "5-15-2"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 2.54,
+      "goals_against_per_game": 4.15,
+      "save_pct": 0.868,
+      "shots_against_per_game": 29.5,
+      "power_play_goals": 24.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 2,
+      "goals_for": 2.1,
+      "goals_against": 3.3,
+      "games": [
+       "2026-12-06 vs Dallas Stars 2-5",
+       "2026-12-08 vs Washington Capitals 2-4",
+       "2026-12-11 vs Nashville Predators 1-5",
+       "2026-12-13 @ Los Angeles Kings 3-2",
+       "2026-12-15 @ San Jose Sharks 2-5",
+       "2026-12-17 @ Anaheim Ducks 2-4",
+       "2026-12-20 vs San Jose Sharks 1-2",
+       "2026-12-22 vs Utah Mammoth 5-1",
+       "2026-12-27 @ Calgary Flames 1-2",
+       "2026-12-29 vs Los Angeles Kings 2-3"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Arshdeep Bains",
+       "status": "Day-To-Day",
+       "detail": "day-to-day"
+      },
+      {
+       "player": "Cole Reinhardt",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Elias Pettersson",
+       "status": "Injured Reserve",
+       "detail": "Pettersson (upper body) was placed on injured reserve Sunday."
+      },
+      {
+       "player": "Jake DeBrusk",
+       "status": "Injured Reserve",
+       "detail": "DeBrusk (upper body) is week-to-week, according to Sportsnet on Saturday."
+      },
+      {
+       "player": "Zeev Buium",
+       "status": "Injured Reserve",
+       "detail": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable un"
+      },
+      {
+       "player": "Filip Chytil",
+       "status": "Injured Reserve",
+       "detail": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday."
+      },
+      {
+       "player": "Guillaume Brisebois",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Mackenzie MacEachern",
+       "status": "Injured Reserve",
+       "detail": "ir-nr"
+      },
+      {
+       "player": "Thatcher Demko",
+       "status": "Injured Reserve",
+       "detail": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley"
+      }
+     ]
+    },
+    "away": {
+     "team": "Seattle Kraken",
+     "record": {
+      "overall": "16-14-7",
+      "Home": "10-8-2",
+      "Road": "6-6-5"
+     },
+     "games_played": 37,
+     "season": {
+      "goals_per_game": 3.32,
+      "goals_against_per_game": 3.62,
+      "save_pct": 0.885,
+      "shots_against_per_game": 30.5,
+      "power_play_goals": 22.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 3,
+      "goals_for": 3.8,
+      "goals_against": 3.9,
+      "games": [
+       "2026-12-07 vs Buffalo Sabres 5-3",
+       "2026-12-09 @ San Jose Sharks 4-5",
+       "2026-12-11 vs Washington Capitals 3-6",
+       "2026-12-13 vs Nashville Predators 2-3",
+       "2026-12-16 @ Nashville Predators 8-2",
+       "2026-12-18 @ Columbus Blue Jackets 3-4",
+       "2026-12-19 @ Pittsburgh Penguins 4-5",
+       "2026-12-21 @ Colorado Avalanche 4-5",
+       "2026-12-23 vs San Jose Sharks 2-5",
+       "2026-12-30 vs Philadelphia Flyers 3-1"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Ryker Evans",
+       "status": "Injured Reserve",
+       "detail": "Evans (upper body) was placed on injured reserve Sunday."
+      },
+      {
+       "player": "Berkly Catton",
+       "status": "Injured Reserve",
+       "detail": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.87,
+      "away": 3.45
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 41.3,
+       "away": 58.7
+      },
+      "totals": {
+       "over": 49.3,
+       "under": 50.7
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.5
+   }
+  },
+  {
+   "id": "nhl-401893034",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2026-12-31T03:00:00+00:00",
+   "match": "Toronto Maple Leafs @ Los Angeles Kings",
+   "data": {
+    "home": {
+     "team": "Los Angeles Kings",
+     "record": {
+      "overall": "17-17-3",
+      "Home": "7-10-0",
+      "Road": "10-7-3"
+     },
+     "games_played": 37,
+     "season": {
+      "goals_per_game": 3.11,
+      "goals_against_per_game": 3.19,
+      "save_pct": 0.896,
+      "shots_against_per_game": 27.9,
+      "power_play_goals": 28.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "goals_for": 3.6,
+      "goals_against": 3.2,
+      "games": [
+       "2026-12-10 vs San Jose Sharks 6-3",
+       "2026-12-12 @ San Jose Sharks 2-5",
+       "2026-12-13 vs Vancouver Canucks 2-3",
+       "2026-12-16 @ Detroit Red Wings 0-3",
+       "2026-12-18 @ Pittsburgh Penguins 3-2",
+       "2026-12-20 @ Columbus Blue Jackets 5-6",
+       "2026-12-20 @ Buffalo Sabres 2-5",
+       "2026-12-23 @ Minnesota Wild 9-3",
+       "2026-12-27 vs Utah Mammoth 4-0",
+       "2026-12-29 @ Vancouver Canucks 3-2"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Mikey Anderson",
+       "status": "Injured Reserve",
+       "detail": "Anderson (lower body) is considered week-to-week; Zach Dooley of the Kings' official site reports Monday."
+      },
+      {
+       "player": "Darcy Kuemper",
+       "status": "Injured Reserve",
+       "detail": "Kuemper (undisclosed) was placed on injured reserve Friday."
+      }
+     ]
+    },
+    "away": {
+     "team": "Toronto Maple Leafs",
+     "record": {
+      "overall": "13-21-7",
+      "Home": "6-14-2",
+      "Road": "7-7-5"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 2.8,
+      "goals_against_per_game": 3.32,
+      "save_pct": 0.895,
+      "shots_against_per_game": 29.6,
+      "power_play_goals": 24.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 2,
+      "goals_for": 2.1,
+      "goals_against": 3.4,
+      "games": [
+       "2026-12-10 @ Dallas Stars 0-3",
+       "2026-12-13 vs Vegas Golden Knights 4-3",
+       "2026-12-14 vs Anaheim Ducks 3-4",
+       "2026-12-16 @ Minnesota Wild 2-3",
+       "2026-12-18 @ New Jersey Devils 1-2",
+       "2026-12-20 vs Tampa Bay Lightning 1-5",
+       "2026-12-21 vs Washington Capitals 0-3",
+       "2026-12-23 @ Detroit Red Wings 3-6",
+       "2026-12-27 @ Montreal Canadiens 2-3",
+       "2026-12-30 @ Anaheim Ducks 5-2"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Miles Wood",
+       "status": "Injured Reserve",
+       "detail": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
+      },
+      {
+       "player": "Marshall Rifai",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Max Domi",
+       "status": "Injured Reserve",
+       "detail": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
+      },
+      {
+       "player": "Elvis Merzlikins",
+       "status": "Injured Reserve",
+       "detail": "Merzlikins is expected to miss 4-6 months to begin the 2026-27 regular season while recovering from a shoulder injury, per Luke Fox of Sport"
+      },
+      {
+       "player": "William Villeneuve",
+       "status": "Injured Reserve",
+       "detail": "ir-nr"
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 3.25,
+      "away": 2.54
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 61.8,
+       "away": 38.2
+      },
+      "totals": {
+       "over": 40.7,
+       "under": 59.3
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.5
+   }
+  },
+  {
+   "id": "nhl-401893035",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2026-12-31T19:00:00+00:00",
+   "match": "Pittsburgh Penguins @ Ottawa Senators",
+   "data": {
+    "home": {
+     "team": "Ottawa Senators",
+     "record": {
+      "overall": "24-11-5",
+      "Home": "13-4-4",
+      "Road": "11-7-1"
+     },
+     "games_played": 40,
+     "season": {
+      "goals_per_game": 3.15,
+      "goals_against_per_game": 2.7,
+      "save_pct": 0.905,
+      "shots_against_per_game": 26.3,
+      "power_play_goals": 16.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 6,
+      "goals_for": 3.2,
+      "goals_against": 2.0,
+      "games": [
+       "2026-12-06 vs Tampa Bay Lightning 4-0",
+       "2026-12-07 @ Montreal Canadiens 2-1",
+       "2026-12-09 vs Anaheim Ducks 6-1",
+       "2026-12-11 vs Vegas Golden Knights 5-2",
+       "2026-12-13 vs Edmonton Oilers 0-1",
+       "2026-12-14 vs Buffalo Sabres 3-4",
+       "2026-12-18 vs Chicago Blackhawks 1-5",
+       "2026-12-20 @ Chicago Blackhawks 5-2",
+       "2026-12-28 @ New York Islanders 1-2",
+       "2026-12-30 vs Dallas Stars 5-2"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "William Eklund",
+       "status": "Injured Reserve",
+       "detail": "Eklund (ankle) will not be back until the New Year, TSN 1200 Ottawa reports Friday."
+      },
+      {
+       "player": "Warren Foegele",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      }
+     ]
+    },
+    "away": {
+     "team": "Pittsburgh Penguins",
+     "record": {
+      "overall": "15-21-3",
+      "Home": "9-10-2",
+      "Road": "6-11-1"
+     },
+     "games_played": 39,
+     "season": {
+      "goals_per_game": 3.03,
+      "goals_against_per_game": 3.62,
+      "save_pct": 0.88,
+      "shots_against_per_game": 27.9,
+      "power_play_goals": 18.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "goals_for": 3.2,
+      "goals_against": 3.6,
+      "games": [
+       "2026-12-06 vs San Jose Sharks 3-2",
+       "2026-12-09 vs Chicago Blackhawks 5-3",
+       "2026-12-11 @ Florida Panthers 0-2",
+       "2026-12-12 @ Tampa Bay Lightning 2-1",
+       "2026-12-16 vs Tampa Bay Lightning 6-2",
+       "2026-12-18 vs Los Angeles Kings 2-3",
+       "2026-12-19 vs Seattle Kraken 5-4",
+       "2026-12-23 vs Buffalo Sabres 3-4",
+       "2026-12-27 @ Carolina Hurricanes 2-8",
+       "2026-12-30 vs Carolina Hurricanes 4-7"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Samuel Girard",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Rickard Rakell",
+       "status": "Injured Reserve",
+       "detail": "Rakell (upper body) was placed on injured reserve Friday and is considered week-to-week."
+      },
+      {
+       "player": "Blake Lizotte",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Owen Pickering",
+       "status": "Out",
+       "detail": "out"
+      },
+      {
+       "player": "Egor Chinakhov",
+       "status": "Injured Reserve",
+       "detail": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas."
+      },
+      {
+       "player": "Ryan Graves",
+       "status": "Injured Reserve",
+       "detail": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 3.32,
+      "away": 2.44
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 64.4,
+       "away": 35.6
+      },
+      "totals": {
+       "over": 51.4,
+       "under": 48.6
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 5.5
+   }
+  },
+  {
+   "id": "nhl-401893036",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2026-12-31T19:00:00+00:00",
+   "match": "Carolina Hurricanes @ Detroit Red Wings",
+   "data": {
+    "home": {
+     "team": "Detroit Red Wings",
+     "record": {
+      "overall": "15-20-5",
+      "Home": "8-10-3",
+      "Road": "7-10-2"
+     },
+     "games_played": 40,
+     "season": {
+      "goals_per_game": 2.75,
+      "goals_against_per_game": 3.05,
+      "save_pct": 0.885,
+      "shots_against_per_game": 25.4,
+      "power_play_goals": 21.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "goals_for": 3.8,
+      "goals_against": 3.0,
+      "games": [
+       "2026-12-12 vs New York Rangers 4-5",
+       "2026-12-13 vs Florida Panthers 4-5",
+       "2026-12-16 vs Los Angeles Kings 3-0",
+       "2026-12-18 @ Washington Capitals 4-1",
+       "2026-12-19 @ Philadelphia Flyers 2-5",
+       "2026-12-20 vs Tampa Bay Lightning 4-1",
+       "2026-12-23 vs Toronto Maple Leafs 6-3",
+       "2026-12-27 @ Nashville Predators 1-3",
+       "2026-12-29 @ Buffalo Sabres 6-2",
+       "2026-12-30 @ New York Rangers 4-5"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Viktor Arvidsson",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Sam Montembeault",
+       "status": "Injured Reserve",
+       "detail": "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday."
+      },
+      {
+       "player": "Mason Appleton",
+       "status": "Injured Reserve",
+       "detail": "Appleton (undisclosed) was placed on injured reserve Friday."
+      }
+     ]
+    },
+    "away": {
+     "team": "Carolina Hurricanes",
+     "record": {
+      "overall": "30-6-3",
+      "Home": "15-2-2",
+      "Road": "15-4-1"
+     },
+     "games_played": 39,
+     "season": {
+      "goals_per_game": 4.21,
+      "goals_against_per_game": 2.15,
+      "save_pct": 0.907,
+      "shots_against_per_game": 22.6,
+      "power_play_goals": 33.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 8,
+      "goals_for": 4.7,
+      "goals_against": 2.1,
+      "games": [
+       "2026-12-09 vs New York Rangers 6-0",
+       "2026-12-12 vs New York Islanders 3-2",
+       "2026-12-13 vs Boston Bruins 4-1",
+       "2026-12-16 @ Columbus Blue Jackets 8-2",
+       "2026-12-18 @ Utah Mammoth 0-1",
+       "2026-12-19 @ Colorado Avalanche 4-3",
+       "2026-12-22 @ Vegas Golden Knights 1-4",
+       "2026-12-27 vs Pittsburgh Penguins 8-2",
+       "2026-12-29 vs Tampa Bay Lightning 6-2",
+       "2026-12-30 @ Pittsburgh Penguins 7-4"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": []
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.45,
+      "away": 3.47
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 34.3,
+       "away": 65.7
+      },
+      "totals": {
+       "over": 42.7,
+       "under": 57.3
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.5
+   }
+  },
+  {
+   "id": "nhl-401893037",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2026-12-31T19:00:00+00:00",
+   "match": "Montreal Canadiens @ Tampa Bay Lightning",
+   "data": {
+    "home": {
+     "team": "Tampa Bay Lightning",
+     "record": {
+      "overall": "20-14-6",
+      "Home": "11-5-4",
+      "Road": "9-9-2"
+     },
+     "games_played": 40,
+     "season": {
+      "goals_per_game": 3.05,
+      "goals_against_per_game": 3.02,
+      "save_pct": 0.893,
+      "shots_against_per_game": 25.8,
+      "power_play_goals": 23.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 3,
+      "goals_for": 2.8,
+      "goals_against": 3.5,
+      "games": [
+       "2026-12-12 vs Pittsburgh Penguins 1-2",
+       "2026-12-14 @ St. Louis Blues 7-2",
+       "2026-12-16 @ Pittsburgh Penguins 2-6",
+       "2026-12-18 vs Calgary Flames 4-3",
+       "2026-12-20 @ Toronto Maple Leafs 5-1",
+       "2026-12-20 @ Detroit Red Wings 1-4",
+       "2026-12-23 vs St. Louis Blues 1-2",
+       "2026-12-26 @ Florida Panthers 1-4",
+       "2026-12-29 @ Carolina Hurricanes 2-6",
+       "2026-12-30 vs Nashville Predators 4-5"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Brandon Hagel",
+       "status": "Out",
+       "detail": "Hagel (lower body) won't play against Nashville on Tuesday, according to Benjamin Pierce of the Lightning's official site."
+      },
+      {
+       "player": "Sam O'Reilly",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Yanni Gourde",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Charle-Edouard D'Astous",
+       "status": "Out",
+       "detail": "out"
+      },
+      {
+       "player": "Jake Guentzel",
+       "status": "Out",
+       "detail": "Head coach Jon Cooper said after Monday's 6-2 loss to the Hurricanes that he does not think Guentzel (head) will be available for Tuesday's "
+      },
+      {
+       "player": "Emil Lilleberg",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Pontus Holmberg",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Conor Geekie",
+       "status": "Injured Reserve",
+       "detail": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months."
+      }
+     ]
+    },
+    "away": {
+     "team": "Montreal Canadiens",
+     "record": {
+      "overall": "20-13-8",
+      "Home": "9-9-4",
+      "Road": "11-4-4"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 2.88,
+      "goals_against_per_game": 3.0,
+      "save_pct": 0.894,
+      "shots_against_per_game": 27.2,
+      "power_play_goals": 19.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "goals_for": 3.4,
+      "goals_against": 3.1,
+      "games": [
+       "2026-12-09 vs Vegas Golden Knights 3-5",
+       "2026-12-11 vs Anaheim Ducks 3-4",
+       "2026-12-12 @ Columbus Blue Jackets 5-2",
+       "2026-12-15 vs Edmonton Oilers 4-1",
+       "2026-12-19 @ Buffalo Sabres 3-4",
+       "2026-12-20 @ Minnesota Wild 4-3",
+       "2026-12-23 @ Columbus Blue Jackets 3-4",
+       "2026-12-27 vs Toronto Maple Leafs 3-2",
+       "2026-12-28 vs Dallas Stars 3-2",
+       "2026-12-30 vs Columbus Blue Jackets 3-4"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Ivan Demidov",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Dylan Larkin",
+       "status": "Injured Reserve",
+       "detail": "Larkin (lower body) will be sidelined for approximately 4-6 weeks, the Canadiens announced Sunday."
+      },
+      {
+       "player": "Juraj Slafkovsky",
+       "status": "Out",
+       "detail": "Slafkovsky (lower body) is expected to be sidelined for 4-6 weeks, the Canadiens reported Sunday."
+      },
+      {
+       "player": "Kaiden Guhle",
+       "status": "Injured Reserve",
+       "detail": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.86,
+      "away": 2.86
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 50.3,
+       "away": 49.7
+      },
+      "totals": {
+       "over": 50.9,
+       "under": 49.1
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 5.5
+   }
+  },
+  {
+   "id": "nhl-401893038",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2026-12-31T19:00:00+00:00",
+   "match": "Washington Capitals @ Columbus Blue Jackets",
+   "data": {
+    "home": {
+     "team": "Columbus Blue Jackets",
+     "record": {
+      "overall": "19-18-2",
+      "Home": "10-9-2",
+      "Road": "9-9-0"
+     },
+     "games_played": 39,
+     "season": {
+      "goals_per_game": 2.77,
+      "goals_against_per_game": 3.31,
+      "save_pct": 0.89,
+      "shots_against_per_game": 28.7,
+      "power_play_goals": 16.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "goals_for": 3.4,
+      "goals_against": 4.2,
+      "games": [
+       "2026-12-12 vs Montreal Canadiens 2-5",
+       "2026-12-13 @ New York Rangers 1-2",
+       "2026-12-16 vs Carolina Hurricanes 2-8",
+       "2026-12-18 vs Seattle Kraken 4-3",
+       "2026-12-20 vs Los Angeles Kings 6-5",
+       "2026-12-22 @ Philadelphia Flyers 4-3",
+       "2026-12-23 vs Montreal Canadiens 4-3",
+       "2026-12-27 @ Washington Capitals 4-6",
+       "2026-12-27 vs Edmonton Oilers 3-4",
+       "2026-12-30 @ Montreal Canadiens 4-3"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Dmitri Voronkov",
+       "status": "Out",
+       "detail": "out"
+      }
+     ]
+    },
+    "away": {
+     "team": "Washington Capitals",
+     "record": {
+      "overall": "21-15-0",
+      "Home": "11-9-0",
+      "Road": "10-6-0"
+     },
+     "games_played": 36,
+     "season": {
+      "goals_per_game": 3.64,
+      "goals_against_per_game": 3.28,
+      "save_pct": 0.884,
+      "shots_against_per_game": 25.6,
+      "power_play_goals": 25.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 8,
+      "goals_for": 4.1,
+      "goals_against": 2.4,
+      "games": [
+       "2026-12-05 @ Calgary Flames 10-3",
+       "2026-12-08 @ Vancouver Canucks 4-2",
+       "2026-12-11 @ Seattle Kraken 6-3",
+       "2026-12-13 @ Colorado Avalanche 2-0",
+       "2026-12-16 @ Dallas Stars 3-1",
+       "2026-12-18 vs Detroit Red Wings 1-4",
+       "2026-12-20 vs St. Louis Blues 2-5",
+       "2026-12-21 @ Toronto Maple Leafs 3-0",
+       "2026-12-27 vs Columbus Blue Jackets 6-4",
+       "2026-12-29 vs Edmonton Oilers 4-2"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Jordan Kyrou",
+       "status": "Day-To-Day",
+       "detail": "day-to-day"
+      },
+      {
+       "player": "Boone Jenner",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.84,
+      "away": 3.56
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 39.3,
+       "away": 60.7
+      },
+      "totals": {
+       "over": 50.4,
+       "under": 49.6
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.5
+   }
+  },
+  {
+   "id": "nhl-401893039",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2026-12-31T20:00:00+00:00",
+   "match": "St. Louis Blues @ Vegas Golden Knights",
+   "data": {
+    "home": {
+     "team": "Vegas Golden Knights",
+     "record": {
+      "overall": "21-9-11",
+      "Home": "11-4-5",
+      "Road": "10-5-6"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 3.37,
+      "goals_against_per_game": 2.88,
+      "save_pct": 0.895,
+      "shots_against_per_game": 26.1,
+      "power_play_goals": 37.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 3,
+      "goals_for": 3.1,
+      "goals_against": 3.3,
+      "games": [
+       "2026-12-09 @ Montreal Canadiens 5-3",
+       "2026-12-11 @ Ottawa Senators 2-5",
+       "2026-12-13 @ Toronto Maple Leafs 3-4",
+       "2026-12-17 vs San Jose Sharks 3-4",
+       "2026-12-19 vs New York Islanders 2-3",
+       "2026-12-22 vs Carolina Hurricanes 4-1",
+       "2026-12-23 @ Anaheim Ducks 1-3",
+       "2026-12-27 @ San Jose Sharks 3-4",
+       "2026-12-28 @ Minnesota Wild 3-4",
+       "2026-12-30 @ Chicago Blackhawks 5-2"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Brett Howden",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      }
+     ]
+    },
+    "away": {
+     "team": "St. Louis Blues",
+     "record": {
+      "overall": "21-16-4",
+      "Home": "12-7-2",
+      "Road": "9-9-2"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 3.27,
+      "goals_against_per_game": 3.27,
+      "save_pct": 0.896,
+      "shots_against_per_game": 30.1,
+      "power_play_goals": 23.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "goals_for": 3.2,
+      "goals_against": 4.0,
+      "games": [
+       "2026-12-11 @ Utah Mammoth 1-3",
+       "2026-12-13 @ Dallas Stars 4-8",
+       "2026-12-14 vs Tampa Bay Lightning 2-7",
+       "2026-12-16 vs Winnipeg Jets 1-2",
+       "2026-12-18 @ Boston Bruins 5-3",
+       "2026-12-20 @ Washington Capitals 5-2",
+       "2026-12-22 @ Florida Panthers 7-5",
+       "2026-12-23 @ Tampa Bay Lightning 2-1",
+       "2026-12-27 vs New York Rangers 2-4",
+       "2026-12-30 @ Colorado Avalanche 3-5"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Dillon Dube",
+       "status": "Injured Reserve",
+       "detail": "General manager Alex Steen said Monday that Dube (neck) will likely be unavailable until at least early January, Lou Korac of NHL.com report"
+      },
+      {
+       "player": "Torey Krug",
+       "status": "Injured Reserve",
+       "detail": "Krug (ankle) was placed on long-term injured reserve by the Blues on Monday, per PuckPedia."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 3.35,
+      "away": 2.86
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 58.0,
+       "away": 42.0
+      },
+      "totals": {
+       "over": 47.6,
+       "under": 52.4
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.5
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "id": "nba-401910226",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T18:00:00+00:00",
+   "match": "San Antonio Spurs @ Charlotte Hornets",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "nba-401910227",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T20:00:00+00:00",
+   "match": "Milwaukee Bucks @ Atlanta Hawks",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "nba-401910228",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T20:00:00+00:00",
+   "match": "LA Clippers @ Cleveland Cavaliers",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "nba-401910229",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T20:00:00+00:00",
+   "match": "Orlando Magic @ Indiana Pacers",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "nba-401910230",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2026-12-31T21:00:00+00:00",
+   "match": "Denver Nuggets @ Minnesota Timberwolves",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  }
+ ]
+}
