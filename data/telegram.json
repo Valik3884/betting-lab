@@ -1,13 +1,17 @@
 {
  "balances": {
-  "conservative|core": 102.27,
-  "balanced|core": 105.04,
-  "aggressive|core": 109.82,
-  "extreme|core": 119.7,
-  "conservative|test": 97.03,
-  "balanced|test": 92.29,
-  "aggressive|test": 84.57,
-  "extreme|test": 70.3
+  "conservative|core": 102.58,
+  "balanced|core": 104.5,
+  "aggressive|core": 108.62,
+  "extreme|core": 123.89,
+  "conservative|test": 95.9,
+  "balanced|test": 89.62,
+  "aggressive|test": 79.66,
+  "extreme|test": 62.07,
+  "conservative|test2": 100.0,
+  "balanced|test2": 100.0,
+  "aggressive|test2": 100.0,
+  "extreme|test2": 100.0
  },
- "at": "2026-12-30T20:39:40+00:00"
+ "at": "2026-12-31T17:09:14+00:00"
 }

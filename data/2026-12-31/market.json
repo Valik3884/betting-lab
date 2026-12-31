@@ -1,0 +1,770 @@
+{
+ "nba-401910227": {
+  "odds_event_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+  "home_team": "Atlanta Hawks",
+  "away_team": "Milwaukee Bucks",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Atlanta Hawks": 0.7858,
+    "Milwaukee Bucks": 0.2142
+   },
+   "best": {
+    "Atlanta Hawks": {
+     "price": 1.25,
+     "book": "pinnacle"
+    },
+    "Milwaukee Bucks": {
+     "price": 5.0,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Atlanta Hawks": 1.22,
+    "Milwaukee Bucks": 4.5
+   }
+  },
+  "totals": {
+   "line": 228.5,
+   "books": 13,
+   "novig": {
+    "Over": 0.5051,
+    "Under": 0.4949
+   },
+   "best": {
+    "Over": {
+     "price": 1.94,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 2.0,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.86,
+    "Under": 1.91
+   }
+  }
+ },
+ "nba-401910229": {
+  "odds_event_id": "d1a909f847c9085dbe2bc5f154f47fe5",
+  "home_team": "Indiana Pacers",
+  "away_team": "Orlando Magic",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Indiana Pacers": 0.5402,
+    "Orlando Magic": 0.4598
+   },
+   "best": {
+    "Indiana Pacers": {
+     "price": 1.86,
+     "book": "matchbook"
+    },
+    "Orlando Magic": {
+     "price": 2.16,
+     "book": "betfair_ex_eu"
+    }
+   },
+   "median": {
+    "Indiana Pacers": 1.77,
+    "Orlando Magic": 2.1
+   }
+  },
+  "totals": {
+   "line": 217.5,
+   "books": 9,
+   "novig": {
+    "Over": 0.489,
+    "Under": 0.511
+   },
+   "best": {
+    "Over": {
+     "price": 1.98,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 1.89,
+     "book": "onexbet"
+    }
+   },
+   "median": {
+    "Over": 1.91,
+    "Under": 1.84
+   }
+  }
+ },
+ "nba-401910230": {
+  "odds_event_id": "ca33b55d99e905c3ed048ef900ce25c4",
+  "home_team": "Minnesota Timberwolves",
+  "away_team": "Denver Nuggets",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Denver Nuggets": 0.5394,
+    "Minnesota Timberwolves": 0.4606
+   },
+   "best": {
+    "Denver Nuggets": {
+     "price": 1.87,
+     "book": "matchbook"
+    },
+    "Minnesota Timberwolves": {
+     "price": 2.17,
+     "book": "unibet_se"
+    }
+   },
+   "median": {
+    "Denver Nuggets": 1.77,
+    "Minnesota Timberwolves": 2.07
+   }
+  },
+  "totals": {
+   "line": 230.5,
+   "books": 15,
+   "novig": {
+    "Over": 0.5053,
+    "Under": 0.4947
+   },
+   "best": {
+    "Over": {
+     "price": 1.96,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.98,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.91,
+    "Under": 1.91
+   }
+  }
+ },
+ "nba-401910231": {
+  "odds_event_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
+  "home_team": "Sacramento Kings",
+  "away_team": "Brooklyn Nets",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Brooklyn Nets": 0.6378,
+    "Sacramento Kings": 0.3622
+   },
+   "best": {
+    "Brooklyn Nets": {
+     "price": 1.55,
+     "book": "matchbook"
+    },
+    "Sacramento Kings": {
+     "price": 2.78,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Brooklyn Nets": 1.5,
+    "Sacramento Kings": 2.65
+   }
+  },
+  "totals": {
+   "line": 225.5,
+   "books": 7,
+   "novig": {
+    "Over": 0.4946,
+    "Under": 0.5054
+   },
+   "best": {
+    "Over": {
+     "price": 2.0,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.91,
+     "book": "sport888"
+    }
+   },
+   "median": {
+    "Over": 1.9,
+    "Under": 1.86
+   }
+  }
+ },
+ "nba-401910232": {
+  "odds_event_id": "676fea61db81a60da331758e3f6c434b",
+  "home_team": "New Orleans Pelicans",
+  "away_team": "Los Angeles Lakers",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Los Angeles Lakers": 0.8083,
+    "New Orleans Pelicans": 0.1917
+   },
+   "best": {
+    "Los Angeles Lakers": {
+     "price": 1.21,
+     "book": "matchbook"
+    },
+    "New Orleans Pelicans": {
+     "price": 5.5,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Los Angeles Lakers": 1.18,
+    "New Orleans Pelicans": 5.0
+   }
+  },
+  "totals": {
+   "line": 226.5,
+   "books": 13,
+   "novig": {
+    "Over": 0.5061,
+    "Under": 0.4939
+   },
+   "best": {
+    "Over": {
+     "price": 1.93,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.99,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.91,
+    "Under": 1.91
+   }
+  }
+ },
+ "nba-401910233": {
+  "odds_event_id": "8d621fd7ab8d2863f8d1423ea8953741",
+  "home_team": "Oklahoma City Thunder",
+  "away_team": "Miami Heat",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Miami Heat": 0.4535,
+    "Oklahoma City Thunder": 0.5465
+   },
+   "best": {
+    "Miami Heat": {
+     "price": 2.17,
+     "book": "unibet_se"
+    },
+    "Oklahoma City Thunder": {
+     "price": 1.83,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Miami Heat": 2.1,
+    "Oklahoma City Thunder": 1.75
+   }
+  },
+  "totals": {
+   "line": 226.5,
+   "books": 10,
+   "novig": {
+    "Over": 0.501,
+    "Under": 0.499
+   },
+   "best": {
+    "Over": {
+     "price": 1.94,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.96,
+     "book": "onexbet"
+    }
+   },
+   "median": {
+    "Over": 1.91,
+    "Under": 1.91
+   }
+  }
+ },
+ "nba-401910234": {
+  "odds_event_id": "3d321437ea99e86cb237f71333fad8fc",
+  "home_team": "Phoenix Suns",
+  "away_team": "New York Knicks",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "New York Knicks": 0.5569,
+    "Phoenix Suns": 0.4431
+   },
+   "best": {
+    "New York Knicks": {
+     "price": 1.78,
+     "book": "betfair_ex_eu"
+    },
+    "Phoenix Suns": {
+     "price": 2.28,
+     "book": "unibet_nl"
+    }
+   },
+   "median": {
+    "New York Knicks": 1.72,
+    "Phoenix Suns": 2.15
+   }
+  },
+  "totals": {
+   "line": 213.5,
+   "books": 12,
+   "novig": {
+    "Over": 0.5027,
+    "Under": 0.4973
+   },
+   "best": {
+    "Over": {
+     "price": 1.95,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.97,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.88,
+    "Under": 1.91
+   }
+  }
+ },
+ "nhl-401893035": {
+  "odds_event_id": "66a76c7f11627c9a53b23b6e705da200",
+  "home_team": "Ottawa Senators",
+  "away_team": "Pittsburgh Penguins",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Ottawa Senators": 0.6409,
+    "Pittsburgh Penguins": 0.3591
+   },
+   "best": {
+    "Ottawa Senators": {
+     "price": 1.54,
+     "book": "matchbook"
+    },
+    "Pittsburgh Penguins": {
+     "price": 2.82,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Ottawa Senators": 1.5,
+    "Pittsburgh Penguins": 2.7
+   }
+  },
+  "totals": {
+   "line": 5.5,
+   "books": 6,
+   "novig": {
+    "Over": 0.569,
+    "Under": 0.431
+   },
+   "best": {
+    "Over": {
+     "price": 1.73,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.25,
+     "book": "unibet_se"
+    }
+   },
+   "median": {
+    "Over": 1.67,
+    "Under": 2.23
+   }
+  }
+ },
+ "nhl-401893036": {
+  "odds_event_id": "9a7c53c18b811a8aff90aaea0aff9b3f",
+  "home_team": "Detroit Red Wings",
+  "away_team": "Carolina Hurricanes",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Carolina Hurricanes": 0.7106,
+    "Detroit Red Wings": 0.2894
+   },
+   "best": {
+    "Carolina Hurricanes": {
+     "price": 1.39,
+     "book": "matchbook"
+    },
+    "Detroit Red Wings": {
+     "price": 3.5,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Carolina Hurricanes": 1.36,
+    "Detroit Red Wings": 3.3
+   }
+  },
+  "totals": {
+   "line": 6.5,
+   "books": 9,
+   "novig": {
+    "Over": 0.4576,
+    "Under": 0.5424
+   },
+   "best": {
+    "Over": {
+     "price": 2.28,
+     "book": "unibet_se"
+    },
+    "Under": {
+     "price": 1.86,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 2.04,
+    "Under": 1.8
+   }
+  }
+ },
+ "nhl-401893037": {
+  "odds_event_id": "302ea8c3354a7e856039f838aeeeaaf9",
+  "home_team": "Tampa Bay Lightning",
+  "away_team": "Montréal Canadiens",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Montréal Canadiens": 0.5128,
+    "Tampa Bay Lightning": 0.4872
+   },
+   "best": {
+    "Montréal Canadiens": {
+     "price": 1.91,
+     "book": "sport888"
+    },
+    "Tampa Bay Lightning": {
+     "price": 2.08,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Montréal Canadiens": 1.87,
+    "Tampa Bay Lightning": 1.95
+   }
+  },
+  "totals": {
+   "line": 5.5,
+   "books": 16,
+   "novig": {
+    "Over": 0.4872,
+    "Under": 0.5128
+   },
+   "best": {
+    "Over": {
+     "price": 2.02,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.92,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.95,
+    "Under": 1.87
+   }
+  }
+ },
+ "nhl-401893038": {
+  "odds_event_id": "b99000fb6de5782563a48e05c5a88e8c",
+  "home_team": "Columbus Blue Jackets",
+  "away_team": "Washington Capitals",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Columbus Blue Jackets": 0.4873,
+    "Washington Capitals": 0.5127
+   },
+   "best": {
+    "Columbus Blue Jackets": {
+     "price": 2.06,
+     "book": "betonlineag"
+    },
+    "Washington Capitals": {
+     "price": 1.91,
+     "book": "sport888"
+    }
+   },
+   "median": {
+    "Columbus Blue Jackets": 1.95,
+    "Washington Capitals": 1.87
+   }
+  },
+  "totals": {
+   "line": 6.5,
+   "books": 16,
+   "novig": {
+    "Over": 0.498,
+    "Under": 0.502
+   },
+   "best": {
+    "Over": {
+     "price": 2.17,
+     "book": "coolbet"
+    },
+    "Under": {
+     "price": 2.1,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.84,
+    "Under": 2.0
+   }
+  }
+ },
+ "nhl-401893039": {
+  "odds_event_id": "7f574a0b266a333e413928b1db45dea6",
+  "home_team": "Vegas Golden Knights",
+  "away_team": "St Louis Blues",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "St Louis Blues": 0.425,
+    "Vegas Golden Knights": 0.575
+   },
+   "best": {
+    "St Louis Blues": {
+     "price": 2.32,
+     "book": "betonlineag"
+    },
+    "Vegas Golden Knights": {
+     "price": 1.73,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "St Louis Blues": 2.3,
+    "Vegas Golden Knights": 1.67
+   }
+  },
+  "totals": {
+   "line": 6.5,
+   "books": 14,
+   "novig": {
+    "Over": 0.4631,
+    "Under": 0.5369
+   },
+   "best": {
+    "Over": {
+     "price": 2.25,
+     "book": "coolbet"
+    },
+    "Under": {
+     "price": 1.89,
+     "book": "betonlineag"
+    }
+   },
+   "median": {
+    "Over": 2.04,
+    "Under": 1.85
+   }
+  }
+ },
+ "nhl-401891812": {
+  "odds_event_id": "91d9b5450820012394d4b3a0bd87590e",
+  "home_team": "Utah Mammoth",
+  "away_team": "Colorado Avalanche",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Colorado Avalanche": 0.54,
+    "Utah Mammoth": 0.46
+   },
+   "best": {
+    "Colorado Avalanche": {
+     "price": 1.81,
+     "book": "matchbook"
+    },
+    "Utah Mammoth": {
+     "price": 2.2,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Colorado Avalanche": 1.77,
+    "Utah Mammoth": 2.1
+   }
+  },
+  "totals": {
+   "line": 6.5,
+   "books": 14,
+   "novig": {
+    "Over": 0.4961,
+    "Under": 0.5039
+   },
+   "best": {
+    "Over": {
+     "price": 2.16,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.06,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.87,
+    "Under": 1.95
+   }
+  }
+ },
+ "nhl-401893040": {
+  "odds_event_id": "beeb3b029b1b138857f81fde05503439",
+  "home_team": "Calgary Flames",
+  "away_team": "Winnipeg Jets",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Calgary Flames": 0.4485,
+    "Winnipeg Jets": 0.5515
+   },
+   "best": {
+    "Calgary Flames": {
+     "price": 2.24,
+     "book": "matchbook"
+    },
+    "Winnipeg Jets": {
+     "price": 1.78,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Calgary Flames": 2.15,
+    "Winnipeg Jets": 1.74
+   }
+  },
+  "totals": {
+   "line": 5.5,
+   "books": 6,
+   "novig": {
+    "Over": 0.5623,
+    "Under": 0.4377
+   },
+   "best": {
+    "Over": {
+     "price": 1.75,
+     "book": "unibet_se"
+    },
+    "Under": {
+     "price": 2.23,
+     "book": "coolbet"
+    }
+   },
+   "median": {
+    "Over": 1.73,
+    "Under": 2.21
+   }
+  }
+ },
+ "nhl-401893041": {
+  "odds_event_id": "a2c4b2d6dca9176a28784f7708b9082d",
+  "home_team": "Dallas Stars",
+  "away_team": "New York Rangers",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Dallas Stars": 0.5592,
+    "New York Rangers": 0.4408
+   },
+   "best": {
+    "Dallas Stars": {
+     "price": 1.81,
+     "book": "betonlineag"
+    },
+    "New York Rangers": {
+     "price": 2.24,
+     "book": "pinnacle"
+    }
+   },
+   "median": {
+    "Dallas Stars": 1.71,
+    "New York Rangers": 2.2
+   }
+  },
+  "totals": {
+   "line": 5.5,
+   "books": 10,
+   "novig": {
+    "Over": 0.5363,
+    "Under": 0.4637
+   },
+   "best": {
+    "Over": {
+     "price": 1.85,
+     "book": "unibet_se"
+    },
+    "Under": {
+     "price": 2.12,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.78,
+    "Under": 2.06
+   }
+  }
+ },
+ "ncaab-401920583": {
+  "odds_event_id": "1897c2517ad2317c6755043cffe0476f",
+  "home_team": "Butler Bulldogs",
+  "away_team": "UConn Huskies",
+  "h2h": {
+   "books": 12,
+   "novig": {
+    "Butler Bulldogs": 0.232,
+    "UConn Huskies": 0.768
+   },
+   "best": {
+    "Butler Bulldogs": {
+     "price": 4.4,
+     "book": "betfair_ex_eu"
+    },
+    "UConn Huskies": {
+     "price": 1.26,
+     "book": "betfair_ex_eu"
+    }
+   },
+   "median": {
+    "Butler Bulldogs": 4.15,
+    "UConn Huskies": 1.24
+   }
+  },
+  "totals": {
+   "line": 143.5,
+   "books": 4,
+   "novig": {
+    "Over": 0.5,
+    "Under": 0.5
+   },
+   "best": {
+    "Over": {
+     "price": 1.92,
+     "book": "gtbets"
+    },
+    "Under": {
+     "price": 1.92,
+     "book": "gtbets"
+    }
+   },
+   "median": {
+    "Over": 1.91,
+    "Under": 1.91
+   }
+  }
+ }
+}
