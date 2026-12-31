@@ -69,8 +69,8 @@ def team_results(path, team_id, before):
 
 
 # ---------------- NBA ----------------
-def nba_team_stats(team_id):
-    d = http_json(f"{BASE}/basketball/nba/teams/{team_id}/statistics", ttl=6 * 3600)
+def nba_team_stats(team_id, path="basketball/nba"):
+    d = http_json(f"{BASE}/{path}/teams/{team_id}/statistics", ttl=6 * 3600)
     cats = d.get("results", {}).get("stats", {}).get("categories", [])
     v = {}
     for c in cats:
@@ -92,13 +92,17 @@ def nba_injuries():
     return out
 
 
-def nba_package(fx, injuries):
+def nba_package(fx, injuries, path="basketball/nba", level="nba"):
+    """NBA і NCAAB (той самий формат ESPN). level потрапляє в пакет: базова модель і ШІ знають, що це за ліга."""
     start = parse_utc(fx["start"])
     pkg, gaps = {}, []
+    if level == "ncaa":
+        pkg["league_note"] = ("NCAA (студентський баскетбол США): матч 40 хв (2×20), домашній фактор сильніший, ніж у NBA "
+                              "(≈3 очки), склад і рівень суперників сильно різняться; звіту про травми немає.")
     for side in ("home", "away"):
         tid = fx[f"{side}_id"]
-        games = team_results("basketball/nba", tid, start)
-        st = nba_team_stats(tid)
+        games = team_results(path, tid, start)
+        st = nba_team_stats(tid, path)
         last10 = games[-10:]
         if len(games) < 5:
             gaps.append(f"{fx[side]}: менше 5 зіграних матчів")
@@ -122,6 +126,7 @@ def nba_package(fx, injuries):
             injuries=injuries.get(fx[side], []))
     if not injuries:
         gaps.append("звіт про травми недоступний")
+    pkg["level"] = level
     return pkg, gaps
 
 

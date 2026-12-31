@@ -266,7 +266,8 @@ def stats():
     from . import bank
     acc, _ = bank.accounts(rows)
     out = {"updated_at": utcnow().isoformat(), "bank_start": bank.START, "categories": {}, **bank.meta()}
-    for cat in ("core", "test"):
+    from .config import CAT_KEYS
+    for cat in CAT_KEYS:
         R = [r for r in rows if r["category"] == cat]
         settled = [r for r in R if r["status"] == "settled"]
         conf = lambda lo, hi: [r for r in settled if r["confidence"] and lo <= int(r["confidence"]) <= hi]

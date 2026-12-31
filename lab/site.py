@@ -24,7 +24,8 @@ def build():
         last = json.load(open(os.path.join(ROOT, "data", "last_run.json"), encoding="utf-8"))
     except (OSError, ValueError):
         last = {}
-    st["budget"] = dict(ai_spent_total=round(L["total"], 4), ai_cap_total=llm.TOTAL_CAP,
+    st["budget"] = dict(ai_spent_total=round(L["total"], 4), ai_spent_month=round(llm.spent_month(), 4),
+                        ai_cap_month=llm.MONTH_CAP,
                         odds_credits_month=odds.credits_used_this_month(), odds_cap_month=odds.MONTH_CAP,
                         last_run=last.get("at"))
     json.dump(st, open(os.path.join(SITE, "stats.json"), "w", encoding="utf-8"), ensure_ascii=False)

@@ -17,6 +17,8 @@ NHL_LEAGUE_GOALS = 3.05
 NHL_HOME = 1.03
 NBA_HOME_PTS = 1.6
 NBA_SD_MARGIN, NBA_SD_TOTAL = 12.5, 18.0
+# NCAAB: сильніший домашній фактор, більший розкид (KenPom: ~3.0–3.5 очка дому, σ різниці ~11, σ суми ~16)
+NCAA_HOME_PTS, NCAA_SD_MARGIN, NCAA_SD_TOTAL = 3.2, 11.0, 16.0
 
 
 def _pois(k, lam):
@@ -100,9 +102,12 @@ def basketball(data, line):
     sh, sa = h["season"], a["season"]
     if None in (sh.get("ortg_est"), sh.get("drtg_est"), sa.get("ortg_est"), sa.get("drtg_est"), sh.get("pace_est"), sa.get("pace_est")):
         return None
+    ncaa = data.get("level") == "ncaa"
+    home_pts = NCAA_HOME_PTS if ncaa else NBA_HOME_PTS
+    sd_m, sd_t = (NCAA_SD_MARGIN, NCAA_SD_TOTAL) if ncaa else (NBA_SD_MARGIN, NBA_SD_TOTAL)
     pace = (sh["pace_est"] + sa["pace_est"]) / 2
-    ph_pts = pace * (sh["ortg_est"] + sa["drtg_est"]) / 200 + NBA_HOME_PTS / 2
-    pa_pts = pace * (sa["ortg_est"] + sh["drtg_est"]) / 200 - NBA_HOME_PTS / 2
+    ph_pts = pace * (sh["ortg_est"] + sa["drtg_est"]) / 200 + home_pts / 2
+    pa_pts = pace * (sa["ortg_est"] + sh["drtg_est"]) / 200 - home_pts / 2
     margin = ph_pts - pa_pts
     lm_h, lm_a = (h["last10"].get("avg_margin") or 0), (a["last10"].get("avg_margin") or 0)
     margin = 0.8 * margin + 0.2 * (lm_h - lm_a) / 2  # форма — з малою вагою (регресія)
@@ -110,12 +115,13 @@ def basketball(data, line):
         if data[side].get("back_to_back"):
             margin += adj * 1.5
     total = ph_pts + pa_pts
-    p_home = _phi(margin / NBA_SD_MARGIN)
-    out = {"method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+    p_home = _phi(margin / sd_m)
+    out = {"method": (f"Нормальна модель{' (NCAA)' if ncaa else ''}: очки з рейтингів атаки/захисту і темпу, "
+                      f"+{home_pts} дому, форма 20%, back-to-back −1.5"),
            "expected": {"margin_home": round(margin, 1), "total": round(total, 1)},
            "probabilities_pct": {"h2h": {"home": _pct(p_home), "away": _pct(1 - p_home)}}}
     if line is not None:
-        po = 1 - _phi((line - total) / NBA_SD_TOTAL)
+        po = 1 - _phi((line - total) / sd_t)
         out["probabilities_pct"]["totals"] = {"over": _pct(po), "under": _pct(1 - po)}
     return out
 

@@ -1,4 +1,5 @@
-"""Конфіг ліг. category: core — головний фокус тесту; test — окрема статистика, без змішування з core.
+"""Конфіг ліг. category: core — головний фокус; test і test2 — окремі рахунки й статистика, без змішування.
+test2 — нові види спорту (з 31.12.2026): NCAAB, далі кіберспорт і MLB.
 
 enabled=False вимикає лігу повністю. Кредити The Odds API: ціна виклику = кількість маркетів (регіон один — eu).
 Порядок списку = пріоритет: при наближенні до ліміту кредитів першими відпадають test-ліги.
@@ -27,10 +28,20 @@ LEAGUES = [
          odds="icehockey_nhl", markets="h2h,totals", enabled=True),
     dict(key="mma", category="test", sport="MMA", competition="UFC / MMA", espn="mma/ufc",
          odds="mma_mixed_martial_arts", markets="h2h", enabled=True),
+    # ---------------- TEST 2 ----------------
+    # ESPN без параметрів віддає лише матчі за участі топ-25 команд — природний ліміт кількості
+    dict(key="ncaab", category="test2", sport="Basketball", competition="NCAAB", espn="basketball/mens-college-basketball",
+         odds="basketball_ncaab", markets="h2h,totals", level="ncaa", enabled=True),
 ]
 
+# (ключ, назва, підпис) — порядок = пріоритет при нестачі бюджету/кредитів
+CATEGORIES = [("core", "Core", "NBA · топ-ліги · теніс"),
+              ("test", "Test", "Бундесліга · NHL · UFC"),
+              ("test2", "Test 2", "NCAAB · кіберспорт (скоро)")]
+CAT_KEYS = [c[0] for c in CATEGORIES]
+
 ODDS_MONTH_CAP = 480        # з 500 безкоштовних; запас на ручні перевірки
-TEST_RESERVE = 60           # якщо до ліміту лишилось менше — test-ліги не запитуються
+TEST_RESERVE = 60           # якщо до ліміту лишилось менше — test/test2-ліги не запитуються
 
 
 def enabled(category=None):

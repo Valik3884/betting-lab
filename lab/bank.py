@@ -7,7 +7,7 @@
   Екстремальна   фіксовано 10% банку,         «згорів» при балансі < $10
 
 Правила (однакові для всіх):
-- Кожен рахунок стартує з $100, окремо для core і test (8 рахунків).
+- Кожен рахунок стартує з $100, окремо для core, test і test2 (12 рахунків).
 - Ставка = % від балансу НА ПОЧАТОК запуску: усі ставки одного вечора рахуються від одного числа,
   тож порядок матчів у списку не впливає на розмір.
 - Ліміту на вечір немає: беремо всі сигнали. Єдиний запобіжник — не поставити більше, ніж є на рахунку
@@ -131,7 +131,8 @@ def simulate(rows, s):
 def accounts(rows):
     """{cat: {accounts: [...], curves: {strategy: [[date, balance], ...]}}, stakes: {id: {strategy: {...}}}}"""
     out, stakes = {}, {}
-    for cat in ("core", "test"):
+    from .config import CAT_KEYS
+    for cat in CAT_KEYS:
         R = [r for r in rows if r["category"] == cat]
         res = [simulate(R, s) for s in STRATEGIES]
         run_days = {_warsaw_date(r["created_at"]) for r in R if r.get("created_at")}

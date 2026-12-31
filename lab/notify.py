@@ -26,7 +26,8 @@ from . import bank, journal, llm
 PAGE = "https://valik3884.github.io/betting-lab/"
 SNAP = os.path.join(ROOT, "data", "telegram.json")
 LAST = os.path.join(ROOT, "data", "last_run.json")
-CATS = {"core": ("⭐", "CORE", "NBA, топ-ліги, теніс"), "test": ("🔬", "TEST", "Бундесліга, NHL, UFC")}
+CATS = {"core": ("⭐", "CORE", "NBA, топ-ліги, теніс"), "test": ("🔬", "TEST", "Бундесліга, NHL, UFC"),
+        "test2": ("🧪", "TEST 2", "NCAAB · кіберспорт (скоро)")}
 DOT = {"conservative": "🔵", "balanced": "🟢", "aggressive": "🟠", "extreme": "🔴"}  # як лінії на сайті
 SPORT = {"Basketball": "🏀", "Football": "⚽", "Tennis": "🎾", "Hockey": "🏒", "MMA": "🥊"}
 RES = {"W": "✅", "L": "❌", "P": "↩️", "V": "🚫"}
@@ -99,8 +100,10 @@ def summary(snap=None, test=False, rows=None, last=None):
         y, m, d = day.split("-")
         L = [f"🎯 <b>BETTING LAB</b>" + ("  ·  🧪 <i>тест</i>" if test else ""),
              f"<i>{int(d)} {MONTHS[int(m) - 1]} {y} · вечірній звіт</i>",
-             f"🤖 ШІ: {money(L_.get('total', 0))} / {money(llm.TOTAL_CAP)}"]
+             f"🤖 ШІ за місяць: {money(llm.spent_month())} / {money(llm.MONTH_CAP)}"]
         for cat, (icon, title, sub) in CATS.items():
+            if cat not in acc:
+                continue
             L += ["", f"{icon} <b>{title}</b> · <i>{sub}</i>"]
             for a in acc[cat]["accounts"]:
                 key = f"{a['strategy']}|{cat}"

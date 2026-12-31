@@ -2,14 +2,14 @@
 import json, os, time, datetime as dt
 import anthropic
 from .common import ROOT, utcnow, save_json
-from . import prompt
+from . import prompt, config
 
 MODEL = "claude-sonnet-5-5"
 EFFORT = "medium"
 MAX_TOKENS = 8000
 # Batch = 50% від стандартної ціни Sonnet 5.5 ($2 / $10 за 1M токенів)
 PRICE_IN, PRICE_OUT = 1.00 / 1e6, 5.00 / 1e6
-DAILY_CAP, TOTAL_CAP = 0.35, 4.80
+DAILY_CAP, MONTH_CAP = 0.40, 10.00   # з 31.12.2026: $10 на календарний місяць (було $4.80 на весь час)
 EST_COST_PER_MATCH = 0.008  # заміряно 28.12: ~$0.006 за матч (Sonnet 5.5 Batch, effort medium)
 LEDGER = os.path.join(ROOT, "data", "spend.json")
 
@@ -25,9 +25,13 @@ def spent_today():
     return _ledger()["days"].get(utcnow().strftime("%Y-%m-%d"), 0.0)
 
 
+def spent_month():
+    m = utcnow().strftime("%Y-%m")
+    return sum(v for d, v in _ledger()["days"].items() if d.startswith(m))
+
+
 def budget_left():
-    L = _ledger()
-    return max(0.0, min(DAILY_CAP - spent_today(), TOTAL_CAP - L["total"]))
+    return max(0.0, min(DAILY_CAP - spent_today(), MONTH_CAP - spent_month()))
 
 
 def _record(batch_id, cost, n, tin, tout):
@@ -54,10 +58,12 @@ def run_batch(pkgs, poll_every=30, max_wait=3 * 3600):
         return {}, 0.0
     allowed = int(budget_left() / EST_COST_PER_MATCH)
     if allowed <= 0:
-        raise RuntimeError(f"бюджет вичерпано (сьогодні ${spent_today():.3f}, ліміт ${DAILY_CAP}/день, ${TOTAL_CAP} загалом)")
+        raise RuntimeError(f"бюджет вичерпано (сьогодні ${spent_today():.3f}, ліміт ${DAILY_CAP}/день; "
+                           f"за місяць ${spent_month():.2f} з ${MONTH_CAP})")
     if len(pkgs) > allowed:
-        print(f"Бюджет дозволяє {allowed} з {len(pkgs)} — спершу core, потім test, у межах категорії найраніші")
-        pkgs = sorted(pkgs, key=lambda p: (p.get("category") != "core", p["start"]))[:allowed]
+        print(f"Бюджет дозволяє {allowed} з {len(pkgs)} — спершу core, потім test, test2; у межах категорії найраніші")
+        rank = {c: i for i, c in enumerate(config.CAT_KEYS)}
+        pkgs = sorted(pkgs, key=lambda p: (rank.get(p.get("category"), 99), p["start"]))[:allowed]
     client = anthropic.Anthropic()
     pkgs = [{k: v for k, v in p.items() if k not in ("category", "league")} | {"_cat": p.get("category")} for p in pkgs]
     reqs = [{"custom_id": p["id"], "params": request_params({k: v for k, v in p.items() if k != "_cat"})} for p in pkgs]

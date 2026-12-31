@@ -199,6 +199,7 @@ footer a{color:var(--ink2)}
 <div class="tabs"><div class="tabs-in" role="tablist">
   <button class="tab" role="tab" data-cat="core" aria-selected="true">Core<small>NBA · топ-ліги · теніс</small></button>
   <button class="tab" role="tab" data-cat="test" aria-selected="false">Test<small>Бундесліга · NHL · UFC</small></button>
+  <button class="tab" role="tab" data-cat="test2" aria-selected="false">Test 2<small>NCAAB · кіберспорт (скоро)</small></button>
 </div></div>
 
 <div id="state">Завантаження…</div>
@@ -254,7 +255,7 @@ footer a{color:var(--ink2)}
   4 стратегії ставлять на одні й ті самі матчі за тими самими прогнозами. Відрізняється лише розмір ставки:
   Надійна — 1% банку, Збалансована — ¼ Келлі (0.5–3%), Ризикова — ½ Келлі (1–6%), Екстремальна — 10% банку.
   Ставка рахується від балансу на початок вечора. Ризикова й Екстремальна «згорають» при балансі нижче $10.
-  Кожен рахунок стартує з $100, окремо для Core і Test. Запуск щодня о 18:00 за Варшавою. Не є порадою робити реальні ставки.
+  Кожен рахунок стартує з $100, окремо для Core, Test і Test 2. Запуск щодня о 18:00 за Варшавою. Не є порадою робити реальні ставки.
   <br><a href="https://github.com/Valik3884/betting-lab" rel="noopener">Код і правила</a>
 </footer>
 </div>
@@ -290,9 +291,9 @@ Promise.all([fetch("stats.json?"+Date.now()),fetch("journal.json?"+Date.now())])
 function init(){
   S=ST.strategies;
   const b=ST.budget||{};
-  $("#aipill").innerHTML=`ШІ: <b>${usd(b.ai_spent_total)}</b> / $${num(b.ai_cap_total)}`;
+  $("#aipill").innerHTML=`ШІ: <b>${usd(b.ai_spent_month)}</b> / $${num(b.ai_cap_month)} за місяць`;
   $("#status").innerHTML=`<i></i><span>Оновлено ${when(b.last_run||ST.updated_at)} · щодня о 18:00 · записів у журналі ${ROWS.length}</span>`;
-  const h=location.hash.slice(1);if(["core","test"].includes(h))cat=h;
+  const h=location.hash.slice(1);if(["core","test","test2"].includes(h))cat=h;
   document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{cat=t.dataset.cat;shown=20;history.replaceState(null,"","#"+cat);render();});
   let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(chart,120);});
   $("#state").hidden=true;$("#app").hidden=false;
@@ -309,7 +310,7 @@ function render(){
 
 function banner(){
   const c=C(),n=c.accounts[0].bets,open=c.accounts[0].open_bets;
-  $("#banner").innerHTML=n||open?"":`<div class="banner">Закритих ставок у ${cat==="core"?"Core":"Test"} ще немає. Усі 4 рахунки стоять на $${ST.start_balance}. Перші ставки з’являться після вечірнього запуску о 18:00.</div>`;
+  $("#banner").innerHTML=n||open?"":`<div class="banner">Закритих ставок у ${{core:"Core",test:"Test",test2:"Test 2"}[cat]} ще немає. Усі 4 рахунки стоять на $${ST.start_balance}. Перші ставки з’являться після вечірнього запуску о 18:00.</div>`;
 }
 
 function accs(){
@@ -417,8 +418,9 @@ function skips(){
 }
 
 function budget(b){
-  const ai=b.ai_cap_total?b.ai_spent_total/b.ai_cap_total*100:0,od=b.odds_cap_month?b.odds_credits_month/b.odds_cap_month*100:0;
-  $("#budget").innerHTML=`<div class="row"><span>Витрати на ШІ (усього)</span><b class="n">${usd(b.ai_spent_total)} / $${num(b.ai_cap_total)}</b>${meter(ai)}</div>
+  const ai=b.ai_cap_month?b.ai_spent_month/b.ai_cap_month*100:0,od=b.odds_cap_month?b.odds_credits_month/b.odds_cap_month*100:0;
+  $("#budget").innerHTML=`<div class="row"><span>Витрати на ШІ цього місяця</span><b class="n">${usd(b.ai_spent_month)} / $${num(b.ai_cap_month)}</b>${meter(ai)}</div>
+    <div class="row"><span>Витрати на ШІ від старту</span><b class="n">${usd(b.ai_spent_total)}</b></div>
     <div class="row"><span>Запити коефіцієнтів цього місяця</span><b class="n">${b.odds_credits_month??"—"} / ${b.odds_cap_month??"—"}</b>${meter(od)}</div>
     <div class="note">4 стратегії використовують ту саму відповідь ШІ, тож додаткових витрат немає.</div>`;
 }
@@ -434,7 +436,7 @@ function filters(){
 function journal(){
   const R=rowsCat(),J=R.filter(pass).sort((a,b)=>(b.decision==="BET")-(a.decision==="BET")||b.start.localeCompare(a.start));
   $("#jhint").textContent=J.length?`${J.length} ${plural(J.length,"запис","записи","записів")}`:"";
-  if(!R.length){$("#journal").innerHTML=`<div class="empty">Матчів у ${cat==="core"?"Core":"Test"} ще не було. Бот перевіряє розклад щодня о 18:00.</div>`;return;}
+  if(!R.length){$("#journal").innerHTML=`<div class="empty">Матчів у ${{core:"Core",test:"Test",test2:"Test 2"}[cat]} ще не було. Бот перевіряє розклад щодня о 18:00.</div>`;return;}
   if(!J.length){$("#journal").innerHTML=`<div class="empty">За цим фільтром записів немає.</div>`;return;}
   $("#journal").innerHTML=J.slice(0,shown).map(card).join("")+(J.length>shown?`<button class="btn" id="morebtn">Показати ще ${Math.min(20,J.length-shown)}</button>`:"");
   const mb=$("#morebtn");if(mb)mb.onclick=()=>{shown+=20;journal();};

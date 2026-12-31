@@ -2,7 +2,7 @@
 
 python -m lab.collect [--hours 25] [--only nba,epl] [--no-odds]
 Результат: data/<дата>/packages.json (дані для моделі БЕЗ коефіцієнтів) і market.json (коефіцієнти — лише для коду).
-Кожен пакет має category: core | test.
+Кожен пакет має category: core | test | test2.
 """
 import argparse, datetime as dt, os, sys, traceback
 from .common import utcnow, parse_utc, name_sim, save_json, ROOT
@@ -52,7 +52,7 @@ class Budget:
             return False
         cost = len(lg["markets"].split(","))
         left = config.ODDS_MONTH_CAP - odds.credits_used_this_month()
-        need = cost + (config.TEST_RESERVE if lg["category"] == "test" else 0)
+        need = cost + (config.TEST_RESERVE if lg["category"] != "core" else 0)
         return left >= need
 
 
@@ -105,12 +105,13 @@ def run(hours, only, use_odds):
                 if not fxs:
                     continue  # немає матчів у вікні — кредити не витрачаємо
                 evs = get_odds(lg, lg["odds"])
-                inj = espn.nba_injuries() if sp == "Basketball" else espn.nhl_injuries() if sp == "Hockey" else None
+                nba = sp == "Basketball" and lg["espn"] == "basketball/nba"
+                inj = espn.nba_injuries() if nba else espn.nhl_injuries() if sp == "Hockey" else None
                 table = espn.soccer_standings(lg["espn"].split("/")[1]) if sp == "Football" else None
                 for fx in fxs:
                     ev = match_event(fx["home"], fx["away"], parse_utc(fx["start"]), evs)
                     if sp == "Basketball":
-                        data, gaps = espn.nba_package(fx, inj)
+                        data, gaps = espn.nba_package(fx, inj or {}, lg["espn"], lg.get("level", "nba"))
                     elif sp == "Hockey":
                         data, gaps = espn.nhl_package(fx, inj)
                     else:
