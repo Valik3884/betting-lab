@@ -14,7 +14,14 @@ on:
     - cron: "47 17 * * *"   # літо 19:47 · зима 18:47
     - cron: "17 18 * * *"   # зима 19:17 · літо 20:17
     - cron: "47 18 * * *"   # зима 19:47 · літо 20:47
-  workflow_dispatch:        # ручний запуск кнопкою Run workflow
+  # Зовнішні будильники (cron-job.org, Cloudflare) і кнопка Run workflow. Без force — та сама перевірка gate,
+  # що й для cron: повторний виклик того ж вечора завершиться за ~20 с, без дублів ставок і витрат.
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Запустити навіть якщо сьогодні вже був прогін або ще немає 18:00"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["web/**", "lab/site.py"]   # зміни сторінки — лише перебудувати її, без аналізу
@@ -50,7 +57,8 @@ jobs:
         id: gate
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then python -m lab.gate
-          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "run=true" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force }}" = "true" ]; then echo "run=true" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then python -m lab.gate
           else echo "run=false" >> "$GITHUB_OUTPUT"; fi
 
       - name: Закриття, збір, прогноз, журнал
@@ -82,10 +90,10 @@ jobs:
           git push
 
       - name: Зібрати сторінку
-        if: steps.gate.outputs.run == 'true' || github.event_name != 'schedule'
+        if: steps.gate.outputs.run == 'true' || github.event_name == 'push'
         run: python -m lab.site
       - uses: actions/upload-pages-artifact@v4
-        if: steps.gate.outputs.run == 'true' || github.event_name != 'schedule'
+        if: steps.gate.outputs.run == 'true' || github.event_name == 'push'
         with:
           path: site
 
@@ -101,7 +109,7 @@ jobs:
 
   deploy:
     needs: run
-    if: needs.run.outputs.analyze == 'true' || github.event_name != 'schedule'
+    if: needs.run.outputs.analyze == 'true' || github.event_name == 'push'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

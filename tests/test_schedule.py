@@ -52,6 +52,11 @@ def main():
             check(local.date() == day, f"cron {h}:{m} UTC переходить на інший день за Варшавою")
             check((local.hour >= 18) == (local.strftime("%H:%M") in notify.attempts(day)), "gate і attempts() розходяться")
     check(all(int(m) != 0 for m, h in crons), "cron рівно о :00 — GitHub їх часто пропускає")
+    # Зовнішні будильники: workflow_dispatch без force проходить ту саму перевірку gate (без дублів)
+    check("workflow_dispatch:" in yml and "force:" in yml, "немає workflow_dispatch з параметром force")
+    check('= "workflow_dispatch" ]; then python -m lab.gate' in yml, "виклик через API обходить gate → можливі дублі")
+    check("inputs.force" in yml, "force не перевіряється")
+
 
     # 3. Сторож — випадок 30.12: запустився о 02:23 замість 21:23, учорашній запуск був → мовчить
     check(watchdog_at(at(WINTER, "02:23"), "2026-12-29") is None, "хибна тривога вночі")

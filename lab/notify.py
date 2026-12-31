@@ -261,7 +261,7 @@ def watchdog():
         f"⚠️ <b>BETTING LAB · {day:%d.%m} запуску не було</b>",
         f"<i>{utcnow().astimezone(TZ):%d.%m.%Y, %H:%M}</i>",
         "",
-        f"GitHub не запустив бота за розкладом ({_attempts_text(day)}).",
+        f"Бот не запустився: ні будильники, ні розклад GitHub ({_attempts_text(day)}).",
         f"Останній запуск: {_when(last.get('at'))}.",
         "",
         f'▶️ <a href="{DAILY_URL}"><b>Натисни тут → Run workflow</b></a>',
