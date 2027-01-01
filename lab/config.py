@@ -1,5 +1,5 @@
 """Конфіг ліг. category: core — головний фокус; test і test2 — окремі рахунки й статистика, без змішування.
-test2 — нові види спорту (з 31.12.2026): NCAAB, далі кіберспорт і MLB.
+test2 — нові види спорту (з 31.12.2026): NCAAB, NCAAW, NBL; далі кіберспорт і MLB.
 
 enabled=False вимикає лігу повністю. Кредити The Odds API: ціна виклику = кількість маркетів (регіон один — eu).
 Порядок списку = пріоритет: при наближенні до ліміту кредитів першими відпадають test-ліги.
@@ -32,12 +32,17 @@ LEAGUES = [
     # ESPN без параметрів віддає лише матчі за участі топ-25 команд — природний ліміт кількості
     dict(key="ncaab", category="test2", sport="Basketball", competition="NCAAB", espn="basketball/mens-college-basketball",
          odds="basketball_ncaab", markets="h2h,totals", level="ncaa", enabled=True),
+    dict(key="wncaab", category="test2", sport="Basketball", competition="NCAAW (жінки)", espn="basketball/womens-college-basketball",
+         odds="basketball_wncaab", markets="h2h,totals", level="ncaaw", enabled=True),
+    # NBL: у ESPN лише результати (без статистики команд) — база з набраних/пропущених очок
+    dict(key="nbl", category="test2", sport="Basketball", competition="NBL (Австралія)", espn="basketball/nbl",
+         odds="basketball_nbl", markets="h2h,totals", level="nbl", enabled=True),
 ]
 
 # (ключ, назва, підпис) — порядок = пріоритет при нестачі бюджету/кредитів
 CATEGORIES = [("core", "Core", "NBA · топ-ліги · теніс"),
               ("test", "Test", "Бундесліга · NHL · UFC"),
-              ("test2", "Test 2", "NCAAB · кіберспорт (скоро)")]
+              ("test2", "Test 2", "NCAAB · NCAAW · NBL")]
 CAT_KEYS = [c[0] for c in CATEGORIES]
 
 ODDS_MONTH_CAP = 480        # з 500 безкоштовних; запас на ручні перевірки

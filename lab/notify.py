@@ -27,7 +27,7 @@ PAGE = "https://valik3884.github.io/betting-lab/"
 SNAP = os.path.join(ROOT, "data", "telegram.json")
 LAST = os.path.join(ROOT, "data", "last_run.json")
 CATS = {"core": ("⭐", "CORE", "NBA, топ-ліги, теніс"), "test": ("🔬", "TEST", "Бундесліга, NHL, UFC"),
-        "test2": ("🧪", "TEST 2", "NCAAB · кіберспорт (скоро)")}
+        "test2": ("🧪", "TEST 2", "NCAAB · NCAAW · NBL")}
 DOT = {"conservative": "🔵", "balanced": "🟢", "aggressive": "🟠", "extreme": "🔴"}  # як лінії на сайті
 SPORT = {"Basketball": "🏀", "Football": "⚽", "Tennis": "🎾", "Hockey": "🏒", "MMA": "🥊"}
 RES = {"W": "✅", "L": "❌", "P": "↩️", "V": "🚫"}
