@@ -1,0 +1,4269 @@
+{
+ "meta": {
+  "created_at": "2027-01-01T17:07:20+00:00",
+  "window": [
+   "2027-01-01T18:07:20+00:00",
+   "2027-01-02T18:07:20+00:00"
+  ],
+  "credits_this_run": [
+   [
+    "nba",
+    "basketball_nba",
+    2
+   ],
+   [
+    "epl",
+    "soccer_epl",
+    2
+   ],
+   [
+    "laliga",
+    "soccer_spain_la_liga",
+    2
+   ],
+   [
+    "seriea",
+    "soccer_italy_serie_a",
+    2
+   ],
+   [
+    "ligue1",
+    "soccer_france_ligue_one",
+    2
+   ],
+   [
+    "nhl",
+    "icehockey_nhl",
+    2
+   ],
+   [
+    "ncaab",
+    "basketball_ncaab",
+    2
+   ]
+  ],
+  "odds_credits_month": 14,
+  "errors": []
+ },
+ "packages": [
+  {
+   "id": "nba-401910235",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2027-01-01T22:00:00+00:00",
+   "match": "San Antonio Spurs @ Washington Wizards",
+   "data": {
+    "home": {
+     "team": "Washington Wizards",
+     "record": {
+      "overall": "12-22",
+      "Home": "7-9",
+      "Road": "5-13"
+     },
+     "games_played": 34,
+     "season": {
+      "ppg": 108.9,
+      "opp_ppg": 115.2,
+      "pace_est": 99.8,
+      "ortg_est": 109.1,
+      "drtg_est": 115.4
+     },
+     "last10": {
+      "n": 10,
+      "wins": 3,
+      "avg_margin": -7.0,
+      "avg_total": 220.0,
+      "games": [
+       "2026-12-13 vs Charlotte Hornets 90-96",
+       "2026-12-15 @ Boston Celtics 103-134",
+       "2026-12-17 @ Boston Celtics 114-119",
+       "2026-12-19 vs New York Knicks 108-105",
+       "2026-12-20 @ Brooklyn Nets 102-105",
+       "2026-12-23 vs Toronto Raptors 109-102",
+       "2026-12-24 vs Cleveland Cavaliers 112-125",
+       "2026-12-26 vs Portland Trail Blazers 123-113",
+       "2026-12-27 @ Cleveland Cavaliers 104-123",
+       "2026-12-31 @ Toronto Raptors 100-113"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Draymond Green",
+       "status": "Out",
+       "detail": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports."
+      },
+      {
+       "player": "Tristan Vukcevic",
+       "status": "Out",
+       "detail": "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic."
+      },
+      {
+       "player": "Kristaps Porzingis",
+       "status": "Out",
+       "detail": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN."
+      },
+      {
+       "player": "Will Riley",
+       "status": "Day-To-Day",
+       "detail": "Riley (head) is listed as questionable for Friday's game against the Spurs."
+      },
+      {
+       "player": "Alex Sarr",
+       "status": "Day-To-Day",
+       "detail": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs."
+      },
+      {
+       "player": "Kyshawn George",
+       "status": "Out",
+       "detail": "George (right groin strain) is out for Friday's game against the Spurs."
+      },
+      {
+       "player": "Moses Moody",
+       "status": "Out",
+       "detail": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com."
+      },
+      {
+       "player": "Justin Champagnie",
+       "status": "Out",
+       "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
+      },
+      {
+       "player": "Jamir Watkins",
+       "status": "Out",
+       "detail": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+      }
+     ]
+    },
+    "away": {
+     "team": "San Antonio Spurs",
+     "record": {
+      "overall": "30-6",
+      "Home": "13-4",
+      "Road": "17-2"
+     },
+     "games_played": 37,
+     "season": {
+      "ppg": 114.7,
+      "opp_ppg": 104.3,
+      "pace_est": 100.2,
+      "ortg_est": 114.5,
+      "drtg_est": 104.1
+     },
+     "last10": {
+      "n": 10,
+      "wins": 9,
+      "avg_margin": 12.4,
+      "avg_total": 210.4,
+      "games": [
+       "2026-12-16 @ Cleveland Cavaliers 117-113",
+       "2026-12-17 @ Toronto Raptors 106-93",
+       "2026-12-19 vs Chicago Bulls 107-111",
+       "2026-12-21 @ New Orleans Pelicans 109-96",
+       "2026-12-22 vs Milwaukee Bucks 118-103",
+       "2026-12-24 @ Brooklyn Nets 94-90",
+       "2026-12-25 @ New York Knicks 93-91",
+       "2026-12-28 vs Atlanta Hawks 132-96",
+       "2026-12-30 @ Memphis Grizzlies 123-104",
+       "2026-12-31 @ Charlotte Hornets 115-93"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Jayden Quaintance",
+       "status": "Out",
+       "detail": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets."
+      },
+      {
+       "player": "Keldon Johnson",
+       "status": "Out",
+       "detail": "Johnson (hamstring) won't play Thursday against the Hornets."
+      },
+      {
+       "player": "Maliq Brown",
+       "status": "Day-To-Day",
+       "detail": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss t"
+      },
+      {
+       "player": "De'Aaron Fox",
+       "status": "Out",
+       "detail": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+      }
+     ]
+    },
+    "level": "nba",
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": -7.3,
+      "total": 221.6
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 27.9,
+       "away": 72.1
+      },
+      "totals": {
+       "over": 58.9,
+       "under": 41.1
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 217.5
+   }
+  },
+  {
+   "id": "nba-401910236",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2027-01-02T00:30:00+00:00",
+   "match": "Orlando Magic @ Detroit Pistons",
+   "data": {
+    "home": {
+     "team": "Detroit Pistons",
+     "record": {
+      "overall": "20-13",
+      "Home": "9-7",
+      "Road": "11-6"
+     },
+     "games_played": 33,
+     "season": {
+      "ppg": 111.3,
+      "opp_ppg": 107.6,
+      "pace_est": 98.5,
+      "ortg_est": 112.9,
+      "drtg_est": 109.2
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "avg_margin": -0.5,
+      "avg_total": 224.1,
+      "games": [
+       "2026-12-13 @ Indiana Pacers 108-122",
+       "2026-12-15 vs Brooklyn Nets 106-108",
+       "2026-12-17 vs Phoenix Suns 108-120",
+       "2026-12-19 vs Cleveland Cavaliers 118-109",
+       "2026-12-21 @ Boston Celtics 115-118",
+       "2026-12-23 @ Oklahoma City Thunder 127-117",
+       "2026-12-24 @ Atlanta Hawks 102-129",
+       "2026-12-27 @ Chicago Bulls 115-106",
+       "2026-12-28 vs Portland Trail Blazers 104-97",
+       "2026-12-31 vs New Orleans Pelicans 115-97"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Ugonna Onyenso",
+       "status": "Day-To-Day",
+       "detail": "Onyenso agreed to a two-way contract with the Pistons on Thursday."
+      },
+      {
+       "player": "John Collins",
+       "status": "Out",
+       "detail": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Ath"
+      },
+      {
+       "player": "Taurean Prince",
+       "status": "Out",
+       "detail": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
+      },
+      {
+       "player": "Cade Cunningham",
+       "status": "Out",
+       "detail": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
+      }
+     ]
+    },
+    "away": {
+     "team": "Orlando Magic",
+     "record": {
+      "overall": "18-15",
+      "Home": "5-9",
+      "Road": "13-6"
+     },
+     "games_played": 33,
+     "season": {
+      "ppg": 109.1,
+      "opp_ppg": 107.8,
+      "pace_est": 97.6,
+      "ortg_est": 111.7,
+      "drtg_est": 110.4
+     },
+     "last10": {
+      "n": 10,
+      "wins": 6,
+      "avg_margin": 6.1,
+      "avg_total": 215.5,
+      "games": [
+       "2026-12-15 vs Philadelphia 76ers 133-101",
+       "2026-12-17 vs Cleveland Cavaliers 112-130",
+       "2026-12-19 @ Brooklyn Nets 101-97",
+       "2026-12-20 @ Atlanta Hawks 91-99",
+       "2026-12-22 vs Sacramento Kings 136-103",
+       "2026-12-24 vs Charlotte Hornets 114-129",
+       "2026-12-27 vs Toronto Raptors 94-84",
+       "2026-12-27 vs Milwaukee Bucks 113-92",
+       "2026-12-30 @ Charlotte Hornets 79-102",
+       "2026-12-31 @ Indiana Pacers 135-110"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Franz Wagner",
+       "status": "Out",
+       "detail": "Wagner (ankle) is out for Thursday's game against the Pacers."
+      },
+      {
+       "player": "Noah Penda",
+       "status": "Out",
+       "detail": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday."
+      },
+      {
+       "player": "Jonathan Isaac",
+       "status": "Out",
+       "detail": "Isaac (knee) is out for Tuesday's game against Charlotte."
+      },
+      {
+       "player": "Paolo Banchero",
+       "status": "Out",
+       "detail": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte."
+      },
+      {
+       "player": "Goga Bitadze",
+       "status": "Out",
+       "detail": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando S"
+      },
+      {
+       "player": "Izaiyah Nelson",
+       "status": "Out",
+       "detail": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel re"
+      }
+     ]
+    },
+    "level": "nba",
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": 1.6,
+      "total": 217.8
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 55.0,
+       "away": 45.0
+      },
+      "totals": {
+       "over": 65.7,
+       "under": 34.3
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 210.5
+   }
+  },
+  {
+   "id": "nba-401910238",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2027-01-02T01:00:00+00:00",
+   "match": "Philadelphia 76ers @ Milwaukee Bucks",
+   "data": {
+    "home": {
+     "team": "Milwaukee Bucks",
+     "record": {
+      "overall": "5-30",
+      "Home": "4-13",
+      "Road": "1-17"
+     },
+     "games_played": 35,
+     "season": {
+      "ppg": 108.6,
+      "opp_ppg": 119.8,
+      "pace_est": 100.4,
+      "ortg_est": 108.2,
+      "drtg_est": 119.4
+     },
+     "last10": {
+      "n": 10,
+      "wins": 0,
+      "avg_margin": -15.3,
+      "avg_total": 222.9,
+      "games": [
+       "2026-12-12 @ Memphis Grizzlies 103-136",
+       "2026-12-15 @ Dallas Mavericks 104-119",
+       "2026-12-17 @ Houston Rockets 111-122",
+       "2026-12-19 vs Phoenix Suns 113-119",
+       "2026-12-21 vs Golden State Warriors 101-116",
+       "2026-12-22 @ San Antonio Spurs 103-118",
+       "2026-12-24 vs Minnesota Timberwolves 96-104",
+       "2026-12-27 @ Orlando Magic 92-113",
+       "2026-12-30 @ Oklahoma City Thunder 104-116",
+       "2026-12-31 @ Atlanta Hawks 111-128"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Ryan Rollins",
+       "status": "Day-To-Day",
+       "detail": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+      },
+      {
+       "player": "Kyle Kuzma",
+       "status": "Out",
+       "detail": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks."
+      },
+      {
+       "player": "Jaime Jaquez Jr.",
+       "status": "Out",
+       "detail": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder."
+      },
+      {
+       "player": "Myles Turner",
+       "status": "Out",
+       "detail": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-1"
+      }
+     ]
+    },
+    "away": {
+     "team": "Philadelphia 76ers",
+     "record": {
+      "overall": "22-12",
+      "Home": "11-6",
+      "Road": "11-6"
+     },
+     "games_played": 34,
+     "season": {
+      "ppg": 111.7,
+      "opp_ppg": 111.8,
+      "pace_est": 99.2,
+      "ortg_est": 112.6,
+      "drtg_est": 112.7
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "avg_margin": -4.1,
+      "avg_total": 221.7,
+      "games": [
+       "2026-12-11 vs Detroit Pistons 93-110",
+       "2026-12-13 vs Orlando Magic 100-118",
+       "2026-12-15 @ Orlando Magic 101-133",
+       "2026-12-18 vs Dallas Mavericks 111-108",
+       "2026-12-22 @ Charlotte Hornets 96-107",
+       "2026-12-24 vs Houston Rockets 97-124",
+       "2026-12-25 @ Los Angeles Lakers 126-104",
+       "2026-12-28 @ LA Clippers 119-117",
+       "2026-12-30 @ Sacramento Kings 128-85",
+       "2026-12-31 @ Phoenix Suns 117-123"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Kentavious Caldwell-Pope",
+       "status": "Day-To-Day",
+       "detail": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks."
+      },
+      {
+       "player": "VJ Edgecombe",
+       "status": "Day-To-Day",
+       "detail": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports."
+      },
+      {
+       "player": "Ariel Hukporti",
+       "status": "Out",
+       "detail": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+      }
+     ]
+    },
+    "level": "nba",
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": -4.3,
+      "total": 226.0
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 36.6,
+       "away": 63.4
+      },
+      "totals": {
+       "over": 42.3,
+       "under": 57.7
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 229.5
+   }
+  },
+  {
+   "id": "nba-401910239",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Dallas Mavericks @ Houston Rockets",
+   "data": {
+    "home": {
+     "team": "Houston Rockets",
+     "record": {
+      "overall": "22-11",
+      "Home": "14-3",
+      "Road": "8-8"
+     },
+     "games_played": 33,
+     "season": {
+      "ppg": 117.2,
+      "opp_ppg": 109.9,
+      "pace_est": 98.8,
+      "ortg_est": 118.7,
+      "drtg_est": 111.3
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "avg_margin": 2.7,
+      "avg_total": 226.1,
+      "games": [
+       "2026-12-11 @ LA Clippers 127-113",
+       "2026-12-13 @ Chicago Bulls 107-115",
+       "2026-12-15 vs New York Knicks 107-113",
+       "2026-12-17 vs Milwaukee Bucks 122-111",
+       "2026-12-19 @ Memphis Grizzlies 131-104",
+       "2026-12-20 @ Toronto Raptors 106-108",
+       "2026-12-24 @ Philadelphia 76ers 124-97",
+       "2026-12-27 vs Oklahoma City Thunder 102-119",
+       "2026-12-30 @ Los Angeles Lakers 113-131",
+       "2026-12-31 @ Golden State Warriors 105-106"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Tari Eason",
+       "status": "Day-To-Day",
+       "detail": "Eason (thigh) is listed as questionable for Friday's game against the Rockets."
+      },
+      {
+       "player": "Julian Phillips",
+       "status": "Day-To-Day",
+       "detail": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports."
+      }
+     ]
+    },
+    "away": {
+     "team": "Dallas Mavericks",
+     "record": {
+      "overall": "20-11",
+      "Home": "12-5",
+      "Road": "8-6"
+     },
+     "games_played": 31,
+     "season": {
+      "ppg": 114.5,
+      "opp_ppg": 111.4,
+      "pace_est": 99.5,
+      "ortg_est": 115.1,
+      "drtg_est": 111.9
+     },
+     "last10": {
+      "n": 10,
+      "wins": 8,
+      "avg_margin": 10.6,
+      "avg_total": 230.8,
+      "games": [
+       "2026-12-05 vs San Antonio Spurs 122-129",
+       "2026-12-11 vs Portland Trail Blazers 129-95",
+       "2026-12-15 vs Milwaukee Bucks 119-104",
+       "2026-12-17 @ Brooklyn Nets 124-118",
+       "2026-12-18 @ Philadelphia 76ers 108-111",
+       "2026-12-20 vs Chicago Bulls 128-107",
+       "2026-12-23 @ Golden State Warriors 128-118",
+       "2026-12-24 @ Sacramento Kings 117-111",
+       "2026-12-27 vs Phoenix Suns 117-109",
+       "2026-12-30 vs Miami Heat 115-99"
+      ]
+     },
+     "rest_days": 3,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Tobi Lawal",
+       "status": "Out",
+       "detail": "Lawal (ankle) has been ruled out for Friday's game against the Rockets."
+      },
+      {
+       "player": "Cooper Flagg",
+       "status": "Day-To-Day",
+       "detail": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets."
+      },
+      {
+       "player": "Caleb Martin",
+       "status": "Day-To-Day",
+       "detail": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets."
+      },
+      {
+       "player": "Daniel Gafford",
+       "status": "Day-To-Day",
+       "detail": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets."
+      },
+      {
+       "player": "Kyrie Irving",
+       "status": "Out",
+       "detail": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports."
+      },
+      {
+       "player": "Dereck Lively II",
+       "status": "Out",
+       "detail": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday."
+      },
+      {
+       "player": "P.J. Washington",
+       "status": "Out",
+       "detail": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat."
+      },
+      {
+       "player": "Jett Howard",
+       "status": "Out",
+       "detail": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
+      }
+     ]
+    },
+    "level": "nba",
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": 2.2,
+      "total": 226.6
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 56.8,
+       "away": 43.2
+      },
+      "totals": {
+       "over": 65.3,
+       "under": 34.7
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 219.5
+   }
+  },
+  {
+   "id": "nba-401910240",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2027-01-02T02:30:00+00:00",
+   "match": "Boston Celtics @ Utah Jazz",
+   "data": {
+    "home": {
+     "team": "Utah Jazz",
+     "record": {
+      "overall": "9-25",
+      "Home": "3-14",
+      "Road": "6-11"
+     },
+     "games_played": 34,
+     "season": {
+      "ppg": 111.7,
+      "opp_ppg": 117.3,
+      "pace_est": 102.2,
+      "ortg_est": 109.4,
+      "drtg_est": 114.8
+     },
+     "last10": {
+      "n": 10,
+      "wins": 3,
+      "avg_margin": -6.1,
+      "avg_total": 240.5,
+      "games": [
+       "2026-12-11 @ Los Angeles Lakers 120-119",
+       "2026-12-13 vs Denver Nuggets 123-137",
+       "2026-12-15 vs Minnesota Timberwolves 115-119",
+       "2026-12-17 @ Chicago Bulls 96-131",
+       "2026-12-19 @ Boston Celtics 129-144",
+       "2026-12-20 @ Cleveland Cavaliers 115-119",
+       "2026-12-24 @ New York Knicks 127-114",
+       "2026-12-26 vs Indiana Pacers 114-118",
+       "2026-12-27 @ Sacramento Kings 122-117",
+       "2026-12-31 vs New York Knicks 111-115"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Josh Green",
+       "status": "Out",
+       "detail": "Green (ankle) has been ruled out for Friday's game against the Celtics."
+      },
+      {
+       "player": "Ace Bailey",
+       "status": "Out",
+       "detail": "Bailey (hip) won't play in Friday's game against the Celtics."
+      },
+      {
+       "player": "Jaxson Hayes",
+       "status": "Out",
+       "detail": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
+      },
+      {
+       "player": "Jusuf Nurkic",
+       "status": "Out",
+       "detail": "Nurkic (foot) has been ruled out for Friday's game against the Celtics."
+      },
+      {
+       "player": "Chucky Hepburn",
+       "status": "Day-To-Day",
+       "detail": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun."
+      },
+      {
+       "player": "Harrison Ingram",
+       "status": "Day-To-Day",
+       "detail": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports."
+      },
+      {
+       "player": "Darryn Peterson",
+       "status": "Out",
+       "detail": "Peterson (adductor) will be re-evaluated in one week."
+      }
+     ]
+    },
+    "away": {
+     "team": "Boston Celtics",
+     "record": {
+      "overall": "25-8",
+      "Home": "14-2",
+      "Road": "11-6"
+     },
+     "games_played": 34,
+     "season": {
+      "ppg": 114.2,
+      "opp_ppg": 103.6,
+      "pace_est": 99.5,
+      "ortg_est": 114.8,
+      "drtg_est": 104.2
+     },
+     "last10": {
+      "n": 10,
+      "wins": 10,
+      "avg_margin": 15.2,
+      "avg_total": 227.0,
+      "games": [
+       "2026-12-12 vs San Antonio Spurs 94-84",
+       "2026-12-13 @ Brooklyn Nets 115-105",
+       "2026-12-15 vs Washington Wizards 134-103",
+       "2026-12-17 vs Washington Wizards 119-114",
+       "2026-12-19 vs Utah Jazz 144-129",
+       "2026-12-21 vs Detroit Pistons 118-115",
+       "2026-12-24 vs Portland Trail Blazers 107-104",
+       "2026-12-25 vs Miami Heat 131-85",
+       "2026-12-29 vs Cleveland Cavaliers 134-120",
+       "2026-12-31 @ Chicago Bulls 115-100"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Mitchell Robinson",
+       "status": "Day-To-Day",
+       "detail": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+      },
+      {
+       "player": "Devin Carter",
+       "status": "Day-To-Day",
+       "detail": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+      },
+      {
+       "player": "Jayson Tatum",
+       "status": "Day-To-Day",
+       "detail": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports."
+      }
+     ]
+    },
+    "level": "nba",
+    "baseline_model": {
+     "method": "Нормальна модель: очки з рейтингів атаки/захисту і темпу, +1.6 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": -7.3,
+      "total": 223.5
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 27.9,
+       "away": 72.1
+      },
+      "totals": {
+       "over": 45.5,
+       "under": 54.5
+      }
+     }
+    }
+   },
+   "data_gaps": [],
+   "market_lines": {
+    "totals_line": 225.5
+   }
+  },
+  {
+   "id": "epl-401879182",
+   "category": "core",
+   "league": "epl",
+   "sport": "Football",
+   "competition": "АПЛ",
+   "start": "2027-01-01T20:00:00+00:00",
+   "match": "Leeds United vs Everton",
+   "data": {
+    "home": {
+     "team": "Leeds United",
+     "table": {
+      "rank": 5.0,
+      "points": 30.0,
+      "played": 18.0,
+      "gd": 13.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 3,
+      "d": 1,
+      "l": 2,
+      "goals_for": 1.7,
+      "goals_against": 0.8,
+      "shots_on_target_for": 3.7,
+      "shots_on_target_against": 3.5,
+      "shots_for": 11.7,
+      "shots_against": 10.2,
+      "matches": [
+       "2026-12-02 @ Manchester City 0-2 | удари 9-11, у площину 1-3, володіння 48.7%",
+       "2026-12-05 vs Ipswich Town 2-1 | удари 10-6, у площину 3-1, володіння 57.8%",
+       "2026-12-12 @ Liverpool 0-0 | удари 12-18, у площину 1-7, володіння 48.6%",
+       "2026-12-19 vs Fulham 3-0 | удари 15-5, у площину 7-2, володіння 54.2%",
+       "2026-12-26 @ Aston Villa 0-2 | удари 9-19, у площину 4-6, володіння 41.1%",
+       "2026-12-29 @ Hull City 5-0 | удари 15-2, у площину 6-2, володіння 71.1%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "away": {
+     "team": "Everton",
+     "table": {
+      "rank": 14.0,
+      "points": 19.0,
+      "played": 18.0,
+      "gd": -7.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 0,
+      "d": 2,
+      "l": 4,
+      "goals_for": 0.8,
+      "goals_against": 1.7,
+      "shots_on_target_for": 3.3,
+      "shots_on_target_against": 4.5,
+      "shots_for": 14.0,
+      "shots_against": 14.2,
+      "matches": [
+       "2026-12-02 @ Aston Villa 1-2 | удари 14-14, у площину 3-4, володіння 43.6%",
+       "2026-12-06 vs Fulham 2-2 | удари 20-15, у площину 6-6, володіння 48.8%",
+       "2026-12-13 @ Brighton & Hove Albion 1-2 | удари 13-18, у площину 3-6, володіння 54.3%",
+       "2026-12-20 @ Nottingham Forest 1-2 | удари 8-18, у площину 3-5, володіння 53%",
+       "2026-12-26 vs Sunderland 0-2 | удари 18-11, у площину 2-5, володіння 62.7%",
+       "2026-12-29 vs Manchester City 0-0 | удари 11-9, у площину 3-1, володіння 42.3%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.67,
+      "away": 0.78
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 57.8,
+       "draw": 25.9,
+       "away": 16.3
+      },
+      "totals": {
+       "over": 44.3,
+       "under": 55.7
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "epl-401878728",
+   "category": "core",
+   "league": "epl",
+   "sport": "Football",
+   "competition": "АПЛ",
+   "start": "2027-01-02T12:30:00+00:00",
+   "match": "Brighton & Hove Albion vs Manchester United",
+   "data": {
+    "home": {
+     "team": "Brighton & Hove Albion",
+     "table": {
+      "rank": 3.0,
+      "points": 34.0,
+      "played": 18.0,
+      "gd": 25.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 3,
+      "d": 3,
+      "l": 0,
+      "goals_for": 1.8,
+      "goals_against": 0.3,
+      "shots_on_target_for": 5.3,
+      "shots_on_target_against": 3.2,
+      "shots_for": 18.5,
+      "shots_against": 10.2,
+      "matches": [
+       "2026-12-02 @ AFC Bournemouth 0-0 | удари 15-13, у площину 3-4, володіння 53.9%",
+       "2026-12-05 @ Nottingham Forest 0-0 | удари 16-14, у площину 1-2, володіння 63.7%",
+       "2026-12-13 vs Everton 2-1 | удари 18-13, у площину 6-3, володіння 45.7%",
+       "2026-12-20 vs Ipswich Town 4-0 | удари 26-6, у площину 9-4, володіння 66.2%",
+       "2026-12-26 @ Fulham 4-0 | удари 21-4, у площину 8-3, володіння 50.1%",
+       "2026-12-29 @ Tottenham Hotspur 1-1 | удари 15-11, у площину 5-3, володіння 46.5%"
+      ]
+     },
+     "rest_days": 4
+    },
+    "away": {
+     "team": "Manchester United",
+     "table": {
+      "rank": 15.0,
+      "points": 17.0,
+      "played": 18.0,
+      "gd": -10.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 3,
+      "d": 0,
+      "l": 3,
+      "goals_for": 1.8,
+      "goals_against": 1.3,
+      "shots_on_target_for": 5.7,
+      "shots_on_target_against": 4.2,
+      "shots_for": 17.2,
+      "shots_against": 10.2,
+      "matches": [
+       "2026-12-02 @ Newcastle United 1-2 | удари 13-12, у площину 3-5, володіння 59.9%",
+       "2026-12-05 vs Coventry City 3-1 | удари 24-10, у площину 10-6, володіння 56.5%",
+       "2026-12-13 @ Crystal Palace 1-2 | удари 25-9, у площину 8-4, володіння 64%",
+       "2026-12-20 @ Arsenal 2-3 | удари 16-11, у площину 6-6, володіння 50.9%",
+       "2026-12-27 vs Nottingham Forest 2-0 | удари 16-13, у площину 3-4, володіння 55.1%",
+       "2026-12-30 vs Sunderland 2-0 | удари 9-6, у площину 4-0, володіння 58.9%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.7,
+      "away": 0.98
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 53.3,
+       "draw": 25.9,
+       "away": 20.8
+      },
+      "totals": {
+       "over": 28.0,
+       "under": 72.0
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 3.5
+   }
+  },
+  {
+   "id": "epl-401879185",
+   "category": "core",
+   "league": "epl",
+   "sport": "Football",
+   "competition": "АПЛ",
+   "start": "2027-01-02T15:00:00+00:00",
+   "match": "Arsenal vs Ipswich Town",
+   "data": {
+    "home": {
+     "team": "Arsenal",
+     "table": {
+      "rank": 1.0,
+      "points": 41.0,
+      "played": 18.0,
+      "gd": 15.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 3,
+      "d": 3,
+      "l": 0,
+      "goals_for": 2.0,
+      "goals_against": 1.2,
+      "shots_on_target_for": 6.5,
+      "shots_on_target_against": 3.2,
+      "shots_for": 12.5,
+      "shots_against": 12.3,
+      "matches": [
+       "2026-12-02 @ Brentford 1-1 | удари 17-13, у площину 6-4, володіння 50%",
+       "2026-12-06 @ Tottenham Hotspur 1-1 | удари 10-13, у площину 4-4, володіння 61.1%",
+       "2026-12-13 vs AFC Bournemouth 4-1 | удари 13-18, у площину 8-3, володіння 53.9%",
+       "2026-12-20 vs Manchester United 3-2 | удари 11-16, у площину 6-6, володіння 49.1%",
+       "2026-12-27 @ Crystal Palace 1-1 | удари 9-6, у площину 7-1, володіння 66.5%",
+       "2026-12-30 @ Fulham 2-1 | удари 15-8, у площину 8-1, володіння 55.3%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "away": {
+     "team": "Ipswich Town",
+     "table": {
+      "rank": 20.0,
+      "points": 13.0,
+      "played": 18.0,
+      "gd": -21.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 0,
+      "d": 1,
+      "l": 5,
+      "goals_for": 0.2,
+      "goals_against": 2.5,
+      "shots_on_target_for": 1.8,
+      "shots_on_target_against": 6.2,
+      "shots_for": 8.8,
+      "shots_against": 17.3,
+      "matches": [
+       "2026-12-01 @ Coventry City 0-2 | удари 13-21, у площину 2-8, володіння 53.8%",
+       "2026-12-05 @ Leeds United 1-2 | удари 6-10, у площину 1-3, володіння 42.2%",
+       "2026-12-12 vs Newcastle United 0-3 | удари 13-12, у площину 2-3, володіння 49%",
+       "2026-12-20 @ Brighton & Hove Albion 0-4 | удари 6-26, у площину 4-9, володіння 33.8%",
+       "2026-12-26 vs Brentford 0-0 | удари 11-13, у площину 1-1, володіння 40.9%",
+       "2026-12-30 vs Chelsea 0-4 | удари 4-22, у площину 1-13, володіння 34.3%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 2.74,
+      "away": 0.57
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 82.0,
+       "draw": 13.0,
+       "away": 5.0
+      },
+      "totals": {
+       "over": 42.2,
+       "under": 57.8
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 3.5
+   }
+  },
+  {
+   "id": "epl-401879184",
+   "category": "core",
+   "league": "epl",
+   "sport": "Football",
+   "competition": "АПЛ",
+   "start": "2027-01-02T15:00:00+00:00",
+   "match": "Brentford vs Crystal Palace",
+   "data": {
+    "home": {
+     "team": "Brentford",
+     "table": {
+      "rank": 6.0,
+      "points": 29.0,
+      "played": 18.0,
+      "gd": 14.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 2,
+      "d": 3,
+      "l": 1,
+      "goals_for": 1.3,
+      "goals_against": 1.2,
+      "shots_on_target_for": 4.0,
+      "shots_on_target_against": 6.0,
+      "shots_for": 14.3,
+      "shots_against": 16.8,
+      "matches": [
+       "2026-12-02 vs Arsenal 1-1 | удари 13-17, у площину 4-6, володіння 50%",
+       "2026-12-05 vs Manchester City 1-1 | удари 14-17, у площину 4-7, володіння 54.1%",
+       "2026-12-12 @ Fulham 2-0 | удари 13-23, у площину 4-7, володіння 47.5%",
+       "2026-12-19 vs Newcastle United 1-4 | удари 16-19, у площину 3-10, володіння 42.9%",
+       "2026-12-26 @ Ipswich Town 0-0 | удари 13-11, у площину 1-1, володіння 59.1%",
+       "2026-12-30 @ Coventry City 3-1 | удари 17-14, у площину 8-5, володіння 70.8%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "away": {
+     "team": "Crystal Palace",
+     "table": {
+      "rank": 19.0,
+      "points": 13.0,
+      "played": 18.0,
+      "gd": -18.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 1,
+      "d": 3,
+      "l": 2,
+      "goals_for": 1.5,
+      "goals_against": 1.8,
+      "shots_on_target_for": 2.7,
+      "shots_on_target_against": 7.2,
+      "shots_for": 7.3,
+      "shots_against": 19.3,
+      "matches": [
+       "2026-12-02 @ Chelsea 1-2 | удари 9-24, у площину 2-10, володіння 26.8%",
+       "2026-12-05 @ Aston Villa 3-3 | удари 5-22, у площину 4-7, володіння 32.3%",
+       "2026-12-13 vs Manchester United 2-1 | удари 9-25, у площину 4-8, володіння 36%",
+       "2026-12-20 @ Sunderland 2-2 | удари 7-16, у площину 4-5, володіння 47.1%",
+       "2026-12-27 vs Arsenal 1-1 | удари 6-9, у площину 1-7, володіння 33.5%",
+       "2026-12-30 vs AFC Bournemouth 0-2 | удари 8-20, у площину 1-6, володіння 43.7%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.87,
+      "away": 1.21
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 52.0,
+       "draw": 24.2,
+       "away": 23.8
+      },
+      "totals": {
+       "over": 59.5,
+       "under": 40.5
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "epl-401879181",
+   "category": "core",
+   "league": "epl",
+   "sport": "Football",
+   "competition": "АПЛ",
+   "start": "2027-01-02T15:00:00+00:00",
+   "match": "Liverpool vs Coventry City",
+   "data": {
+    "home": {
+     "team": "Liverpool",
+     "table": {
+      "rank": 4.0,
+      "points": 33.0,
+      "played": 18.0,
+      "gd": 10.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 3,
+      "d": 2,
+      "l": 1,
+      "goals_for": 1.7,
+      "goals_against": 1.3,
+      "shots_on_target_for": 6.7,
+      "shots_on_target_against": 5.0,
+      "shots_for": 19.7,
+      "shots_against": 15.3,
+      "matches": [
+       "2026-12-02 vs Sunderland 2-1 | удари 27-10, у площину 7-2, володіння 69.3%",
+       "2026-12-05 @ Chelsea 0-3 | удари 9-23, у площину 2-10, володіння 46.1%",
+       "2026-12-12 vs Leeds United 0-0 | удари 18-12, у площину 7-1, володіння 51.4%",
+       "2026-12-19 vs Tottenham Hotspur 2-1 | удари 21-18, у площину 7-7, володіння 47%",
+       "2026-12-26 @ Hull City 1-1 | удари 21-11, у площину 7-3, володіння 68.5%",
+       "2026-12-30 @ Aston Villa 5-2 | удари 22-18, у площину 10-7, володіння 60.3%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "away": {
+     "team": "Coventry City",
+     "table": {
+      "rank": 17.0,
+      "points": 16.0,
+      "played": 18.0,
+      "gd": -21.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 1,
+      "d": 1,
+      "l": 4,
+      "goals_for": 1.0,
+      "goals_against": 2.7,
+      "shots_on_target_for": 4.3,
+      "shots_on_target_against": 6.7,
+      "shots_for": 12.8,
+      "shots_against": 17.7,
+      "matches": [
+       "2026-12-01 vs Ipswich Town 2-0 | удари 21-13, у площину 8-2, володіння 46.2%",
+       "2026-12-05 @ Manchester United 1-3 | удари 10-24, у площину 6-10, володіння 43.5%",
+       "2026-12-13 vs Aston Villa 0-6 | удари 14-17, у площину 0-8, володіння 53.8%",
+       "2026-12-19 @ AFC Bournemouth 1-1 | удари 7-22, у площину 3-8, володіння 28.8%",
+       "2026-12-27 vs Chelsea 1-3 | удари 11-13, у площину 4-4, володіння 28.1%",
+       "2026-12-30 vs Brentford 1-3 | удари 14-17, у площину 5-8, володіння 29.2%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 2.78,
+      "away": 1.15
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 70.7,
+       "draw": 16.5,
+       "away": 12.7
+      },
+      "totals": {
+       "over": 55.2,
+       "under": 44.8
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 3.5
+   }
+  },
+  {
+   "id": "epl-401879179",
+   "category": "core",
+   "league": "epl",
+   "sport": "Football",
+   "competition": "АПЛ",
+   "start": "2027-01-02T15:00:00+00:00",
+   "match": "Nottingham Forest vs Fulham",
+   "data": {
+    "home": {
+     "team": "Nottingham Forest",
+     "table": {
+      "rank": 13.0,
+      "points": 19.0,
+      "played": 18.0,
+      "gd": -6.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 1,
+      "d": 4,
+      "l": 1,
+      "goals_for": 1.2,
+      "goals_against": 1.3,
+      "shots_on_target_for": 5.0,
+      "shots_on_target_against": 3.8,
+      "shots_for": 15.3,
+      "shots_against": 13.7,
+      "matches": [
+       "2026-12-02 @ Hull City 1-1 | удари 12-17, у площину 4-6, володіння 62.8%",
+       "2026-12-05 vs Brighton & Hove Albion 0-0 | удари 14-16, у площину 2-1, володіння 36.3%",
+       "2026-12-13 @ Sunderland 2-2 | удари 13-13, у площину 5-3, володіння 56.7%",
+       "2026-12-20 vs Everton 2-1 | удари 18-8, у площину 5-3, володіння 47%",
+       "2026-12-27 @ Manchester United 0-2 | удари 13-16, у площину 4-3, володіння 44.9%",
+       "2026-12-30 @ Newcastle United 2-2 | удари 22-12, у площину 10-7, володіння 49.7%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "away": {
+     "team": "Fulham",
+     "table": {
+      "rank": 18.0,
+      "points": 13.0,
+      "played": 18.0,
+      "gd": -13.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 0,
+      "d": 2,
+      "l": 4,
+      "goals_for": 0.7,
+      "goals_against": 2.3,
+      "shots_on_target_for": 3.8,
+      "shots_on_target_against": 5.7,
+      "shots_for": 10.7,
+      "shots_against": 16.0,
+      "matches": [
+       "2026-12-03 @ Tottenham Hotspur 1-1 | удари 9-12, у площину 4-1, володіння 43.4%",
+       "2026-12-06 @ Everton 2-2 | удари 15-20, у площину 6-6, володіння 51.2%",
+       "2026-12-12 vs Brentford 0-2 | удари 23-13, у площину 7-4, володіння 52.5%",
+       "2026-12-19 @ Leeds United 0-3 | удари 5-15, у площину 2-7, володіння 45.8%",
+       "2026-12-26 vs Brighton & Hove Albion 0-4 | удари 4-21, у площину 3-8, володіння 49.9%",
+       "2026-12-30 vs Arsenal 1-2 | удари 8-15, у площину 1-8, володіння 44.7%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.98,
+      "away": 0.93
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 61.1,
+       "draw": 22.8,
+       "away": 16.2
+      },
+      "totals": {
+       "over": 55.6,
+       "under": 44.4
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "epl-401879178",
+   "category": "core",
+   "league": "epl",
+   "sport": "Football",
+   "competition": "АПЛ",
+   "start": "2027-01-02T15:00:00+00:00",
+   "match": "Sunderland vs Hull City",
+   "data": {
+    "home": {
+     "team": "Sunderland",
+     "table": {
+      "rank": 16.0,
+      "points": 17.0,
+      "played": 18.0,
+      "gd": -11.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 2,
+      "d": 2,
+      "l": 2,
+      "goals_for": 1.3,
+      "goals_against": 1.3,
+      "shots_on_target_for": 3.0,
+      "shots_on_target_against": 4.3,
+      "shots_for": 10.2,
+      "shots_against": 15.7,
+      "matches": [
+       "2026-12-02 @ Liverpool 1-2 | удари 10-27, у площину 2-7, володіння 30.7%",
+       "2026-12-06 @ Newcastle United 1-0 | удари 5-20, у площину 3-4, володіння 31%",
+       "2026-12-13 vs Nottingham Forest 2-2 | удари 13-13, у площину 3-5, володіння 43.3%",
+       "2026-12-20 vs Crystal Palace 2-2 | удари 16-7, у площину 5-4, володіння 52.9%",
+       "2026-12-26 @ Everton 2-0 | удари 11-18, у площину 5-2, володіння 37.3%",
+       "2026-12-30 @ Manchester United 0-2 | удари 6-9, у площину 0-4, володіння 41.1%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "away": {
+     "team": "Hull City",
+     "table": {
+      "rank": 11.0,
+      "points": 25.0,
+      "played": 18.0,
+      "gd": 1.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 2,
+      "d": 2,
+      "l": 2,
+      "goals_for": 1.2,
+      "goals_against": 1.5,
+      "shots_on_target_for": 4.0,
+      "shots_on_target_against": 6.0,
+      "shots_for": 8.8,
+      "shots_against": 19.7,
+      "matches": [
+       "2026-12-02 vs Nottingham Forest 1-1 | удари 17-12, у площину 6-4, володіння 37.2%",
+       "2026-12-05 @ AFC Bournemouth 2-0 | удари 6-24, у площину 4-8, володіння 27.2%",
+       "2026-12-14 vs Tottenham Hotspur 2-0 | удари 11-21, у площину 5-6, володіння 20.4%",
+       "2026-12-19 @ Manchester City 1-2 | удари 6-25, у площину 4-5, володіння 21.7%",
+       "2026-12-26 vs Liverpool 1-1 | удари 11-21, у площину 3-7, володіння 31.5%",
+       "2026-12-29 vs Leeds United 0-5 | удари 2-15, у площину 2-6, володіння 28.9%"
+      ]
+     },
+     "rest_days": 4
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.52,
+      "away": 1.13
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 45.3,
+       "draw": 27.5,
+       "away": 27.2
+      },
+      "totals": {
+       "over": 49.2,
+       "under": 50.8
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "epl-401878729",
+   "category": "core",
+   "league": "epl",
+   "sport": "Football",
+   "competition": "АПЛ",
+   "start": "2027-01-02T17:30:00+00:00",
+   "match": "AFC Bournemouth vs Aston Villa",
+   "data": {
+    "home": {
+     "team": "AFC Bournemouth",
+     "table": {
+      "rank": 10.0,
+      "points": 26.0,
+      "played": 18.0,
+      "gd": 1.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 1,
+      "d": 2,
+      "l": 3,
+      "goals_for": 0.7,
+      "goals_against": 1.3,
+      "shots_on_target_for": 5.3,
+      "shots_on_target_against": 3.8,
+      "shots_for": 18.0,
+      "shots_against": 10.5,
+      "matches": [
+       "2026-12-02 vs Brighton & Hove Albion 0-0 | удари 13-15, у площину 4-3, володіння 46.1%",
+       "2026-12-05 vs Hull City 0-2 | удари 24-6, у площину 8-4, володіння 72.8%",
+       "2026-12-13 @ Arsenal 1-4 | удари 18-13, у площину 3-8, володіння 46.1%",
+       "2026-12-19 vs Coventry City 1-1 | удари 22-7, у площину 8-3, володіння 71.2%",
+       "2026-12-26 @ Tottenham Hotspur 0-1 | удари 11-14, у площину 3-4, володіння 51.1%",
+       "2026-12-30 @ Crystal Palace 2-0 | удари 20-8, у площину 6-1, володіння 56.3%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "away": {
+     "team": "Aston Villa",
+     "table": {
+      "rank": 8.0,
+      "points": 28.0,
+      "played": 18.0,
+      "gd": 5.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 4,
+      "d": 1,
+      "l": 1,
+      "goals_for": 2.8,
+      "goals_against": 1.5,
+      "shots_on_target_for": 5.8,
+      "shots_on_target_against": 4.3,
+      "shots_for": 16.3,
+      "shots_against": 13.8,
+      "matches": [
+       "2026-12-02 vs Everton 2-1 | удари 14-14, у площину 4-3, володіння 56.4%",
+       "2026-12-05 vs Crystal Palace 3-3 | удари 22-5, у площину 7-4, володіння 67.7%",
+       "2026-12-13 @ Coventry City 6-0 | удари 17-14, у площину 8-0, володіння 46.2%",
+       "2026-12-21 @ Chelsea 2-0 | удари 8-19, у площину 3-5, володіння 31.9%",
+       "2026-12-26 vs Leeds United 2-0 | удари 19-9, у площину 6-4, володіння 58.9%",
+       "2026-12-30 vs Liverpool 2-5 | удари 18-22, у площину 7-10, володіння 39.7%"
+      ]
+     },
+     "rest_days": 3
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.39,
+      "away": 1.68
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 31.0,
+       "draw": 25.4,
+       "away": 43.5
+      },
+      "totals": {
+       "over": 59.3,
+       "under": 40.7
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "laliga-401882750",
+   "category": "core",
+   "league": "laliga",
+   "sport": "Football",
+   "competition": "Ла Ліга",
+   "start": "2027-01-02T13:00:00+00:00",
+   "match": "Rayo Vallecano vs Atlético Madrid",
+   "data": {
+    "home": {
+     "team": "Rayo Vallecano",
+     "table": {
+      "rank": 11.0,
+      "points": 21.0,
+      "played": 17.0,
+      "gd": -11.0
+     },
+     "matches_played": 17,
+     "last6": {
+      "n": 6,
+      "w": 3,
+      "d": 0,
+      "l": 3,
+      "goals_for": 1.0,
+      "goals_against": 1.8,
+      "shots_on_target_for": 5.3,
+      "shots_on_target_against": 4.7,
+      "shots_for": 17.2,
+      "shots_against": 14.7,
+      "matches": [
+       "2026-11-21 vs Valencia 0-1 | удари 21-11, у площину 5-2, володіння 63.9%",
+       "2026-11-28 @ Real Betis 1-0 | удари 13-14, у площину 4-5, володіння 45.3%",
+       "2026-12-05 vs Levante 2-1 | удари 24-14, у площину 7-4, володіння 44.8%",
+       "2026-12-09 vs Athletic Club 0-5 | удари 15-9, у площину 6-6, володіння 49.9%",
+       "2026-12-12 @ Villarreal 0-2 | удари 13-23, у площину 2-7, володіння 34.1%",
+       "2026-12-20 vs Málaga 3-2 | удари 17-17, у площину 8-4, володіння 48.5%"
+      ]
+     },
+     "rest_days": 13
+    },
+    "away": {
+     "team": "Atlético Madrid",
+     "table": {
+      "rank": 3.0,
+      "points": 38.0,
+      "played": 18.0,
+      "gd": 17.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 3,
+      "d": 1,
+      "l": 2,
+      "goals_for": 2.7,
+      "goals_against": 2.0,
+      "shots_on_target_for": 5.7,
+      "shots_on_target_against": 4.7,
+      "shots_for": 14.7,
+      "shots_against": 10.7,
+      "matches": [
+       "2026-11-22 @ Getafe 3-0 | удари 20-11, у площину 10-1, володіння 68.7%",
+       "2026-11-28 @ Elche 3-2 | удари 14-10, у площину 4-5, володіння 47.8%",
+       "2026-12-02 @ Barcelona 1-2 | удари 10-13, у площину 5-7, володіння 43.1%",
+       "2026-12-06 vs Real Betis 5-6 | удари 15-13, у площину 7-9, володіння 60.6%",
+       "2026-12-13 vs Valencia 2-2 | удари 12-4, у площину 2-3, володіння 63.3%",
+       "2026-12-20 @ Celta Vigo 2-0 | удари 17-13, у площину 6-3, володіння 58.6%"
+      ]
+     },
+     "rest_days": 13
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.72,
+      "away": 1.97
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 33.6,
+       "draw": 22.9,
+       "away": 43.5
+      },
+      "totals": {
+       "over": 71.2,
+       "under": 28.8
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "laliga-401882753",
+   "category": "core",
+   "league": "laliga",
+   "sport": "Football",
+   "competition": "Ла Ліга",
+   "start": "2027-01-02T15:15:00+00:00",
+   "match": "Levante vs Valencia",
+   "data": {
+    "home": {
+     "team": "Levante",
+     "table": {
+      "rank": 18.0,
+      "points": 13.0,
+      "played": 17.0,
+      "gd": -9.0
+     },
+     "matches_played": 17,
+     "last6": {
+      "n": 6,
+      "w": 0,
+      "d": 3,
+      "l": 3,
+      "goals_for": 1.0,
+      "goals_against": 1.7,
+      "shots_on_target_for": 2.7,
+      "shots_on_target_against": 5.2,
+      "shots_for": 13.5,
+      "shots_against": 15.2,
+      "matches": [
+       "2026-11-08 @ Celta Vigo 0-0 | удари 6-23, у площину 0-8, володіння 41.3%",
+       "2026-11-23 vs Elche 1-1 | удари 18-4, у площину 2-2, володіння 50.7%",
+       "2026-11-27 vs Racing Santander 1-3 | удари 23-15, у площину 3-8, володіння 56.2%",
+       "2026-12-05 @ Rayo Vallecano 1-2 | удари 14-24, у площину 4-7, володіння 55.2%",
+       "2026-12-12 vs Alavés 3-3 | удари 15-9, у площину 5-4, володіння 43.1%",
+       "2026-12-20 @ Getafe 0-1 | удари 5-16, у площину 2-2, володіння 52.2%"
+      ]
+     },
+     "rest_days": 13
+    },
+    "away": {
+     "team": "Valencia",
+     "table": {
+      "rank": 15.0,
+      "points": 17.0,
+      "played": 17.0,
+      "gd": -10.0
+     },
+     "matches_played": 17,
+     "last6": {
+      "n": 6,
+      "w": 2,
+      "d": 2,
+      "l": 2,
+      "goals_for": 1.2,
+      "goals_against": 1.3,
+      "shots_on_target_for": 2.8,
+      "shots_on_target_against": 5.5,
+      "shots_for": 8.5,
+      "shots_against": 16.2,
+      "matches": [
+       "2026-11-07 vs Real Madrid 0-3 | удари 4-19, у площину 2-11, володіння 31.7%",
+       "2026-11-21 @ Rayo Vallecano 1-0 | удари 11-21, у площину 2-5, володіння 36.1%",
+       "2026-11-29 vs Osasuna 1-1 | удари 13-13, у площину 3-5, володіння 54.6%",
+       "2026-12-06 @ Getafe 3-0 | удари 5-19, у площину 3-4, володіння 40.5%",
+       "2026-12-13 @ Atlético Madrid 2-2 | удари 4-12, у площину 3-2, володіння 36.7%",
+       "2026-12-19 vs Espanyol 0-2 | удари 14-13, у площину 4-6, володіння 50.8%"
+      ]
+     },
+     "rest_days": 14
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.26,
+      "away": 1.19
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 36.9,
+       "draw": 29.4,
+       "away": 33.6
+      },
+      "totals": {
+       "over": 44.2,
+       "under": 55.8
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "laliga-401882748",
+   "category": "core",
+   "league": "laliga",
+   "sport": "Football",
+   "competition": "Ла Ліга",
+   "start": "2027-01-02T17:30:00+00:00",
+   "match": "Real Sociedad vs Osasuna",
+   "data": {
+    "home": {
+     "team": "Real Sociedad",
+     "table": {
+      "rank": 8.0,
+      "points": 25.0,
+      "played": 18.0,
+      "gd": -9.0
+     },
+     "matches_played": 18,
+     "last6": {
+      "n": 6,
+      "w": 1,
+      "d": 0,
+      "l": 5,
+      "goals_for": 1.2,
+      "goals_against": 2.8,
+      "shots_on_target_for": 5.0,
+      "shots_on_target_against": 6.8,
+      "shots_for": 15.8,
+      "shots_against": 14.7,
+      "matches": [
+       "2026-11-22 @ Racing Santander 2-3 | удари 31-12, у площину 7-8, володіння 62.8%",
+       "2026-11-29 vs Sevilla 2-4 | удари 20-9, у площину 9-7, володіння 69.3%",
+       "2026-12-02 vs Real Madrid 0-4 | удари 8-16, у площину 3-9, володіння 43.7%",
+       "2026-12-05 @ Villarreal 1-3 | удари 12-19, у площину 2-7, володіння 48.9%",
+       "2026-12-13 vs Getafe 2-0 | удари 13-12, у площину 5-3, володіння 71.5%",
+       "2026-12-19 @ Barcelona 0-3 | удари 11-20, у площину 4-7, володіння 38.7%"
+      ]
+     },
+     "rest_days": 14
+    },
+    "away": {
+     "team": "Osasuna",
+     "table": {
+      "rank": 14.0,
+      "points": 19.0,
+      "played": 17.0,
+      "gd": -15.0
+     },
+     "matches_played": 17,
+     "last6": {
+      "n": 6,
+      "w": 2,
+      "d": 2,
+      "l": 2,
+      "goals_for": 1.0,
+      "goals_against": 1.7,
+      "shots_on_target_for": 3.7,
+      "shots_on_target_against": 4.5,
+      "shots_for": 12.3,
+      "shots_against": 15.5,
+      "matches": [
+       "2026-11-07 vs Athletic Club 1-1 | удари 17-16, у площину 5-4, володіння 39.3%",
+       "2026-11-22 vs Málaga 1-0 | удари 11-5, у площину 2-0, володіння 47.2%",
+       "2026-11-29 @ Valencia 1-1 | удари 13-13, у площину 5-3, володіння 45.4%",
+       "2026-12-06 vs Elche 2-0 | удари 11-15, у площину 4-4, володіння 28.6%",
+       "2026-12-13 @ Real Madrid 0-5 | удари 7-29, у площину 0-10, володіння 36.3%",
+       "2026-12-19 vs Villarreal 1-3 | удари 15-15, у площину 6-6, володіння 35.3%"
+      ]
+     },
+     "rest_days": 14
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.63,
+      "away": 1.62
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 37.9,
+       "draw": 24.9,
+       "away": 37.2
+      },
+      "totals": {
+       "over": 63.1,
+       "under": 36.9
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "seriea-401875057",
+   "category": "core",
+   "league": "seriea",
+   "sport": "Football",
+   "competition": "Серія A",
+   "start": "2027-01-02T11:30:00+00:00",
+   "match": "Cagliari vs Genoa",
+   "data": {
+    "home": {
+     "team": "Cagliari",
+     "table": {
+      "rank": 13.0,
+      "points": 17.0,
+      "played": 16.0,
+      "gd": -11.0
+     },
+     "matches_played": 16,
+     "last6": {
+      "n": 6,
+      "w": 1,
+      "d": 1,
+      "l": 4,
+      "goals_for": 0.3,
+      "goals_against": 1.2,
+      "shots_on_target_for": 3.3,
+      "shots_on_target_against": 6.0,
+      "shots_for": 11.0,
+      "shots_against": 17.3,
+      "matches": [
+       "2026-11-07 vs Frosinone 1-0 | удари 14-29, у площину 4-9, володіння 36.3%",
+       "2026-11-21 @ Como 0-2 | удари 6-10, у площину 1-6, володіння 36.7%",
+       "2026-11-30 vs AC Milan 0-1 | удари 13-14, у площину 3-4, володіння 52.3%",
+       "2026-12-07 @ Fiorentina 1-3 | удари 5-27, у площину 3-11, володіння 43.6%",
+       "2026-12-12 vs Venezia 0-0 | удари 16-11, у площину 4-1, володіння 54.1%",
+       "2026-12-20 @ Torino 0-1 | удари 12-13, у площину 5-5, володіння 48.4%"
+      ]
+     },
+     "rest_days": 13
+    },
+    "away": {
+     "team": "Genoa",
+     "table": {
+      "rank": 14.0,
+      "points": 17.0,
+      "played": 16.0,
+      "gd": -12.0
+     },
+     "matches_played": 16,
+     "last6": {
+      "n": 6,
+      "w": 1,
+      "d": 1,
+      "l": 4,
+      "goals_for": 0.8,
+      "goals_against": 2.2,
+      "shots_on_target_for": 3.5,
+      "shots_on_target_against": 5.5,
+      "shots_for": 12.0,
+      "shots_against": 15.7,
+      "matches": [
+       "2026-11-08 vs AC Milan 1-2 | удари 17-6, у площину 5-2, володіння 37.7%",
+       "2026-11-22 @ Sassuolo 2-0 | удари 11-25, у площину 5-7, володіння 35.3%",
+       "2026-11-28 @ Internazionale 0-4 | удари 11-15, у площину 3-4, володіння 28.8%",
+       "2026-12-06 vs Torino 2-2 | удари 12-15, у площину 3-4, володіння 53.2%",
+       "2026-12-14 @ Atalanta 0-3 | удари 12-20, у площину 3-8, володіння 50.6%",
+       "2026-12-20 vs Udinese 0-2 | удари 9-13, у площину 2-8, володіння 56.8%"
+      ]
+     },
+     "rest_days": 13
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.28,
+      "away": 1.07
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 40.1,
+       "draw": 30.0,
+       "away": 29.9
+      },
+      "totals": {
+       "over": 41.5,
+       "under": 58.5
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "seriea-401875014",
+   "category": "core",
+   "league": "seriea",
+   "sport": "Football",
+   "competition": "Серія A",
+   "start": "2027-01-02T14:00:00+00:00",
+   "match": "Fiorentina vs Lazio",
+   "data": {
+    "home": {
+     "team": "Fiorentina",
+     "table": {
+      "rank": 17.0,
+      "points": 12.0,
+      "played": 16.0,
+      "gd": -13.0
+     },
+     "matches_played": 16,
+     "last6": {
+      "n": 6,
+      "w": 1,
+      "d": 1,
+      "l": 4,
+      "goals_for": 1.0,
+      "goals_against": 1.8,
+      "shots_on_target_for": 6.3,
+      "shots_on_target_against": 4.5,
+      "shots_for": 17.8,
+      "shots_against": 12.5,
+      "matches": [
+       "2026-11-08 vs Juventus 2-2 | удари 22-18, у площину 6-6, володіння 41.3%",
+       "2026-11-23 @ Monza 0-3 | удари 17-13, у площину 8-5, володіння 55.4%",
+       "2026-11-29 @ Udinese 0-1 | удари 7-14, у площину 3-4, володіння 53.4%",
+       "2026-12-07 vs Cagliari 3-1 | удари 27-5, у площину 11-3, володіння 56.4%",
+       "2026-12-13 @ Parma 0-1 | удари 21-13, у площину 3-2, володіння 55.5%",
+       "2026-12-20 vs Bologna 1-3 | удари 13-12, у площину 7-7, володіння 47.5%"
+      ]
+     },
+     "rest_days": 13
+    },
+    "away": {
+     "team": "Lazio",
+     "table": {
+      "rank": 1.0,
+      "points": 42.0,
+      "played": 16.0,
+      "gd": 25.0
+     },
+     "matches_played": 16,
+     "last6": {
+      "n": 6,
+      "w": 4,
+      "d": 2,
+      "l": 0,
+      "goals_for": 2.7,
+      "goals_against": 1.2,
+      "shots_on_target_for": 5.5,
+      "shots_on_target_against": 5.5,
+      "shots_for": 13.8,
+      "shots_against": 15.0,
+      "matches": [
+       "2026-11-08 @ Napoli 1-1 | удари 15-15, у площину 6-6, володіння 51%",
+       "2026-11-21 vs Lecce 3-0 | удари 10-10, у площину 6-2, володіння 61.4%",
+       "2026-11-28 @ Torino 2-1 | удари 20-12, у площину 4-7, володіння 59.9%",
+       "2026-12-06 vs Atalanta 2-2 | удари 15-14, у площину 5-8, володіння 57%",
+       "2026-12-13 vs AS Roma 2-1 | удари 6-18, у площину 2-2, володіння 46.3%",
+       "2026-12-18 @ Frosinone 6-2 | удари 17-21, у площину 10-8, володіння 51.1%"
+      ]
+     },
+     "rest_days": 15
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.64,
+      "away": 1.92
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 32.7,
+       "draw": 23.3,
+       "away": 44.0
+      },
+      "totals": {
+       "over": 69.0,
+       "under": 31.0
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "seriea-401875042",
+   "category": "core",
+   "league": "seriea",
+   "sport": "Football",
+   "competition": "Серія A",
+   "start": "2027-01-02T14:00:00+00:00",
+   "match": "Torino vs Venezia",
+   "data": {
+    "home": {
+     "team": "Torino",
+     "table": {
+      "rank": 11.0,
+      "points": 19.0,
+      "played": 16.0,
+      "gd": -3.0
+     },
+     "matches_played": 16,
+     "last6": {
+      "n": 6,
+      "w": 1,
+      "d": 3,
+      "l": 2,
+      "goals_for": 1.3,
+      "goals_against": 1.5,
+      "shots_on_target_for": 4.2,
+      "shots_on_target_against": 5.0,
+      "shots_for": 12.2,
+      "shots_against": 16.0,
+      "matches": [
+       "2026-11-07 vs Lecce 1-1 | удари 9-6, у площину 2-1, володіння 64.1%",
+       "2026-11-21 @ Napoli 0-1 | удари 12-22, у площину 2-10, володіння 47.5%",
+       "2026-11-28 vs Lazio 1-2 | удари 12-20, у площину 7-4, володіння 40.1%",
+       "2026-12-06 @ Genoa 2-2 | удари 15-12, у площину 4-3, володіння 46.8%",
+       "2026-12-13 @ Internazionale 3-3 | удари 12-24, у площину 5-7, володіння 33.2%",
+       "2026-12-20 vs Cagliari 1-0 | удари 13-12, у площину 5-5, володіння 51.6%"
+      ]
+     },
+     "rest_days": 13
+    },
+    "away": {
+     "team": "Venezia",
+     "table": {
+      "rank": 19.0,
+      "points": 11.0,
+      "played": 16.0,
+      "gd": -17.0
+     },
+     "matches_played": 16,
+     "last6": {
+      "n": 6,
+      "w": 2,
+      "d": 2,
+      "l": 2,
+      "goals_for": 0.8,
+      "goals_against": 1.3,
+      "shots_on_target_for": 3.7,
+      "shots_on_target_against": 5.0,
+      "shots_for": 14.8,
+      "shots_against": 13.5,
+      "matches": [
+       "2026-11-06 vs Udinese 2-1 | удари 15-13, у площину 4-5, володіння 46.3%",
+       "2026-11-22 @ Juventus 0-4 | удари 13-12, у площину 1-8, володіння 42%",
+       "2026-11-27 vs Bologna 0-0 | удари 14-13, у площину 5-6, володіння 49.9%",
+       "2026-12-07 vs Sassuolo 2-1 | удари 30-10, у площину 8-3, володіння 65.5%",
+       "2026-12-12 @ Cagliari 0-0 | удари 11-16, у площину 1-4, володіння 45.9%",
+       "2026-12-20 vs Monza 1-2 | удари 6-17, у площину 3-4, володіння 52.8%"
+      ]
+     },
+     "rest_days": 13
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.49,
+      "away": 1.08
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 45.6,
+       "draw": 27.8,
+       "away": 26.6
+      },
+      "totals": {
+       "over": 47.6,
+       "under": 52.4
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "seriea-401875076",
+   "category": "core",
+   "league": "seriea",
+   "sport": "Football",
+   "competition": "Серія A",
+   "start": "2027-01-02T17:00:00+00:00",
+   "match": "AS Roma vs Frosinone",
+   "data": {
+    "home": {
+     "team": "AS Roma",
+     "table": {
+      "rank": 4.0,
+      "points": 33.0,
+      "played": 16.0,
+      "gd": 24.0
+     },
+     "matches_played": 16,
+     "last6": {
+      "n": 6,
+      "w": 3,
+      "d": 0,
+      "l": 3,
+      "goals_for": 2.2,
+      "goals_against": 1.2,
+      "shots_on_target_for": 6.2,
+      "shots_on_target_against": 4.8,
+      "shots_for": 19.7,
+      "shots_against": 12.2,
+      "matches": [
+       "2026-11-07 vs Sassuolo 3-0 | удари 28-6, у площину 9-1, володіння 65.1%",
+       "2026-11-21 @ Parma 5-1 | удари 19-17, у площину 9-6, володіння 68.8%",
+       "2026-11-29 vs Monza 4-0 | удари 19-15, у площину 8-3, володіння 59.2%",
+       "2026-12-04 @ Bologna 0-1 | удари 21-13, у площину 4-7, володіння 65.4%",
+       "2026-12-13 @ Lazio 1-2 | удари 18-6, у площину 2-2, володіння 53.7%",
+       "2026-12-19 vs Juventus 0-3 | удари 13-16, у площину 5-10, володіння 65.3%"
+      ]
+     },
+     "rest_days": 14
+    },
+    "away": {
+     "team": "Frosinone",
+     "table": {
+      "rank": 7.0,
+      "points": 27.0,
+      "played": 16.0,
+      "gd": 5.0
+     },
+     "matches_played": 16,
+     "last6": {
+      "n": 6,
+      "w": 2,
+      "d": 1,
+      "l": 3,
+      "goals_for": 2.2,
+      "goals_against": 3.0,
+      "shots_on_target_for": 8.3,
+      "shots_on_target_against": 7.0,
+      "shots_for": 20.7,
+      "shots_against": 17.7,
+      "matches": [
+       "2026-11-07 @ Cagliari 0-1 | удари 29-14, у площину 9-4, володіння 63.7%",
+       "2026-11-22 @ AC Milan 1-5 | удари 15-12, у площину 3-8, володіння 46.3%",
+       "2026-11-28 vs Parma 3-0 | удари 21-14, у площину 10-4, володіння 54.6%",
+       "2026-12-05 vs Internazionale 4-4 | удари 19-30, у площину 9-11, володіння 30.4%",
+       "2026-12-11 @ Udinese 3-2 | удари 19-19, у площину 11-5, володіння 46.8%",
+       "2026-12-18 vs Lazio 2-6 | удари 21-17, у площину 8-10, володіння 48.9%"
+      ]
+     },
+     "rest_days": 15
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 3.14,
+      "away": 1.82
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 63.8,
+       "draw": 16.4,
+       "away": 19.8
+      },
+      "totals": {
+       "over": 55.3,
+       "under": 44.7
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 4.5
+   }
+  },
+  {
+   "id": "ligue1-401876367",
+   "category": "core",
+   "league": "ligue1",
+   "sport": "Football",
+   "competition": "Ліга 1",
+   "start": "2027-01-02T16:00:00+00:00",
+   "match": "Brest vs Marseille",
+   "data": {
+    "home": {
+     "team": "Brest",
+     "table": {
+      "rank": 9.0,
+      "points": 21.0,
+      "played": 14.0,
+      "gd": 6.0
+     },
+     "matches_played": 14,
+     "last6": {
+      "n": 6,
+      "w": 4,
+      "d": 0,
+      "l": 2,
+      "goals_for": 1.5,
+      "goals_against": 0.8,
+      "shots_on_target_for": 4.2,
+      "shots_on_target_against": 4.2,
+      "shots_for": 13.7,
+      "shots_against": 14.5,
+      "matches": [
+       "2026-11-02 @ Lorient 2-0 | удари 12-15, у площину 4-0, володіння 48.1%",
+       "2026-11-08 vs Lyon 2-0 | удари 13-10, у площину 6-2, володіння 31.1%",
+       "2026-11-21 @ Strasbourg 1-0 | удари 16-15, у площину 2-5, володіння 31.4%",
+       "2026-11-27 vs Paris FC 1-0 | удари 17-18, у площину 3-8, володіння 33.4%",
+       "2026-12-06 @ Stade Rennais 3-4 | удари 11-18, у площину 3-8, володіння 34.3%",
+       "2026-12-12 vs Troyes 0-1 | удари 13-11, у площину 7-2, володіння 49.7%"
+      ]
+     },
+     "rest_days": 21
+    },
+    "away": {
+     "team": "Marseille",
+     "table": {
+      "rank": 2.0,
+      "points": 27.0,
+      "played": 14.0,
+      "gd": 11.0
+     },
+     "matches_played": 14,
+     "last6": {
+      "n": 6,
+      "w": 5,
+      "d": 0,
+      "l": 1,
+      "goals_for": 1.8,
+      "goals_against": 0.8,
+      "shots_on_target_for": 4.3,
+      "shots_on_target_against": 6.2,
+      "shots_for": 13.0,
+      "shots_against": 16.8,
+      "matches": [
+       "2026-11-01 vs Toulouse 2-0 | удари 13-14, у площину 3-7, володіння 43.6%",
+       "2026-11-08 @ Lens 2-1 | удари 16-13, у площину 5-6, володіння 58.7%",
+       "2026-11-22 vs Le Mans 2-3 | удари 11-18, у площину 5-9, володіння 55.2%",
+       "2026-11-29 @ AJ Auxerre 2-0 | удари 13-17, у площину 5-4, володіння 69.6%",
+       "2026-12-06 vs Nice 1-0 | удари 19-12, у площину 5-4, володіння 55.9%",
+       "2026-12-13 @ Lyon 2-1 | удари 6-27, у площину 3-7, володіння 39.1%"
+      ]
+     },
+     "rest_days": 20
+    },
+    "baseline_model": {
+     "method": "Poisson + Dixon-Coles (голи 50% + удари в площину 50%, стягування до середнього ліги)",
+     "expected_goals": {
+      "home": 1.52,
+      "away": 1.15
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 44.7,
+       "draw": 27.4,
+       "away": 27.9
+      },
+      "totals": {
+       "over": 50.0,
+       "under": 50.0
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/xGA недоступні (немає безкоштовного джерела) — використано удари в площину",
+    "склади і травми футболістів недоступні"
+   ],
+   "market_lines": {
+    "totals_line": 2.5
+   }
+  },
+  {
+   "id": "nhl-401893042",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2027-01-01T19:00:00+00:00",
+   "match": "Florida Panthers @ Nashville Predators",
+   "data": {
+    "home": {
+     "team": "Nashville Predators",
+     "record": {
+      "overall": "21-10-9",
+      "Home": "9-6-4",
+      "Road": "12-4-5"
+     },
+     "games_played": 40,
+     "season": {
+      "goals_per_game": 3.17,
+      "goals_against_per_game": 2.85,
+      "save_pct": 0.901,
+      "shots_against_per_game": 28.9,
+      "power_play_goals": 29.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 6,
+      "goals_for": 3.5,
+      "goals_against": 3.1,
+      "games": [
+       "2026-12-09 @ Calgary Flames 5-6",
+       "2026-12-11 @ Vancouver Canucks 5-1",
+       "2026-12-13 @ Seattle Kraken 3-2",
+       "2026-12-16 vs Seattle Kraken 2-8",
+       "2026-12-19 @ New York Rangers 5-1",
+       "2026-12-21 @ New Jersey Devils 3-2",
+       "2026-12-23 vs Winnipeg Jets 2-3",
+       "2026-12-27 vs Detroit Red Wings 3-1",
+       "2026-12-29 @ Florida Panthers 2-3",
+       "2026-12-30 @ Tampa Bay Lightning 5-4"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Ross Colton",
+       "status": "Day-To-Day",
+       "detail": "day-to-day"
+      }
+     ]
+    },
+    "away": {
+     "team": "Florida Panthers",
+     "record": {
+      "overall": "24-11-5",
+      "Home": "13-5-0",
+      "Road": "11-6-5"
+     },
+     "games_played": 40,
+     "season": {
+      "goals_per_game": 3.33,
+      "goals_against_per_game": 2.85,
+      "save_pct": 0.897,
+      "shots_against_per_game": 26.3,
+      "power_play_goals": 35.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 7,
+      "goals_for": 4.0,
+      "goals_against": 2.9,
+      "games": [
+       "2026-12-09 vs Boston Bruins 7-3",
+       "2026-12-11 vs Pittsburgh Penguins 2-0",
+       "2026-12-13 @ Detroit Red Wings 5-4",
+       "2026-12-15 @ Philadelphia Flyers 3-4",
+       "2026-12-16 @ Boston Bruins 3-4",
+       "2026-12-19 vs Calgary Flames 4-1",
+       "2026-12-22 vs St. Louis Blues 5-7",
+       "2026-12-26 vs Tampa Bay Lightning 4-1",
+       "2026-12-29 vs Nashville Predators 3-2",
+       "2026-12-31 vs Buffalo Sabres 4-3"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Jonah Gadjovich",
+       "status": "Injured Reserve",
+       "detail": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.96,
+      "away": 2.99
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 49.8,
+       "away": 50.2
+      },
+      "totals": {
+       "over": 54.6,
+       "under": 45.4
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 5.5
+   }
+  },
+  {
+   "id": "nhl-401893043",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2027-01-01T20:00:00+00:00",
+   "match": "Boston Bruins @ Chicago Blackhawks",
+   "data": {
+    "home": {
+     "team": "Chicago Blackhawks",
+     "record": {
+      "overall": "14-22-2",
+      "Home": "9-10-1",
+      "Road": "5-12-1"
+     },
+     "games_played": 38,
+     "season": {
+      "goals_per_game": 2.5,
+      "goals_against_per_game": 3.76,
+      "save_pct": 0.883,
+      "shots_against_per_game": 29.5,
+      "power_play_goals": 21.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 2,
+      "goals_for": 2.0,
+      "goals_against": 4.2,
+      "games": [
+       "2026-12-04 @ Nashville Predators 0-6",
+       "2026-12-05 @ St. Louis Blues 0-3",
+       "2026-12-07 vs Edmonton Oilers 2-4",
+       "2026-12-09 @ Pittsburgh Penguins 3-5",
+       "2026-12-11 @ Winnipeg Jets 2-5",
+       "2026-12-13 vs Utah Mammoth 1-7",
+       "2026-12-18 @ Ottawa Senators 5-1",
+       "2026-12-20 vs Ottawa Senators 2-5",
+       "2026-12-27 vs Philadelphia Flyers 3-1",
+       "2026-12-30 vs Vegas Golden Knights 2-5"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Patrick Kane",
+       "status": "Day-To-Day",
+       "detail": "day-to-day"
+      },
+      {
+       "player": "Bowen Byram",
+       "status": "Injured Reserve",
+       "detail": "Byram (upper body) still has no timeline for his return, Ben Pope of the Chicago Sun-Times reports Saturday."
+      },
+      {
+       "player": "Connor Bedard",
+       "status": "Injured Reserve",
+       "detail": "Bedard underwent successful shoulder surgery Monday and is expected to make a full recovery in approximately four months, the Blackhawks ann"
+      }
+     ]
+    },
+    "away": {
+     "team": "Boston Bruins",
+     "record": {
+      "overall": "21-18-1",
+      "Home": "13-11-0",
+      "Road": "8-7-1"
+     },
+     "games_played": 40,
+     "season": {
+      "goals_per_game": 3.3,
+      "goals_against_per_game": 3.15,
+      "save_pct": 0.897,
+      "shots_against_per_game": 28.7,
+      "power_play_goals": 28.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 3,
+      "goals_for": 2.6,
+      "goals_against": 3.8,
+      "games": [
+       "2026-12-12 vs New Jersey Devils 3-5",
+       "2026-12-13 @ Carolina Hurricanes 1-4",
+       "2026-12-16 vs Florida Panthers 4-3",
+       "2026-12-18 vs St. Louis Blues 3-5",
+       "2026-12-19 @ New Jersey Devils 2-5",
+       "2026-12-20 vs Philadelphia Flyers 1-4",
+       "2026-12-23 @ New York Islanders 2-5",
+       "2026-12-27 vs New York Islanders 5-2",
+       "2026-12-28 @ New Jersey Devils 4-1",
+       "2026-12-31 vs Edmonton Oilers 1-4"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Will Borgen",
+       "status": "Injured Reserve",
+       "detail": "Borgen (undisclosed) was placed on injured reserve Saturday, per the NHL media site."
+      },
+      {
+       "player": "Hampus Lindholm",
+       "status": "Injured Reserve",
+       "detail": "Lindholm (upper body) was designated for injured reserve Thursday, per the NHL media site."
+      },
+      {
+       "player": "Nikita Zadorov",
+       "status": "Injured Reserve",
+       "detail": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site."
+      },
+      {
+       "player": "Elias Lindholm",
+       "status": "Injured Reserve",
+       "detail": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.67,
+      "away": 3.21
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 41.6,
+       "away": 58.4
+      },
+      "totals": {
+       "over": 53.5,
+       "under": 46.5
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 5.5
+   }
+  },
+  {
+   "id": "nhl-401893044",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2027-01-01T21:00:00+00:00",
+   "match": "New Jersey Devils @ Anaheim Ducks",
+   "data": {
+    "home": {
+     "team": "Anaheim Ducks",
+     "record": {
+      "overall": "19-19-3",
+      "Home": "10-8-2",
+      "Road": "9-11-1"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 3.56,
+      "goals_against_per_game": 3.63,
+      "save_pct": 0.864,
+      "shots_against_per_game": 25.8,
+      "power_play_goals": 37.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "goals_for": 2.8,
+      "goals_against": 3.2,
+      "games": [
+       "2026-12-09 @ Ottawa Senators 1-6",
+       "2026-12-11 @ Montreal Canadiens 4-3",
+       "2026-12-13 @ Buffalo Sabres 2-3",
+       "2026-12-14 @ Toronto Maple Leafs 4-3",
+       "2026-12-17 vs Vancouver Canucks 4-2",
+       "2026-12-19 @ Minnesota Wild 2-3",
+       "2026-12-21 @ Edmonton Oilers 2-3",
+       "2026-12-23 vs Vegas Golden Knights 3-1",
+       "2026-12-28 vs Colorado Avalanche 4-3",
+       "2026-12-30 vs Toronto Maple Leafs 2-5"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Ville Husso",
+       "status": "Out",
+       "detail": "Husso (lower body) will miss about 4-6 weeks, per Zach Cavanagh of The Sporting Tribune on Tuesday."
+      },
+      {
+       "player": "Troy Terry",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Jeff Malott",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Tim Washe",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      }
+     ]
+    },
+    "away": {
+     "team": "New Jersey Devils",
+     "record": {
+      "overall": "27-14-0",
+      "Home": "16-6-0",
+      "Road": "11-8-0"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 3.76,
+      "goals_against_per_game": 2.93,
+      "save_pct": 0.889,
+      "shots_against_per_game": 25.8,
+      "power_play_goals": 26.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "goals_for": 2.9,
+      "goals_against": 3.0,
+      "games": [
+       "2026-12-10 vs Detroit Red Wings 7-1",
+       "2026-12-12 @ Boston Bruins 5-3",
+       "2026-12-16 vs New York Rangers 2-3",
+       "2026-12-18 vs Toronto Maple Leafs 2-1",
+       "2026-12-19 vs Boston Bruins 5-2",
+       "2026-12-21 vs Nashville Predators 2-3",
+       "2026-12-23 @ New York Rangers 2-3",
+       "2026-12-27 @ Buffalo Sabres 1-5",
+       "2026-12-28 vs Boston Bruins 1-4",
+       "2026-12-30 @ Utah Mammoth 2-5"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Anton Silaev",
+       "status": "Injured Reserve",
+       "detail": "Silaev has been diagnosed with a concussion and placed on injured reserve, the team announced Wednesday."
+      },
+      {
+       "player": "Luke Hughes",
+       "status": "Day-To-Day",
+       "detail": "day-to-day"
+      },
+      {
+       "player": "Brett Pesce",
+       "status": "Injured Reserve",
+       "detail": "Pesce (throat) underwent successful surgery and is expected to miss the next four weeks, New Jersey announced Sunday."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.98,
+      "away": 3.19
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 47.1,
+       "away": 52.9
+      },
+      "totals": {
+       "over": 47.1,
+       "under": 52.9
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.5
+   }
+  },
+  {
+   "id": "nhl-401893045",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2027-01-01T21:00:00+00:00",
+   "match": "Philadelphia Flyers @ San Jose Sharks",
+   "data": {
+    "home": {
+     "team": "San Jose Sharks",
+     "record": {
+      "overall": "21-19-3",
+      "Home": "11-7-1",
+      "Road": "10-12-2"
+     },
+     "games_played": 43,
+     "season": {
+      "goals_per_game": 2.84,
+      "goals_against_per_game": 3.58,
+      "save_pct": 0.887,
+      "shots_against_per_game": 30.0,
+      "power_play_goals": 33.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 8,
+      "goals_for": 3.9,
+      "goals_against": 2.8,
+      "games": [
+       "2026-12-09 vs Seattle Kraken 5-4",
+       "2026-12-10 @ Los Angeles Kings 3-6",
+       "2026-12-12 vs Los Angeles Kings 5-2",
+       "2026-12-15 vs Vancouver Canucks 5-2",
+       "2026-12-17 @ Vegas Golden Knights 4-3",
+       "2026-12-20 @ Vancouver Canucks 2-1",
+       "2026-12-23 @ Seattle Kraken 5-2",
+       "2026-12-27 vs Vegas Golden Knights 4-3",
+       "2026-12-29 @ Winnipeg Jets 5-0",
+       "2026-12-30 @ Calgary Flames 1-5"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Yaroslav Askarov",
+       "status": "Injured Reserve",
+       "detail": "Askarov (hand) is considered day-to-day, Sheng Peng of San Jose Hockey Now reports Thursday."
+      },
+      {
+       "player": "Michael Misa",
+       "status": "Day-To-Day",
+       "detail": "day-to-day"
+      },
+      {
+       "player": "Zack Ostapchuk",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      }
+     ]
+    },
+    "away": {
+     "team": "Philadelphia Flyers",
+     "record": {
+      "overall": "15-19-7",
+      "Home": "9-7-4",
+      "Road": "6-12-3"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 2.66,
+      "goals_against_per_game": 3.12,
+      "save_pct": 0.892,
+      "shots_against_per_game": 27.5,
+      "power_play_goals": 23.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "goals_for": 3.0,
+      "goals_against": 2.4,
+      "games": [
+       "2026-12-06 @ Minnesota Wild 1-2",
+       "2026-12-09 @ Winnipeg Jets 3-4",
+       "2026-12-12 vs Calgary Flames 4-0",
+       "2026-12-15 vs Florida Panthers 4-3",
+       "2026-12-17 vs New York Rangers 4-2",
+       "2026-12-19 vs Detroit Red Wings 5-2",
+       "2026-12-20 @ Boston Bruins 4-1",
+       "2026-12-22 vs Columbus Blue Jackets 3-4",
+       "2026-12-27 @ Chicago Blackhawks 1-3",
+       "2026-12-30 @ Seattle Kraken 1-3"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Owen Tippett",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Nikita Grebenkin",
+       "status": "Injured Reserve",
+       "detail": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.91,
+      "away": 2.73
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 53.4,
+       "away": 46.6
+      },
+      "totals": {
+       "over": 38.6,
+       "under": 61.4
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.0
+   }
+  },
+  {
+   "id": "nhl-401893046",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2027-01-01T23:00:00+00:00",
+   "match": "Minnesota Wild @ Pittsburgh Penguins",
+   "data": {
+    "home": {
+     "team": "Pittsburgh Penguins",
+     "record": {
+      "overall": "15-22-3",
+      "Home": "9-10-2",
+      "Road": "6-12-1"
+     },
+     "games_played": 40,
+     "season": {
+      "goals_per_game": 3.02,
+      "goals_against_per_game": 3.67,
+      "save_pct": 0.877,
+      "shots_against_per_game": 27.8,
+      "power_play_goals": 19.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 4,
+      "goals_for": 3.2,
+      "goals_against": 4.0,
+      "games": [
+       "2026-12-09 vs Chicago Blackhawks 5-3",
+       "2026-12-11 @ Florida Panthers 0-2",
+       "2026-12-12 @ Tampa Bay Lightning 2-1",
+       "2026-12-16 vs Tampa Bay Lightning 6-2",
+       "2026-12-18 vs Los Angeles Kings 2-3",
+       "2026-12-19 vs Seattle Kraken 5-4",
+       "2026-12-23 vs Buffalo Sabres 3-4",
+       "2026-12-27 @ Carolina Hurricanes 2-8",
+       "2026-12-30 vs Carolina Hurricanes 4-7",
+       "2026-12-31 @ Ottawa Senators 3-6"
+      ]
+     },
+     "rest_days": 1,
+     "back_to_back": true,
+     "injuries": [
+      {
+       "player": "Rickard Rakell",
+       "status": "Injured Reserve",
+       "detail": "Rakell (upper body) was placed on injured reserve Friday and is considered week-to-week."
+      },
+      {
+       "player": "Blake Lizotte",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Owen Pickering",
+       "status": "Out",
+       "detail": "out"
+      },
+      {
+       "player": "Egor Chinakhov",
+       "status": "Injured Reserve",
+       "detail": "The Penguins announced Wednesday that Chinakhov (lower body) is considered week-to-week and will be re-evaluated after Christmas."
+      },
+      {
+       "player": "Ryan Graves",
+       "status": "Injured Reserve",
+       "detail": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
+      }
+     ]
+    },
+    "away": {
+     "team": "Minnesota Wild",
+     "record": {
+      "overall": "25-9-7",
+      "Home": "11-4-4",
+      "Road": "14-5-3"
+     },
+     "games_played": 41,
+     "season": {
+      "goals_per_game": 3.44,
+      "goals_against_per_game": 2.71,
+      "save_pct": 0.892,
+      "shots_against_per_game": 25.0,
+      "power_play_goals": 31.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 5,
+      "goals_for": 2.8,
+      "goals_against": 3.7,
+      "games": [
+       "2026-12-06 vs Philadelphia Flyers 2-1",
+       "2026-12-09 vs Edmonton Oilers 1-5",
+       "2026-12-11 @ Columbus Blue Jackets 4-7",
+       "2026-12-12 vs Winnipeg Jets 3-1",
+       "2026-12-16 vs Toronto Maple Leafs 3-2",
+       "2026-12-19 vs Anaheim Ducks 3-2",
+       "2026-12-20 vs Montreal Canadiens 3-4",
+       "2026-12-23 vs Los Angeles Kings 3-9",
+       "2026-12-27 vs Winnipeg Jets 2-3",
+       "2026-12-28 vs Vegas Golden Knights 4-3"
+      ]
+     },
+     "rest_days": 4,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Zach Bogosian",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Yakov Trenin",
+       "status": "Injured Reserve",
+       "detail": "Trenin (lower body) is expected to undergo surgery and miss the next 10-12 weeks, Michael Russo of The Athletic reports Saturday."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 2.98,
+      "away": 3.24
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 46.2,
+       "away": 53.8
+      },
+      "totals": {
+       "over": 47.9,
+       "under": 52.1
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 6.5
+   }
+  },
+  {
+   "id": "nhl-401893048",
+   "category": "test",
+   "league": "nhl",
+   "sport": "Hockey",
+   "competition": "NHL",
+   "start": "2027-01-02T18:00:00+00:00",
+   "match": "Montreal Canadiens @ Florida Panthers",
+   "data": {
+    "home": {
+     "team": "Florida Panthers",
+     "record": {
+      "overall": "24-11-5",
+      "Home": "13-5-0",
+      "Road": "11-6-5"
+     },
+     "games_played": 40,
+     "season": {
+      "goals_per_game": 3.33,
+      "goals_against_per_game": 2.85,
+      "save_pct": 0.897,
+      "shots_against_per_game": 26.3,
+      "power_play_goals": 35.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 7,
+      "goals_for": 4.0,
+      "goals_against": 2.9,
+      "games": [
+       "2026-12-09 vs Boston Bruins 7-3",
+       "2026-12-11 vs Pittsburgh Penguins 2-0",
+       "2026-12-13 @ Detroit Red Wings 5-4",
+       "2026-12-15 @ Philadelphia Flyers 3-4",
+       "2026-12-16 @ Boston Bruins 3-4",
+       "2026-12-19 vs Calgary Flames 4-1",
+       "2026-12-22 vs St. Louis Blues 5-7",
+       "2026-12-26 vs Tampa Bay Lightning 4-1",
+       "2026-12-29 vs Nashville Predators 3-2",
+       "2026-12-31 vs Buffalo Sabres 4-3"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Jonah Gadjovich",
+       "status": "Injured Reserve",
+       "detail": "Gadjovich (neck) took the ice Thursday in a non-contact sweater, George Richards of Florida Hockey Now reports."
+      }
+     ]
+    },
+    "away": {
+     "team": "Montreal Canadiens",
+     "record": {
+      "overall": "21-13-8",
+      "Home": "9-9-4",
+      "Road": "12-4-4"
+     },
+     "games_played": 42,
+     "season": {
+      "goals_per_game": 2.9,
+      "goals_against_per_game": 2.95,
+      "save_pct": 0.896,
+      "shots_against_per_game": 27.1,
+      "power_play_goals": 20.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 6,
+      "goals_for": 3.5,
+      "goals_against": 2.7,
+      "games": [
+       "2026-12-11 vs Anaheim Ducks 3-4",
+       "2026-12-12 @ Columbus Blue Jackets 5-2",
+       "2026-12-15 vs Edmonton Oilers 4-1",
+       "2026-12-19 @ Buffalo Sabres 3-4",
+       "2026-12-20 @ Minnesota Wild 4-3",
+       "2026-12-23 @ Columbus Blue Jackets 3-4",
+       "2026-12-27 vs Toronto Maple Leafs 3-2",
+       "2026-12-28 vs Dallas Stars 3-2",
+       "2026-12-30 vs Columbus Blue Jackets 3-4",
+       "2026-12-31 @ Tampa Bay Lightning 4-1"
+      ]
+     },
+     "rest_days": 2,
+     "back_to_back": false,
+     "injuries": [
+      {
+       "player": "Ivan Demidov",
+       "status": "Injured Reserve",
+       "detail": "ir"
+      },
+      {
+       "player": "Dylan Larkin",
+       "status": "Injured Reserve",
+       "detail": "Larkin (lower body) will be sidelined for approximately 4-6 weeks, the Canadiens announced Sunday."
+      },
+      {
+       "player": "Juraj Slafkovsky",
+       "status": "Out",
+       "detail": "Slafkovsky (lower body) is expected to be sidelined for 4-6 weeks, the Canadiens reported Sunday."
+      },
+      {
+       "player": "Kaiden Guhle",
+       "status": "Injured Reserve",
+       "detail": "Guhle (upper body) will join the Habs for their three-game road trip, Stu Cowan of The Montreal Gazette reports Thursday."
+      }
+     ]
+    },
+    "baseline_model": {
+     "method": "Poisson за голами (60% сезон + 40% останні 10, стягування 40% до середнього); нічия → ОТ/буліти 52/48 на користь господарів",
+     "expected_goals_regulation": {
+      "home": 3.11,
+      "away": 2.7
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 56.9,
+       "away": 43.1
+      },
+      "totals": {
+       "over": 52.4,
+       "under": 47.6
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "xG/Corsi недоступні; статус воротарів-стартерів невідомий"
+   ],
+   "market_lines": {
+    "totals_line": 5.5
+   }
+  },
+  {
+   "id": "ncaab-401922769",
+   "category": "test2",
+   "league": "ncaab",
+   "sport": "Basketball",
+   "competition": "NCAAB",
+   "start": "2027-01-02T17:00:00+00:00",
+   "match": "Arizona Wildcats @ Iowa State Cyclones",
+   "data": {
+    "league_note": "NCAA (студентський баскетбол США): матч 40 хв (2×20), домашній фактор сильніший, ніж у NBA (≈3 очки), склад і рівень суперників сильно різняться; звіту про травми немає.",
+    "home": {
+     "team": "Iowa State Cyclones",
+     "record": {
+      "overall": "11-3",
+      "Home": "8-0",
+      "Road": "1-0",
+      "vs. Conf.": "0-0"
+     },
+     "games_played": 14,
+     "season": {
+      "ppg": 78.6,
+      "opp_ppg": 56.9,
+      "pace_est": 68.4,
+      "ortg_est": 115.0,
+      "drtg_est": 83.1
+     },
+     "last10": {
+      "n": 10,
+      "wins": 8,
+      "avg_margin": 22.5,
+      "avg_total": 135.9,
+      "games": [
+       "2026-11-24 vs San Diego State Aztecs 81-68",
+       "2026-11-26 vs Tennessee Volunteers 64-75",
+       "2026-11-27 @ St. John's Red Storm 75-80",
+       "2026-12-02 vs Alcorn State Braves 96-50",
+       "2026-12-06 vs Purdue Boilermakers 69-43",
+       "2026-12-11 @ Iowa Hawkeyes 73-61",
+       "2026-12-13 vs North Carolina Central Eagles 93-42",
+       "2026-12-19 vs Missouri State Bears 69-55",
+       "2026-12-21 vs Northern Arizona Lumberjacks 75-52",
+       "2026-12-30 vs New Hampshire Wildcats 97-41"
+      ]
+     },
+     "rest_days": 3,
+     "back_to_back": false,
+     "injuries": []
+    },
+    "away": {
+     "team": "Arizona Wildcats",
+     "record": {
+      "overall": "12-2",
+      "Home": "7-0",
+      "Road": "1-1",
+      "vs. Conf.": "0-0"
+     },
+     "games_played": 14,
+     "season": {
+      "ppg": 89.4,
+      "opp_ppg": 72.7,
+      "pace_est": 72.0,
+      "ortg_est": 124.3,
+      "drtg_est": 101.0
+     },
+     "last10": {
+      "n": 10,
+      "wins": 9,
+      "avg_margin": 18.1,
+      "avg_total": 162.5,
+      "games": [
+       "2026-11-19 vs UConn Huskies 85-79",
+       "2026-11-24 vs Colorado State Rams 96-83",
+       "2026-11-24 vs Providence Friars 84-66",
+       "2026-11-25 vs Ole Miss Rebels 84-73",
+       "2026-12-02 vs LSU New Orleans Privateers 97-63",
+       "2026-12-05 @ St. John's Red Storm 62-64",
+       "2026-12-12 vs Tennessee Tech Golden Eagles 132-101",
+       "2026-12-19 vs Arkansas Razorbacks 81-72",
+       "2026-12-22 vs Northern Illinois Huskies 91-60",
+       "2026-12-29 vs Incarnate Word Cardinals 91-61"
+      ]
+     },
+     "rest_days": 4,
+     "back_to_back": false,
+     "injuries": []
+    },
+    "level": "ncaa",
+    "baseline_model": {
+     "method": "Нормальна модель (NCAA): очки з рейтингів атаки/захисту і темпу, +3.2 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": 5.4,
+      "total": 148.6
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 68.9,
+       "away": 31.1
+      },
+      "totals": {
+       "over": 45.3,
+       "under": 54.7
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "звіт про травми недоступний"
+   ],
+   "market_lines": {
+    "totals_line": 150.5
+   }
+  },
+  {
+   "id": "ncaab-401922774",
+   "category": "test2",
+   "league": "ncaab",
+   "sport": "Basketball",
+   "competition": "NCAAB",
+   "start": "2027-01-02T17:00:00+00:00",
+   "match": "Texas Tech Red Raiders @ Cincinnati Bearcats",
+   "data": {
+    "league_note": "NCAA (студентський баскетбол США): матч 40 хв (2×20), домашній фактор сильніший, ніж у NBA (≈3 очки), склад і рівень суперників сильно різняться; звіту про травми немає.",
+    "home": {
+     "team": "Cincinnati Bearcats",
+     "record": {
+      "overall": "13-1",
+      "Home": "9-1",
+      "Road": "1-0",
+      "vs. Conf.": "0-0"
+     },
+     "games_played": 14,
+     "season": {
+      "ppg": 80.5,
+      "opp_ppg": 62.6,
+      "pace_est": 67.9,
+      "ortg_est": 118.5,
+      "drtg_est": 92.1
+     },
+     "last10": {
+      "n": 10,
+      "wins": 10,
+      "avg_margin": 18.7,
+      "avg_total": 143.5,
+      "games": [
+       "2026-11-19 vs Youngstown State Penguins 91-54",
+       "2026-11-22 vs UMass Lowell River Hawks 78-68",
+       "2026-11-26 vs Georgia Bulldogs 83-81",
+       "2026-11-27 @ Boston College Eagles 70-59",
+       "2026-12-03 vs Monmouth Hawks 75-53",
+       "2026-12-06 vs Xavier Musketeers 95-81",
+       "2026-12-15 vs Stetson Hatters 89-64",
+       "2026-12-20 vs Clemson Tigers 63-50",
+       "2026-12-23 vs Marist Red Foxes 73-55",
+       "2026-12-29 vs Bethune-Cookman Wildcats 94-59"
+      ]
+     },
+     "rest_days": 4,
+     "back_to_back": false,
+     "injuries": []
+    },
+    "away": {
+     "team": "Texas Tech Red Raiders",
+     "record": {
+      "overall": "10-3",
+      "Home": "8-0",
+      "Road": "0-0",
+      "vs. Conf.": "0-0"
+     },
+     "games_played": 13,
+     "season": {
+      "ppg": 75.1,
+      "opp_ppg": 55.9,
+      "pace_est": 65.6,
+      "ortg_est": 114.4,
+      "drtg_est": 85.2
+     },
+     "last10": {
+      "n": 10,
+      "wins": 7,
+      "avg_margin": 19.1,
+      "avg_total": 128.9,
+      "games": [
+       "2026-11-14 vs Stonehill Skyhawks 88-37",
+       "2026-11-19 vs LSU New Orleans Privateers 86-41",
+       "2026-11-25 @ Louisville Cardinals 64-72",
+       "2026-11-27 @ Oregon Ducks 62-59",
+       "2026-11-28 vs San Diego State Aztecs 78-75",
+       "2026-12-09 vs Omaha Mavericks 79-38",
+       "2026-12-13 vs USC Trojans 63-69",
+       "2026-12-16 vs Incarnate Word Cardinals 79-35",
+       "2026-12-22 vs Duke Blue Devils 48-68",
+       "2026-12-29 vs Mississippi Valley State Delta Devils 93-55"
+      ]
+     },
+     "rest_days": 4,
+     "back_to_back": false,
+     "injuries": []
+    },
+    "level": "ncaa",
+    "baseline_model": {
+     "method": "Нормальна модель (NCAA): очки з рейтингів атаки/захисту і темпу, +3.2 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": 1.8,
+      "total": 136.9
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 56.4,
+       "away": 43.6
+      },
+      "totals": {
+       "over": 48.5,
+       "under": 51.5
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "звіт про травми недоступний"
+   ],
+   "market_lines": {
+    "totals_line": 137.5
+   }
+  },
+  {
+   "id": "ncaab-401902308",
+   "category": "test2",
+   "league": "ncaab",
+   "sport": "Basketball",
+   "competition": "NCAAB",
+   "start": "2027-01-02T18:00:00+00:00",
+   "match": "Georgia Bulldogs @ Ole Miss Rebels",
+   "data": {
+    "league_note": "NCAA (студентський баскетбол США): матч 40 хв (2×20), домашній фактор сильніший, ніж у NBA (≈3 очки), склад і рівень суперників сильно різняться; звіту про травми немає.",
+    "home": {
+     "team": "Ole Miss Rebels",
+     "record": {
+      "overall": "13-1",
+      "Home": "7-0",
+      "Road": "1-0",
+      "vs. Conf.": "0-0"
+     },
+     "games_played": 14,
+     "season": {
+      "ppg": 85.2,
+      "opp_ppg": 60.7,
+      "pace_est": 69.9,
+      "ortg_est": 121.8,
+      "drtg_est": 86.8
+     },
+     "last10": {
+      "n": 10,
+      "wins": 9,
+      "avg_margin": 19.5,
+      "avg_total": 147.5,
+      "games": [
+       "2026-11-23 @ Clemson Tigers 82-62",
+       "2026-11-24 @ BYU Cougars 73-63",
+       "2026-11-25 @ Arizona Wildcats 73-84",
+       "2026-12-02 @ Virginia Tech Hokies 72-66",
+       "2026-12-08 vs William & Mary Tribe 93-72",
+       "2026-12-12 vs UL Monroe Warhawks 85-58",
+       "2026-12-16 vs Youngstown State Penguins 94-64",
+       "2026-12-20 vs NC State Wolfpack 84-66",
+       "2026-12-22 vs Southern Miss Golden Eagles 85-56",
+       "2026-12-29 vs Jackson State Tigers 94-49"
+      ]
+     },
+     "rest_days": 4,
+     "back_to_back": false,
+     "injuries": []
+    },
+    "away": {
+     "team": "Georgia Bulldogs",
+     "record": {
+      "overall": "11-3",
+      "Home": "9-0",
+      "Road": "2-0",
+      "vs. Conf.": "0-0"
+     },
+     "games_played": 14,
+     "season": {
+      "ppg": 83.5,
+      "opp_ppg": 69.2,
+      "pace_est": 69.3,
+      "ortg_est": 120.5,
+      "drtg_est": 99.9
+     },
+     "last10": {
+      "n": 10,
+      "wins": 7,
+      "avg_margin": 15.4,
+      "avg_total": 153.0,
+      "games": [
+       "2026-11-17 vs Jacksonville Dolphins 107-62",
+       "2026-11-21 @ Georgia Tech Yellow Jackets 88-82",
+       "2026-11-26 @ Cincinnati Bearcats 81-83",
+       "2026-11-28 vs UCF Knights 76-88",
+       "2026-12-01 vs Boston College Eagles 68-61",
+       "2026-12-09 @ Duke Blue Devils 63-74",
+       "2026-12-13 vs Alabama A&M Bulldogs 92-56",
+       "2026-12-16 vs West Georgia Wolves 90-71",
+       "2026-12-20 vs Gardner-Webb Runnin' Bulldogs 71-50",
+       "2026-12-30 vs North Florida Ospreys 106-61"
+      ]
+     },
+     "rest_days": 3,
+     "back_to_back": false,
+     "injuries": []
+    },
+    "level": "ncaa",
+    "baseline_model": {
+     "method": "Нормальна модель (NCAA): очки з рейтингів атаки/захисту і темпу, +3.2 дому, форма 20%, back-to-back −1.5",
+     "expected": {
+      "margin_home": 7.0,
+      "total": 149.3
+     },
+     "probabilities_pct": {
+      "h2h": {
+       "home": 73.7,
+       "away": 26.3
+      },
+      "totals": {
+       "over": 54.5,
+       "under": 45.5
+      }
+     }
+    }
+   },
+   "data_gaps": [
+    "звіт про травми недоступний"
+   ],
+   "market_lines": {
+    "totals_line": 147.5
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "id": "nba-401910237",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2027-01-02T00:30:00+00:00",
+   "match": "LA Clippers @ Toronto Raptors",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "nba-401910241",
+   "category": "core",
+   "league": "nba",
+   "sport": "Basketball",
+   "competition": "NBA",
+   "start": "2027-01-02T18:00:00+00:00",
+   "match": "Cleveland Cavaliers @ Charlotte Hornets",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188961",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Noma Noha Akugue vs Olivia Gadecki",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188964",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Lizette Cabrera vs Aliaksandra Sasnovich",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188960",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Lucia Bronzetti vs Rebecca Sramkova",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188965",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Kayla Day vs Irina-Camelia Begu-Crivoi",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188962",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T03:00:00+00:00",
+   "match": "Jil Teichmann vs Maria Timofeeva",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188963",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T03:00:00+00:00",
+   "match": "Elizara Yaneva vs Zhang Shuai",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189006",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Stefano Travaglia vs Toby Samuel",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189009",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Max Purcell vs Marco Trungelliti",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189010",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Henrique Rocha vs SoonWoo Kwon",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189002",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Alexandre Muller vs Jacob Fearnley",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189004",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Grigor Dimitrov vs Zachary Svajda",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189007",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Bu Yunchaokete vs Cruz Hewitt",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189005",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T03:00:00+00:00",
+   "match": "Lloyd Harris vs Dane Sweeny",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189011",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T03:00:00+00:00",
+   "match": "Benjamin Bonzi vs Aidan Mayo",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189000",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T04:30:00+00:00",
+   "match": "Otto Virtanen vs Borna Gojo",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189001",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T04:30:00+00:00",
+   "match": "Nishesh Basavareddy vs Sho Shimabukuro",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189003",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T04:30:00+00:00",
+   "match": "Casey Hoole vs Ethan Quinn",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-189008",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP Brisbane International presented by ANZ",
+   "start": "2027-01-02T04:30:00+00:00",
+   "match": "Philip Sekulic vs Titouan Droguet",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188989",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-01T22:00:00+00:00",
+   "match": "Ekaterine Gorgodze vs Mary Stoiana",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188990",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-01T22:00:00+00:00",
+   "match": "Anna Siskova vs Anna-Lena Friedsam",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188993",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-01T22:00:00+00:00",
+   "match": "Elyse Tse vs Guiomar Maristany Zuleta De Reales",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188983",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-01T23:30:00+00:00",
+   "match": "Veronika Erjavec vs Elizabeth Mandlik",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188985",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-01T23:30:00+00:00",
+   "match": "Yeonwoo Ku vs Julia Grabher",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188986",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-01T23:30:00+00:00",
+   "match": "Mai Hontama vs Irene Burillo",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188988",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-02T01:00:00+00:00",
+   "match": "Nadia Podoroska vs Robin Montgomery",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188991",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-02T01:00:00+00:00",
+   "match": "Monique Barry vs Oksana Selekhmeteva",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188992",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-02T01:00:00+00:00",
+   "match": "Ayla Aksu Kahraman vs Caroline Dolehide",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188982",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-02T02:30:00+00:00",
+   "match": "Sara Sorribes Tormo vs Lisa Pigato",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188984",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-02T02:30:00+00:00",
+   "match": "Gabriela Knutson vs Aishi Das",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "atp-188987",
+   "category": "core",
+   "league": "atp",
+   "sport": "Tennis",
+   "competition": "ATP ASB Classic",
+   "start": "2027-01-02T02:30:00+00:00",
+   "match": "Emiliana Arango vs Justina Mikulskyte",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188961",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Noma Noha Akugue vs Olivia Gadecki",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188964",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Lizette Cabrera vs Aliaksandra Sasnovich",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188960",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Lucia Bronzetti vs Rebecca Sramkova",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188965",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Kayla Day vs Irina-Camelia Begu-Crivoi",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188962",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T03:00:00+00:00",
+   "match": "Jil Teichmann vs Maria Timofeeva",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188963",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T03:00:00+00:00",
+   "match": "Elizara Yaneva vs Zhang Shuai",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189006",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Stefano Travaglia vs Toby Samuel",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189009",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Max Purcell vs Marco Trungelliti",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189010",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T00:00:00+00:00",
+   "match": "Henrique Rocha vs SoonWoo Kwon",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189002",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Alexandre Muller vs Jacob Fearnley",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189004",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Grigor Dimitrov vs Zachary Svajda",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189007",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T01:30:00+00:00",
+   "match": "Bu Yunchaokete vs Cruz Hewitt",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189005",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T03:00:00+00:00",
+   "match": "Lloyd Harris vs Dane Sweeny",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189011",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T03:00:00+00:00",
+   "match": "Benjamin Bonzi vs Aidan Mayo",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189000",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T04:30:00+00:00",
+   "match": "Otto Virtanen vs Borna Gojo",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189001",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T04:30:00+00:00",
+   "match": "Nishesh Basavareddy vs Sho Shimabukuro",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189003",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T04:30:00+00:00",
+   "match": "Casey Hoole vs Ethan Quinn",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-189008",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA Brisbane International presented by ANZ",
+   "start": "2027-01-02T04:30:00+00:00",
+   "match": "Philip Sekulic vs Titouan Droguet",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188989",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-01T22:00:00+00:00",
+   "match": "Ekaterine Gorgodze vs Mary Stoiana",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188990",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-01T22:00:00+00:00",
+   "match": "Anna Siskova vs Anna-Lena Friedsam",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188993",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-01T22:00:00+00:00",
+   "match": "Elyse Tse vs Guiomar Maristany Zuleta De Reales",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188983",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-01T23:30:00+00:00",
+   "match": "Veronika Erjavec vs Elizabeth Mandlik",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188985",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-01T23:30:00+00:00",
+   "match": "Yeonwoo Ku vs Julia Grabher",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188986",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-01T23:30:00+00:00",
+   "match": "Mai Hontama vs Irene Burillo",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188988",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-02T01:00:00+00:00",
+   "match": "Nadia Podoroska vs Robin Montgomery",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188991",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-02T01:00:00+00:00",
+   "match": "Monique Barry vs Oksana Selekhmeteva",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188992",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-02T01:00:00+00:00",
+   "match": "Ayla Aksu Kahraman vs Caroline Dolehide",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188982",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-02T02:30:00+00:00",
+   "match": "Sara Sorribes Tormo vs Lisa Pigato",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188984",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-02T02:30:00+00:00",
+   "match": "Gabriela Knutson vs Aishi Das",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "wta-188987",
+   "category": "core",
+   "league": "wta",
+   "sport": "Tennis",
+   "competition": "WTA ASB Classic",
+   "start": "2027-01-02T02:30:00+00:00",
+   "match": "Emiliana Arango vs Justina Mikulskyte",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  },
+  {
+   "id": "ncaab-401929294",
+   "category": "test2",
+   "league": "ncaab",
+   "sport": "Basketball",
+   "competition": "NCAAB",
+   "start": "2027-01-01T21:00:00+00:00",
+   "match": "Westminster (UT) Griffins @ Utah State Aggies",
+   "code": "NO_ODDS",
+   "reason": "немає коефіцієнтів"
+  }
+ ]
+}

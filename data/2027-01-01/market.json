@@ -1,0 +1,1538 @@
+{
+ "nba-401910235": {
+  "odds_event_id": "6aaf2faa33b42f9639075b084d480ddb",
+  "home_team": "Washington Wizards",
+  "away_team": "San Antonio Spurs",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "San Antonio Spurs": 0.834,
+    "Washington Wizards": 0.166
+   },
+   "best": {
+    "San Antonio Spurs": {
+     "price": 1.18,
+     "book": "betfair_ex_eu"
+    },
+    "Washington Wizards": {
+     "price": 6.4,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "San Antonio Spurs": 1.14,
+    "Washington Wizards": 5.7
+   }
+  },
+  "totals": {
+   "line": 217.5,
+   "books": 13,
+   "novig": {
+    "Over": 0.4971,
+    "Under": 0.5029
+   },
+   "best": {
+    "Over": {
+     "price": 2.0,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.93,
+     "book": "coolbet"
+    }
+   },
+   "median": {
+    "Over": 1.91,
+    "Under": 1.91
+   }
+  }
+ },
+ "nba-401910236": {
+  "odds_event_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+  "home_team": "Detroit Pistons",
+  "away_team": "Orlando Magic",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Detroit Pistons": 0.6929,
+    "Orlando Magic": 0.3071
+   },
+   "best": {
+    "Detroit Pistons": {
+     "price": 1.42,
+     "book": "betfair_ex_eu"
+    },
+    "Orlando Magic": {
+     "price": 3.4,
+     "book": "unibet_nl"
+    }
+   },
+   "median": {
+    "Detroit Pistons": 1.38,
+    "Orlando Magic": 3.1
+   }
+  },
+  "totals": {
+   "line": 210.5,
+   "books": 13,
+   "novig": {
+    "Over": 0.5021,
+    "Under": 0.4979
+   },
+   "best": {
+    "Over": {
+     "price": 1.92,
+     "book": "coolbet"
+    },
+    "Under": {
+     "price": 1.97,
+     "book": "pinnacle"
+    }
+   },
+   "median": {
+    "Over": 1.9,
+    "Under": 1.91
+   }
+  }
+ },
+ "nba-401910238": {
+  "odds_event_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+  "home_team": "Milwaukee Bucks",
+  "away_team": "Philadelphia 76ers",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Milwaukee Bucks": 0.1601,
+    "Philadelphia 76ers": 0.8399
+   },
+   "best": {
+    "Milwaukee Bucks": {
+     "price": 6.6,
+     "book": "matchbook"
+    },
+    "Philadelphia 76ers": {
+     "price": 1.16,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Milwaukee Bucks": 6.0,
+    "Philadelphia 76ers": 1.13
+   }
+  },
+  "totals": {
+   "line": 229.5,
+   "books": 15,
+   "novig": {
+    "Over": 0.5011,
+    "Under": 0.4989
+   },
+   "best": {
+    "Over": {
+     "price": 1.93,
+     "book": "coolbet"
+    },
+    "Under": {
+     "price": 1.99,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.91,
+    "Under": 1.91
+   }
+  }
+ },
+ "nba-401910239": {
+  "odds_event_id": "73848306120bddb1683f27c1ce84357a",
+  "home_team": "Houston Rockets",
+  "away_team": "Dallas Mavericks",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Dallas Mavericks": 0.1563,
+    "Houston Rockets": 0.8437
+   },
+   "best": {
+    "Dallas Mavericks": {
+     "price": 7.0,
+     "book": "matchbook"
+    },
+    "Houston Rockets": {
+     "price": 1.16,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Dallas Mavericks": 6.1,
+    "Houston Rockets": 1.14
+   }
+  },
+  "totals": {
+   "line": 219.5,
+   "books": 13,
+   "novig": {
+    "Over": 0.4994,
+    "Under": 0.5006
+   },
+   "best": {
+    "Over": {
+     "price": 1.95,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.96,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.91,
+    "Under": 1.91
+   }
+  }
+ },
+ "nba-401910240": {
+  "odds_event_id": "1ab2241c43e97bc22420e000a1521e9e",
+  "home_team": "Utah Jazz",
+  "away_team": "Boston Celtics",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Boston Celtics": 0.7521,
+    "Utah Jazz": 0.2479
+   },
+   "best": {
+    "Boston Celtics": {
+     "price": 1.3,
+     "book": "unibet_se"
+    },
+    "Utah Jazz": {
+     "price": 4.1,
+     "book": "betfair_ex_eu"
+    }
+   },
+   "median": {
+    "Boston Celtics": 1.27,
+    "Utah Jazz": 3.86
+   }
+  },
+  "totals": {
+   "line": 225.5,
+   "books": 15,
+   "novig": {
+    "Over": 0.5017,
+    "Under": 0.4983
+   },
+   "best": {
+    "Over": {
+     "price": 1.92,
+     "book": "gtbets"
+    },
+    "Under": {
+     "price": 1.95,
+     "book": "coolbet"
+    }
+   },
+   "median": {
+    "Over": 1.91,
+    "Under": 1.91
+   }
+  }
+ },
+ "epl-401879182": {
+  "odds_event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
+  "home_team": "Leeds United",
+  "away_team": "Everton",
+  "h2h": {
+   "books": 24,
+   "novig": {
+    "Everton": 0.2081,
+    "Leeds United": 0.5195,
+    "Draw": 0.2724
+   },
+   "best": {
+    "Everton": {
+     "price": 4.9,
+     "book": "matchbook"
+    },
+    "Leeds United": {
+     "price": 1.9,
+     "book": "onexbet"
+    },
+    "Draw": {
+     "price": 3.65,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Everton": 4.6,
+    "Leeds United": 1.85,
+    "Draw": 3.55
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 14,
+   "novig": {
+    "Over": 0.4459,
+    "Under": 0.5541
+   },
+   "best": {
+    "Over": {
+     "price": 2.23,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 1.76,
+     "book": "onexbet"
+    }
+   },
+   "median": {
+    "Over": 2.12,
+    "Under": 1.71
+   }
+  }
+ },
+ "epl-401878728": {
+  "odds_event_id": "463e4b62d1ce56e5db8c960ad4543782",
+  "home_team": "Brighton and Hove Albion",
+  "away_team": "Manchester United",
+  "h2h": {
+   "books": 24,
+   "novig": {
+    "Brighton and Hove Albion": 0.5367,
+    "Manchester United": 0.2319,
+    "Draw": 0.2314
+   },
+   "best": {
+    "Brighton and Hove Albion": {
+     "price": 1.86,
+     "book": "onexbet"
+    },
+    "Manchester United": {
+     "price": 4.4,
+     "book": "matchbook"
+    },
+    "Draw": {
+     "price": 4.4,
+     "book": "unibet_se"
+    }
+   },
+   "median": {
+    "Brighton and Hove Albion": 1.78,
+    "Manchester United": 4.1,
+    "Draw": 4.1
+   }
+  },
+  "totals": {
+   "line": 3.5,
+   "books": 11,
+   "novig": {
+    "Over": 0.4197,
+    "Under": 0.5803
+   },
+   "best": {
+    "Over": {
+     "price": 2.41,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 1.68,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 2.22,
+    "Under": 1.62
+   }
+  }
+ },
+ "epl-401879185": {
+  "odds_event_id": "b8a1f873d3951ef7d81eac51e422e5e3",
+  "home_team": "Arsenal",
+  "away_team": "Ipswich Town",
+  "h2h": {
+   "books": 24,
+   "novig": {
+    "Arsenal": 0.8341,
+    "Ipswich Town": 0.0538,
+    "Draw": 0.1121
+   },
+   "best": {
+    "Arsenal": {
+     "price": 1.17,
+     "book": "unibet_se"
+    },
+    "Ipswich Town": {
+     "price": 24.0,
+     "book": "matchbook"
+    },
+    "Draw": {
+     "price": 9.8,
+     "book": "onexbet"
+    }
+   },
+   "median": {
+    "Arsenal": 1.15,
+    "Ipswich Town": 17.84,
+    "Draw": 8.5
+   }
+  },
+  "totals": {
+   "line": 3.5,
+   "books": 13,
+   "novig": {
+    "Over": 0.4647,
+    "Under": 0.5353
+   },
+   "best": {
+    "Over": {
+     "price": 2.18,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.84,
+     "book": "onexbet"
+    }
+   },
+   "median": {
+    "Over": 2.02,
+    "Under": 1.79
+   }
+  }
+ },
+ "epl-401879184": {
+  "odds_event_id": "65fb374c9824e5fc73c075002d5bf2d9",
+  "home_team": "Brentford",
+  "away_team": "Crystal Palace",
+  "h2h": {
+   "books": 24,
+   "novig": {
+    "Brentford": 0.6046,
+    "Crystal Palace": 0.1747,
+    "Draw": 0.2207
+   },
+   "best": {
+    "Brentford": {
+     "price": 1.64,
+     "book": "onexbet"
+    },
+    "Crystal Palace": {
+     "price": 6.2,
+     "book": "matchbook"
+    },
+    "Draw": {
+     "price": 4.5,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Brentford": 1.57,
+    "Crystal Palace": 5.49,
+    "Draw": 4.33
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 10,
+   "novig": {
+    "Over": 0.5978,
+    "Under": 0.4022
+   },
+   "best": {
+    "Over": {
+     "price": 1.65,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 2.5,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.58,
+    "Under": 2.37
+   }
+  }
+ },
+ "epl-401879181": {
+  "odds_event_id": "0adfaae378e6b3c226a470a9b771409e",
+  "home_team": "Liverpool",
+  "away_team": "Coventry City",
+  "h2h": {
+   "books": 24,
+   "novig": {
+    "Coventry City": 0.0879,
+    "Liverpool": 0.7733,
+    "Draw": 0.1388
+   },
+   "best": {
+    "Coventry City": {
+     "price": 13.0,
+     "book": "matchbook"
+    },
+    "Liverpool": {
+     "price": 1.28,
+     "book": "gtbets"
+    },
+    "Draw": {
+     "price": 7.5,
+     "book": "unibet_se"
+    }
+   },
+   "median": {
+    "Coventry City": 10.75,
+    "Liverpool": 1.23,
+    "Draw": 7.0
+   }
+  },
+  "totals": {
+   "line": 3.5,
+   "books": 14,
+   "novig": {
+    "Over": 0.5117,
+    "Under": 0.4883
+   },
+   "best": {
+    "Over": {
+     "price": 1.95,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.04,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.88,
+    "Under": 1.94
+   }
+  }
+ },
+ "epl-401879179": {
+  "odds_event_id": "cada5c8a52a62c6c13d3afe23ca1b4c5",
+  "home_team": "Nottingham Forest",
+  "away_team": "Fulham",
+  "h2h": {
+   "books": 24,
+   "novig": {
+    "Fulham": 0.2232,
+    "Nottingham Forest": 0.5087,
+    "Draw": 0.2681
+   },
+   "best": {
+    "Fulham": {
+     "price": 4.6,
+     "book": "matchbook"
+    },
+    "Nottingham Forest": {
+     "price": 1.94,
+     "book": "matchbook"
+    },
+    "Draw": {
+     "price": 3.75,
+     "book": "winamax_de"
+    }
+   },
+   "median": {
+    "Fulham": 4.3,
+    "Nottingham Forest": 1.88,
+    "Draw": 3.57
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 15,
+   "novig": {
+    "Over": 0.4785,
+    "Under": 0.5215
+   },
+   "best": {
+    "Over": {
+     "price": 2.07,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 1.9,
+     "book": "coolbet"
+    }
+   },
+   "median": {
+    "Over": 1.98,
+    "Under": 1.82
+   }
+  }
+ },
+ "epl-401879178": {
+  "odds_event_id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+  "home_team": "Sunderland",
+  "away_team": "Hull City",
+  "h2h": {
+   "books": 24,
+   "novig": {
+    "Hull City": 0.2347,
+    "Sunderland": 0.4722,
+    "Draw": 0.2931
+   },
+   "best": {
+    "Hull City": {
+     "price": 4.4,
+     "book": "betfair_ex_eu"
+    },
+    "Sunderland": {
+     "price": 2.1,
+     "book": "betfair_ex_eu"
+    },
+    "Draw": {
+     "price": 3.4,
+     "book": "unibet_se"
+    }
+   },
+   "median": {
+    "Hull City": 4.1,
+    "Sunderland": 2.02,
+    "Draw": 3.25
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 12,
+   "novig": {
+    "Over": 0.4079,
+    "Under": 0.5921
+   },
+   "best": {
+    "Over": {
+     "price": 2.42,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 1.66,
+     "book": "onexbet"
+    }
+   },
+   "median": {
+    "Over": 2.31,
+    "Under": 1.59
+   }
+  }
+ },
+ "epl-401878729": {
+  "odds_event_id": "abc1f8407d11fdad443f46c5e26ae3ed",
+  "home_team": "Bournemouth",
+  "away_team": "Aston Villa",
+  "h2h": {
+   "books": 24,
+   "novig": {
+    "Aston Villa": 0.3127,
+    "Bournemouth": 0.4281,
+    "Draw": 0.2593
+   },
+   "best": {
+    "Aston Villa": {
+     "price": 3.4,
+     "book": "matchbook"
+    },
+    "Bournemouth": {
+     "price": 2.29,
+     "book": "onexbet"
+    },
+    "Draw": {
+     "price": 3.8,
+     "book": "unibet_se"
+    }
+   },
+   "median": {
+    "Aston Villa": 3.05,
+    "Bournemouth": 2.23,
+    "Draw": 3.7
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 8,
+   "novig": {
+    "Over": 0.5966,
+    "Under": 0.4034
+   },
+   "best": {
+    "Over": {
+     "price": 1.64,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.46,
+     "book": "onexbet"
+    }
+   },
+   "median": {
+    "Over": 1.59,
+    "Under": 2.38
+   }
+  }
+ },
+ "laliga-401882750": {
+  "odds_event_id": "ff08e916069f446df13d7d0f27d89022",
+  "home_team": "Rayo Vallecano",
+  "away_team": "Atlético Madrid",
+  "h2h": {
+   "books": 19,
+   "novig": {
+    "Atlético Madrid": 0.565,
+    "Rayo Vallecano": 0.1975,
+    "Draw": 0.2375
+   },
+   "best": {
+    "Atlético Madrid": {
+     "price": 1.75,
+     "book": "onexbet"
+    },
+    "Rayo Vallecano": {
+     "price": 5.3,
+     "book": "matchbook"
+    },
+    "Draw": {
+     "price": 4.2,
+     "book": "unibet_nl"
+    }
+   },
+   "median": {
+    "Atlético Madrid": 1.69,
+    "Rayo Vallecano": 4.8,
+    "Draw": 4.0
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 12,
+   "novig": {
+    "Over": 0.5593,
+    "Under": 0.4407
+   },
+   "best": {
+    "Over": {
+     "price": 1.78,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.24,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.7,
+    "Under": 2.15
+   }
+  }
+ },
+ "laliga-401882753": {
+  "odds_event_id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
+  "home_team": "Levante",
+  "away_team": "Valencia",
+  "h2h": {
+   "books": 21,
+   "novig": {
+    "Levante": 0.3601,
+    "Valencia": 0.3502,
+    "Draw": 0.2898
+   },
+   "best": {
+    "Levante": {
+     "price": 2.78,
+     "book": "matchbook"
+    },
+    "Valencia": {
+     "price": 2.86,
+     "book": "betfair_ex_eu"
+    },
+    "Draw": {
+     "price": 3.5,
+     "book": "unibet_nl"
+    }
+   },
+   "median": {
+    "Levante": 2.65,
+    "Valencia": 2.75,
+    "Draw": 3.28
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 14,
+   "novig": {
+    "Over": 0.473,
+    "Under": 0.527
+   },
+   "best": {
+    "Over": {
+     "price": 2.14,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.87,
+     "book": "unibet_se"
+    }
+   },
+   "median": {
+    "Over": 2.03,
+    "Under": 1.8
+   }
+  }
+ },
+ "laliga-401882748": {
+  "odds_event_id": "34def6f4750119856258d02831d6c9ea",
+  "home_team": "Real Sociedad",
+  "away_team": "CA Osasuna",
+  "h2h": {
+   "books": 21,
+   "novig": {
+    "CA Osasuna": 0.1954,
+    "Real Sociedad": 0.5789,
+    "Draw": 0.2256
+   },
+   "best": {
+    "CA Osasuna": {
+     "price": 5.5,
+     "book": "unibet_nl"
+    },
+    "Real Sociedad": {
+     "price": 1.69,
+     "book": "onexbet"
+    },
+    "Draw": {
+     "price": 4.4,
+     "book": "winamax_de"
+    }
+   },
+   "median": {
+    "CA Osasuna": 4.9,
+    "Real Sociedad": 1.63,
+    "Draw": 4.2
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 9,
+   "novig": {
+    "Over": 0.5892,
+    "Under": 0.4108
+   },
+   "best": {
+    "Over": {
+     "price": 1.7,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.41,
+     "book": "betsson"
+    }
+   },
+   "median": {
+    "Over": 1.58,
+    "Under": 2.28
+   }
+  }
+ },
+ "seriea-401875057": {
+  "odds_event_id": "af77ba575e7ab544baf7f063b89d1d3c",
+  "home_team": "Cagliari",
+  "away_team": "Genoa",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Cagliari": 0.3513,
+    "Genoa": 0.3329,
+    "Draw": 0.3158
+   },
+   "best": {
+    "Cagliari": {
+     "price": 2.88,
+     "book": "betfair_ex_eu"
+    },
+    "Genoa": {
+     "price": 2.98,
+     "book": "betfair_ex_eu"
+    },
+    "Draw": {
+     "price": 3.15,
+     "book": "unibet_se"
+    }
+   },
+   "median": {
+    "Cagliari": 2.7,
+    "Genoa": 2.85,
+    "Draw": 3.0
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 13,
+   "novig": {
+    "Over": 0.3883,
+    "Under": 0.6117
+   },
+   "best": {
+    "Over": {
+     "price": 2.58,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.62,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 2.43,
+    "Under": 1.54
+   }
+  }
+ },
+ "seriea-401875014": {
+  "odds_event_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+  "home_team": "Fiorentina",
+  "away_team": "Lazio",
+  "h2h": {
+   "books": 24,
+   "novig": {
+    "Fiorentina": 0.2803,
+    "Lazio": 0.4698,
+    "Draw": 0.25
+   },
+   "best": {
+    "Fiorentina": {
+     "price": 3.75,
+     "book": "unibet_se"
+    },
+    "Lazio": {
+     "price": 2.12,
+     "book": "betfair_ex_eu"
+    },
+    "Draw": {
+     "price": 3.96,
+     "book": "pinnacle"
+    }
+   },
+   "median": {
+    "Fiorentina": 3.4,
+    "Lazio": 2.02,
+    "Draw": 3.8
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 10,
+   "novig": {
+    "Over": 0.5931,
+    "Under": 0.4069
+   },
+   "best": {
+    "Over": {
+     "price": 1.66,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.43,
+     "book": "onexbet"
+    }
+   },
+   "median": {
+    "Over": 1.6,
+    "Under": 2.32
+   }
+  }
+ },
+ "seriea-401875042": {
+  "odds_event_id": "cfbcaad691a9bb0dd489b71b3e36af54",
+  "home_team": "Torino",
+  "away_team": "Venezia",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "Torino": 0.4177,
+    "Venezia": 0.2902,
+    "Draw": 0.2922
+   },
+   "best": {
+    "Torino": {
+     "price": 2.37,
+     "book": "onexbet"
+    },
+    "Venezia": {
+     "price": 3.55,
+     "book": "betfair_ex_eu"
+    },
+    "Draw": {
+     "price": 3.45,
+     "book": "unibet_se"
+    }
+   },
+   "median": {
+    "Torino": 2.28,
+    "Venezia": 3.25,
+    "Draw": 3.25
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 17,
+   "novig": {
+    "Over": 0.4753,
+    "Under": 0.5247
+   },
+   "best": {
+    "Over": {
+     "price": 2.1,
+     "book": "matchbook"
+    },
+    "Under": {
+     "price": 1.87,
+     "book": "onexbet"
+    }
+   },
+   "median": {
+    "Over": 1.99,
+    "Under": 1.8
+   }
+  }
+ },
+ "seriea-401875076": {
+  "odds_event_id": "548e3a827dcbe0ca258fc8b87c6cf651",
+  "home_team": "AS Roma",
+  "away_team": "Frosinone",
+  "h2h": {
+   "books": 25,
+   "novig": {
+    "AS Roma": 0.6616,
+    "Frosinone": 0.168,
+    "Draw": 0.1703
+   },
+   "best": {
+    "AS Roma": {
+     "price": 1.48,
+     "book": "onexbet"
+    },
+    "Frosinone": {
+     "price": 7.0,
+     "book": "unibet_se"
+    },
+    "Draw": {
+     "price": 6.0,
+     "book": "betfair_ex_eu"
+    }
+   },
+   "median": {
+    "AS Roma": 1.43,
+    "Frosinone": 5.69,
+    "Draw": 5.55
+   }
+  },
+  "totals": {
+   "line": 4.5,
+   "books": 9,
+   "novig": {
+    "Over": 0.4602,
+    "Under": 0.5398
+   },
+   "best": {
+    "Over": {
+     "price": 2.15,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 1.86,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 2.07,
+    "Under": 1.75
+   }
+  }
+ },
+ "ligue1-401876367": {
+  "odds_event_id": "c44277ff0597923c6275930c59af3302",
+  "home_team": "Brest",
+  "away_team": "Marseille",
+  "h2h": {
+   "books": 22,
+   "novig": {
+    "Brest": 0.3506,
+    "Marseille": 0.381,
+    "Draw": 0.2684
+   },
+   "best": {
+    "Brest": {
+     "price": 2.84,
+     "book": "betfair_ex_eu"
+    },
+    "Marseille": {
+     "price": 2.65,
+     "book": "onexbet"
+    },
+    "Draw": {
+     "price": 3.7,
+     "book": "winamax_de"
+    }
+   },
+   "median": {
+    "Brest": 2.7,
+    "Marseille": 2.47,
+    "Draw": 3.5
+   }
+  },
+  "totals": {
+   "line": 2.5,
+   "books": 11,
+   "novig": {
+    "Over": 0.5636,
+    "Under": 0.4364
+   },
+   "best": {
+    "Over": {
+     "price": 1.81,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.25,
+     "book": "tipico_de"
+    }
+   },
+   "median": {
+    "Over": 1.66,
+    "Under": 2.15
+   }
+  }
+ },
+ "nhl-401893042": {
+  "odds_event_id": "f40f7bd395573df6789eb2a286f9ea4f",
+  "home_team": "Nashville Predators",
+  "away_team": "Florida Panthers",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Florida Panthers": 0.5609,
+    "Nashville Predators": 0.4391
+   },
+   "best": {
+    "Florida Panthers": {
+     "price": 1.74,
+     "book": "matchbook"
+    },
+    "Nashville Predators": {
+     "price": 2.28,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Florida Panthers": 1.71,
+    "Nashville Predators": 2.2
+   }
+  },
+  "totals": {
+   "line": 5.5,
+   "books": 7,
+   "novig": {
+    "Over": 0.5668,
+    "Under": 0.4332
+   },
+   "best": {
+    "Over": {
+     "price": 1.76,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.2,
+     "book": "coolbet"
+    }
+   },
+   "median": {
+    "Over": 1.68,
+    "Under": 2.2
+   }
+  }
+ },
+ "nhl-401893043": {
+  "odds_event_id": "b602c18b40d6e46d9e9b4f1dff9b4d03",
+  "home_team": "Chicago Blackhawks",
+  "away_team": "Boston Bruins",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Boston Bruins": 0.5575,
+    "Chicago Blackhawks": 0.4425
+   },
+   "best": {
+    "Boston Bruins": {
+     "price": 1.79,
+     "book": "matchbook"
+    },
+    "Chicago Blackhawks": {
+     "price": 2.24,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Boston Bruins": 1.72,
+    "Chicago Blackhawks": 2.2
+   }
+  },
+  "totals": {
+   "line": 5.5,
+   "books": 7,
+   "novig": {
+    "Over": 0.5666,
+    "Under": 0.4334
+   },
+   "best": {
+    "Over": {
+     "price": 1.76,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.25,
+     "book": "tipico_de"
+    }
+   },
+   "median": {
+    "Over": 1.68,
+    "Under": 2.18
+   }
+  }
+ },
+ "nhl-401893044": {
+  "odds_event_id": "5ee4c90ae3b0e36645afdfc5b4e6ce29",
+  "home_team": "Anaheim Ducks",
+  "away_team": "New Jersey Devils",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Anaheim Ducks": 0.4397,
+    "New Jersey Devils": 0.5603
+   },
+   "best": {
+    "Anaheim Ducks": {
+     "price": 2.28,
+     "book": "matchbook"
+    },
+    "New Jersey Devils": {
+     "price": 1.76,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Anaheim Ducks": 2.2,
+    "New Jersey Devils": 1.71
+   }
+  },
+  "totals": {
+   "line": 6.5,
+   "books": 15,
+   "novig": {
+    "Over": 0.5164,
+    "Under": 0.4836
+   },
+   "best": {
+    "Over": {
+     "price": 2.01,
+     "book": "coolbet"
+    },
+    "Under": {
+     "price": 2.24,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Over": 1.8,
+    "Under": 2.05
+   }
+  }
+ },
+ "nhl-401893045": {
+  "odds_event_id": "641e60c8f48f57a221fc315cb5330534",
+  "home_team": "San Jose Sharks",
+  "away_team": "Philadelphia Flyers",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Philadelphia Flyers": 0.4808,
+    "San Jose Sharks": 0.5192
+   },
+   "best": {
+    "Philadelphia Flyers": {
+     "price": 2.08,
+     "book": "matchbook"
+    },
+    "San Jose Sharks": {
+     "price": 1.91,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Philadelphia Flyers": 2.0,
+    "San Jose Sharks": 1.83
+   }
+  },
+  "totals": {
+   "line": 6.0,
+   "books": 6,
+   "novig": {
+    "Over": 0.5214,
+    "Under": 0.4786
+   },
+   "best": {
+    "Over": {
+     "price": 1.86,
+     "book": "pinnacle"
+    },
+    "Under": {
+     "price": 2.04,
+     "book": "pinnacle"
+    }
+   },
+   "median": {
+    "Over": 1.84,
+    "Under": 2.0
+   }
+  }
+ },
+ "nhl-401893046": {
+  "odds_event_id": "ea45dd769f60f2e0e0770554f0f1d3fe",
+  "home_team": "Pittsburgh Penguins",
+  "away_team": "Minnesota Wild",
+  "h2h": {
+   "books": 11,
+   "novig": {
+    "Minnesota Wild": 0.6622,
+    "Pittsburgh Penguins": 0.3378
+   },
+   "best": {
+    "Minnesota Wild": {
+     "price": 1.47,
+     "book": "matchbook"
+    },
+    "Pittsburgh Penguins": {
+     "price": 3.05,
+     "book": "matchbook"
+    }
+   },
+   "median": {
+    "Minnesota Wild": 1.44,
+    "Pittsburgh Penguins": 2.8
+   }
+  },
+  "totals": {
+   "line": 6.5,
+   "books": 16,
+   "novig": {
+    "Over": 0.4805,
+    "Under": 0.5195
+   },
+   "best": {
+    "Over": {
+     "price": 2.2,
+     "book": "unibet_se"
+    },
+    "Under": {
+     "price": 1.99,
+     "book": "betonlineag"
+    }
+   },
+   "median": {
+    "Over": 1.94,
+    "Under": 1.91
+   }
+  }
+ },
+ "nhl-401893048": {
+  "odds_event_id": "f81750414c506f0dc6e6ec76f3dfab21",
+  "home_team": "Florida Panthers",
+  "away_team": "Montréal Canadiens",
+  "h2h": {
+   "books": 4,
+   "novig": {
+    "Florida Panthers": 0.5392,
+    "Montréal Canadiens": 0.4608
+   },
+   "best": {
+    "Florida Panthers": {
+     "price": 1.8,
+     "book": "sport888"
+    },
+    "Montréal Canadiens": {
+     "price": 2.12,
+     "book": "nordicbet"
+    }
+   },
+   "median": {
+    "Florida Panthers": 1.8,
+    "Montréal Canadiens": 2.12
+   }
+  },
+  "totals": {
+   "line": 5.5,
+   "books": 2,
+   "novig": {
+    "Over": 0.5658,
+    "Under": 0.4342
+   },
+   "best": {
+    "Over": {
+     "price": 1.73,
+     "book": "onexbet"
+    },
+    "Under": {
+     "price": 2.22,
+     "book": "marathonbet"
+    }
+   },
+   "median": {
+    "Over": 1.73,
+    "Under": 2.22
+   }
+  }
+ },
+ "ncaab-401922769": {
+  "odds_event_id": "e3fb371cf52adbb3dc076d5a23db40c0",
+  "home_team": "Iowa State Cyclones",
+  "away_team": "Arizona Wildcats",
+  "h2h": {
+   "books": 8,
+   "novig": {
+    "Arizona Wildcats": 0.4708,
+    "Iowa State Cyclones": 0.5292
+   },
+   "best": {
+    "Arizona Wildcats": {
+     "price": 2.09,
+     "book": "onexbet"
+    },
+    "Iowa State Cyclones": {
+     "price": 1.83,
+     "book": "unibet_nl"
+    }
+   },
+   "median": {
+    "Arizona Wildcats": 1.97,
+    "Iowa State Cyclones": 1.78
+   }
+  },
+  "totals": {
+   "line": 150.5,
+   "books": 6,
+   "novig": {
+    "Over": 0.5007,
+    "Under": 0.4993
+   },
+   "best": {
+    "Over": {
+     "price": 1.89,
+     "book": "unibet_nl"
+    },
+    "Under": {
+     "price": 1.89,
+     "book": "unibet_nl"
+    }
+   },
+   "median": {
+    "Over": 1.85,
+    "Under": 1.85
+   }
+  }
+ },
+ "ncaab-401922774": {
+  "odds_event_id": "18a16e48c24998ab3ca114cfaf4a1c2f",
+  "home_team": "Cincinnati Bearcats",
+  "away_team": "Texas Tech Red Raiders",
+  "h2h": {
+   "books": 9,
+   "novig": {
+    "Cincinnati Bearcats": 0.5296,
+    "Texas Tech Red Raiders": 0.4704
+   },
+   "best": {
+    "Cincinnati Bearcats": {
+     "price": 1.8,
+     "book": "sport888"
+    },
+    "Texas Tech Red Raiders": {
+     "price": 2.06,
+     "book": "unibet_nl"
+    }
+   },
+   "median": {
+    "Cincinnati Bearcats": 1.75,
+    "Texas Tech Red Raiders": 1.98
+   }
+  },
+  "totals": {
+   "line": 137.5,
+   "books": 6,
+   "novig": {
+    "Over": 0.5011,
+    "Under": 0.4989
+   },
+   "best": {
+    "Over": {
+     "price": 1.91,
+     "book": "mybookieag"
+    },
+    "Under": {
+     "price": 1.91,
+     "book": "mybookieag"
+    }
+   },
+   "median": {
+    "Over": 1.85,
+    "Under": 1.88
+   }
+  }
+ },
+ "ncaab-401902308": {
+  "odds_event_id": "036407d4d14118ccc3abb7b63231dd6e",
+  "home_team": "Ole Miss Rebels",
+  "away_team": "Georgia Bulldogs",
+  "h2h": {
+   "books": 8,
+   "novig": {
+    "Georgia Bulldogs": 0.2305,
+    "Ole Miss Rebels": 0.7695
+   },
+   "best": {
+    "Georgia Bulldogs": {
+     "price": 4.3,
+     "book": "unibet_nl"
+    },
+    "Ole Miss Rebels": {
+     "price": 1.22,
+     "book": "sport888"
+    }
+   },
+   "median": {
+    "Georgia Bulldogs": 4.0,
+    "Ole Miss Rebels": 1.22
+   }
+  },
+  "totals": {
+   "line": 147.5,
+   "books": 4,
+   "novig": {
+    "Over": 0.5027,
+    "Under": 0.4973
+   },
+   "best": {
+    "Over": {
+     "price": 1.83,
+     "book": "leovegas_se"
+    },
+    "Under": {
+     "price": 1.88,
+     "book": "nordicbet"
+    }
+   },
+   "median": {
+    "Over": 1.83,
+    "Under": 1.85
+   }
+  }
+ }
+}
