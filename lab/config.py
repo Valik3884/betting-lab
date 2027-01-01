@@ -37,12 +37,18 @@ LEAGUES = [
     # NBL: у ESPN лише результати (без статистики команд) — база з набраних/пропущених очок
     dict(key="nbl", category="test2", sport="Basketball", competition="NBL (Австралія)", espn="basketball/nbl",
          odds="basketball_nbl", markets="h2h,totals", level="nbl", enabled=True),
+    # ---------------- TEST 3: кіберспорт (OddsPapi, коефіцієнти Pinnacle; ліміт — lab/esports.py) ----------------
+    dict(key="cs2", category="test3", sport="Esports", competition="CS2", oddspapi_sport=17, winner_market=171,
+         markets="h2h", enabled=True),
+    dict(key="lol", category="test3", sport="Esports", competition="League of Legends", oddspapi_sport=18,
+         winner_market=181, markets="h2h", enabled=True),
 ]
 
 # (ключ, назва, підпис) — порядок = пріоритет при нестачі бюджету/кредитів
 CATEGORIES = [("core", "Core", "NBA · топ-ліги · теніс"),
               ("test", "Test", "Бундесліга · NHL · UFC"),
-              ("test2", "Test 2", "NCAAB · NCAAW · NBL")]
+              ("test2", "Test 2", "NCAAB · NCAAW · NBL"),
+              ("test3", "Test 3", "Кіберспорт · CS2 · LoL")]
 CAT_KEYS = [c[0] for c in CATEGORIES]
 
 ODDS_MONTH_CAP = 480        # з 500 безкоштовних; запас на ручні перевірки

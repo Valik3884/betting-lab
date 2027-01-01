@@ -6,7 +6,7 @@ python -m lab.collect [--hours 25] [--only nba,epl] [--no-odds]
 """
 import argparse, datetime as dt, os, sys, traceback
 from .common import utcnow, parse_utc, name_sim, save_json, ROOT
-from . import espn, odds, tennis, config, baseline
+from . import espn, odds, tennis, config, baseline, esports
 
 ODDS_MIN, ODDS_MAX = 1.35, 3.50
 
@@ -77,8 +77,9 @@ def run(hours, only, use_odds):
         credit_log.append((lg["key"], key, len(lg["markets"].split(","))))
         return evs
 
-    def add(lg, pkg_id, start_iso, title, data, gaps, ev):
-        mb = market_block(ev, "totals" in lg["markets"], lg["sport"]) if ev else None
+    def add(lg, pkg_id, start_iso, title, data, gaps, ev, mb=None):
+        if mb is None:
+            mb = market_block(ev, "totals" in lg["markets"], lg["sport"]) if ev else None
         rec = dict(id=pkg_id, category=lg["category"], league=lg["key"], sport=lg["sport"],
                    competition=data.pop("_competition", lg["competition"]), start=start_iso, match=title,
                    data=data, data_gaps=gaps, market_lines={"totals_line": (mb or {}).get("totals", {}).get("line")})
@@ -145,6 +146,29 @@ def run(hours, only, use_odds):
                         match_event(f["a"]["name"], f["b"]["name"], parse_utc(f["start"]), evs))
         except Exception as e:
             errors.append(f"{lg['competition']}: {e}")
+            traceback.print_exc()
+
+    # кіберспорт (Test 3): окреме джерело, жорсткий ліміт матчів і запитів; пропущені кодом — не журналимо (не витрачаємо запити на закриття)
+    es_lg = [lg for lg in config.enabled() if lg["sport"] == "Esports" and (not only or lg["key"] in only)]
+    if es_lg and use_odds:
+        try:
+            from . import journal
+            J = journal.load()
+            have = {r["id"] for r in J}
+            found, errs = esports.collect(es_lg, start, end, J)
+            errors += errs
+            taken = 0
+            for lg, pid, st, title, data, gaps, mb in found:
+                if taken >= esports.MAX_PER_DAY or pid in have:
+                    continue
+                n_pk = len(packages)
+                n_sk = len(skipped)
+                add(lg, pid, st, title, data, gaps, None, mb)
+                if len(packages) > n_pk:
+                    taken += 1
+                del skipped[n_sk:]
+        except Exception as e:
+            errors.append(f"Кіберспорт: {e}")
             traceback.print_exc()
 
     out = os.path.join(ROOT, "data", now.strftime("%Y-%m-%d"))

@@ -25,8 +25,9 @@ def _market_name(outcome, sport, mb, pkg):
         return "Draw"
     d = pkg["data"]
     who = {"home": (d.get("home") or {}).get("team"), "away": (d.get("away") or {}).get("team"),
+           "team_a": (d.get("team_a") or {}).get("team"), "team_b": (d.get("team_b") or {}).get("team"),
            "player_a": (d.get("player_a") or {}).get("player"), "player_b": (d.get("player_b") or {}).get("player"),
-           "fighter_a": (d.get("fighter_a") or {}).get("fighter"), "fighter_b": (d.get("fighter_b") or {}).get("fighter")}[outcome]
+           "fighter_a": (d.get("fighter_a") or {}).get("fighter"), "fighter_b": (d.get("fighter_b") or {}).get("fighter")}.get(outcome)
     names = list((mb.get("h2h") or {}).get("median", {}).keys())
     best = max(names, key=lambda n: name_sim(who, n), default=None)
     return best if best and name_sim(who, best) >= 0.5 else None
@@ -36,9 +37,11 @@ def _label(market, outcome, sport, pkg, line):
     if market == "totals":
         return f"Total {line}", f"{outcome.capitalize()} {line}"
     lab = {"home": "Home win", "away": "Away win", "draw": "Draw", "player_a": "Player A win", "player_b": "Player B win",
-           "fighter_a": "Fighter A win", "fighter_b": "Fighter B win"}[outcome]
+           "fighter_a": "Fighter A win", "fighter_b": "Fighter B win",
+           "team_a": "Team A win", "team_b": "Team B win"}[outcome]
     d = pkg["data"]
     who = {"home": (d.get("home") or {}).get("team"), "away": (d.get("away") or {}).get("team"),
+           "team_a": (d.get("team_a") or {}).get("team"), "team_b": (d.get("team_b") or {}).get("team"),
            "player_a": (d.get("player_a") or {}).get("player"), "player_b": (d.get("player_b") or {}).get("player"),
            "fighter_a": (d.get("fighter_a") or {}).get("fighter"), "fighter_b": (d.get("fighter_b") or {}).get("fighter")}.get(outcome)
     return ("1X2" if sport == "Football" else "Moneyline"), (f"{who} win" if who else lab)

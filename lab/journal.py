@@ -41,7 +41,7 @@ def ids():
 
 def _names(pkg):
     d = pkg["data"]
-    return {k: (d.get(k) or {}).get(f) for k, f in (("home", "team"), ("away", "team"), ("player_a", "player"),
+    return {k: (d.get(k) or {}).get(f) for k, f in (("home", "team"), ("away", "team"), ("team_a", "team"), ("team_b", "team"), ("player_a", "player"),
                                                     ("player_b", "player"), ("fighter_a", "fighter"), ("fighter_b", "fighter"))
             if (d.get(k) or {}).get(f)}
 
@@ -171,7 +171,12 @@ def settle(grace_hours=3):
         if r["status"] != "open" or parse_utc(r["start"]) > now - dt.timedelta(hours=grace_hours):
             continue
         try:
-            if r["sport"] == "Tennis":
+            if r["sport"] == "Esports":
+                from .config import LEAGUES
+                from . import esports
+                cfg = next(l for l in LEAGUES if l["key"] == r["league"])
+                res = esports.result(r["espn_id"], cfg["winner_market"], json.loads(r["names_json"] or "{}"))
+            elif r["sport"] == "Tennis":
                 res = _tennis_result(r["espn_path"], r["espn_id"])
             elif r["sport"] == "MMA":
                 res = _mma_result(r["espn_id"], r["start"])
@@ -208,7 +213,7 @@ def settle(grace_hours=3):
 # ---------------- статистика ----------------
 def _result_dict(r):
     sc = r["score"]
-    if r["sport"] in ("Tennis", "MMA"):
+    if r["sport"] in ("Tennis", "MMA", "Esports"):
         return {"winner": r["winner"]} if r["winner"] else None
     try:
         h, a = sc.split("-")

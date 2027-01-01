@@ -40,7 +40,7 @@ def _pct_obj(keys):
 
 def outcome_keys(sport):
     return {"Football": ["home", "draw", "away"], "Basketball": ["home", "away"], "Hockey": ["home", "away"],
-            "Tennis": ["player_a", "player_b"], "MMA": ["fighter_a", "fighter_b"]}[sport]
+            "Tennis": ["player_a", "player_b"], "MMA": ["fighter_a", "fighter_b"], "Esports": ["team_a", "team_b"]}[sport]
 
 
 def schema(sport, has_totals):
@@ -73,7 +73,8 @@ def user_message(pkg):
     markets = {"Football": "h2h (home / draw / away)", "Basketball": "h2h (перемога home / away, з урахуванням овертайму)",
                "Tennis": "h2h (перемога player_a / player_b)",
                "Hockey": "h2h (перемога home / away, з овертаймом і булітами)",
-               "MMA": "h2h (перемога fighter_a / fighter_b; нічия ігнорується)"}[sport]
+               "MMA": "h2h (перемога fighter_a / fighter_b; нічия ігнорується)",
+               "Esports": "h2h (перемога в серії team_a / team_b; нічиєї немає)"}[sport]
     if line is not None:
         unit = {"Football": "голів за основний час", "Basketball": "очок з овертаймом",
                 "Hockey": "голів з овертаймом (без булітів)"}.get(sport, "")

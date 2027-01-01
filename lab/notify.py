@@ -27,9 +27,9 @@ PAGE = "https://valik3884.github.io/betting-lab/"
 SNAP = os.path.join(ROOT, "data", "telegram.json")
 LAST = os.path.join(ROOT, "data", "last_run.json")
 CATS = {"core": ("⭐", "CORE", "NBA, топ-ліги, теніс"), "test": ("🔬", "TEST", "Бундесліга, NHL, UFC"),
-        "test2": ("🧪", "TEST 2", "NCAAB · NCAAW · NBL")}
+        "test2": ("🧪", "TEST 2", "NCAAB · NCAAW · NBL"), "test3": ("🎮", "TEST 3", "кіберспорт · CS2 · LoL")}
 DOT = {"conservative": "🔵", "balanced": "🟢", "aggressive": "🟠", "extreme": "🔴"}  # як лінії на сайті
-SPORT = {"Basketball": "🏀", "Football": "⚽", "Tennis": "🎾", "Hockey": "🏒", "MMA": "🥊"}
+SPORT = {"Basketball": "🏀", "Football": "⚽", "Tennis": "🎾", "Hockey": "🏒", "MMA": "🥊", "Esports": "🎮"}
 RES = {"W": "✅", "L": "❌", "P": "↩️", "V": "🚫"}
 MONTHS = ["січня", "лютого", "березня", "квітня", "травня", "червня", "липня", "серпня", "вересня", "жовтня",
           "листопада", "грудня"]
